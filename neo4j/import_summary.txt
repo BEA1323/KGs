@@ -1,0 +1,121 @@
+======================================================================
+  NEO4J DESKTOP — STEP-BY-STEP IMPORT GUIDE
+======================================================================
+
+FILES TO IMPORT
+----------------------------------------
+  NODE FILES (nodes/ folder):
+    node_Company.csv  (183 rows)
+    node_Entity.csv  (100 rows)
+    node_Nonprofit.csv  (39 rows)
+    node_Organization.csv  (44 rows)
+    node_Person.csv  (507 rows)
+    node_PoliticalParty.csv  (4 rows)
+    node_School.csv  (53 rows)
+    node_University.csv  (114 rows)
+  RELATIONSHIP FILES (relationships/ folder):
+    rel_BOARD_CHAIR_OF.csv  (21 rows)
+    rel_BOARD_MEMBER_OF.csv  (1 rows)
+    rel_CHILD.csv  (127 rows)
+    rel_EDUCATED_AT.csv  (187 rows)
+    rel_EMPLOYER.csv  (68 rows)
+    rel_FATHER.csv  (40 rows)
+    rel_FOUNDED.csv  (207 rows)
+    rel_MEMBER_OF_ORG.csv  (56 rows)
+    rel_MOTHER.csv  (36 rows)
+    rel_OWNER_OF.csv  (83 rows)
+    rel_PARTICIPATED_IN.csv  (79 rows)
+    rel_POSITION_HELD.csv  (58 rows)
+    rel_SIBLING.csv  (56 rows)
+    rel_SPOUSE.csv  (61 rows)
+
+======================================================================
+  METHOD A — NEO4J DESKTOP VISUAL IMPORT (recommended for <500k nodes)
+======================================================================
+
+  1. Open Neo4j Desktop → start your database
+  2. Open Neo4j Browser → run constraints.cypher first (paste contents)
+  3. Click "..." next to DB → Import  (or use the Import tab)
+
+  FOR EACH node_*.csv:
+    a. + Add File → select the file
+    b. File type   : Node
+    c. Label       : (matching name, e.g. node_Person.csv → Person)
+    d. ID column   : id  (mark as Unique ID)
+    e. Properties  : map all remaining columns
+       — net_worth_usd_m, philanthropy_score, employee_count → Number
+       — all others → String
+    f. Run Import
+
+  FOR EACH rel_*.csv:
+    a. + Add File → select the file
+    b. File type        : Relationship
+    c. Relationship type: (e.g. rel_FOUNDED.csv → FOUNDED)
+    d. From node  Label : Person   ID column: source_id
+    e. To node    Label : (see mapping below)   ID column: target_id
+    f. Properties: weight → Number, start_time/end_time/data_source → String
+    g. Run Import
+
+  RELATIONSHIP → TARGET LABEL MAPPING
+  --------------------------------------------------
+  FOUNDED                   →  Company / Organization
+  EDUCATED_AT               →  University / School
+  EMPLOYER                  →  Company / Organization
+  OWNER_OF                  →  Company
+  BOARD_MEMBER_OF           →  Company / Organization
+  BOARD_CHAIR_OF            →  Company / Organization
+  POSITION_HELD             →  Company / Organization / Entity
+  MEMBER_OF_ORG             →  Organization / Nonprofit
+  PARTICIPATED_IN           →  Entity / Organization
+  SPOUSE                    →  Person
+  CHILD                     →  Person
+  SIBLING                   →  Person
+  FATHER                    →  Person
+  MOTHER                    →  Person
+
+======================================================================
+  STEP 4 — VERIFY IN NEO4J BROWSER
+======================================================================
+
+  // Count nodes by label
+  MATCH (n) RETURN labels(n) AS label, count(n) AS count ORDER BY count DESC;
+
+  // Top 10 most connected billionaires
+  MATCH (p:Person)-[r]->()
+  RETURN p.name, count(r) AS connections
+  ORDER BY connections DESC LIMIT 10;
+
+  // Co-alumni with a given billionaire
+  MATCH (p:Person)-[:EDUCATED_AT]->(u:University)
+        <-[:EDUCATED_AT]-(other:Person)
+  WHERE p.name = 'Elon Musk' AND other <> p
+  RETURN u.name AS university, collect(other.name) AS co_alumni;
+
+  // Shortest path between two billionaires
+  MATCH path = shortestPath(
+    (a:Person {name: 'Elon Musk'})-[*]-(b:Person {name: 'Bill Gates'})
+  )
+  RETURN path;
+
+  // Companies with most billionaire founders
+  MATCH (p:Person)-[:FOUNDED]->(c:Company)
+  RETURN c.name, count(DISTINCT p) AS founders,
+         collect(p.name) AS people
+  ORDER BY founders DESC LIMIT 15;
+
+  // Self-made billionaires by industry
+  MATCH (p:Person)
+  WHERE p.self_made = 'True'
+  RETURN p.industry, count(p) AS count
+  ORDER BY count DESC;
+
+  // Philanthropy leaders
+  MATCH (p:Person)
+  WHERE p.philanthropy_score <> ''
+  RETURN p.name, p.philanthropy_score, p.net_worth_usd_m
+  ORDER BY toFloat(p.philanthropy_score) DESC LIMIT 20;
+
+  // Graph ready for GNN / embedding export (all edges)
+  MATCH (a)-[r]->(b)
+  RETURN id(a) AS src, id(b) AS dst, type(r) AS rel_type
+  LIMIT 10000;

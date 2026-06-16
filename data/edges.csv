@@ -1,0 +1,1142 @@
+source,source_qid,relation,target,target_label,target_description,target_type,target_country,target_industry,data_source
+Bernard Arnault & family,Q32055,child,Q62009054,Alexandre Arnault,,person,,,wikidata
+Bernard Arnault & family,Q32055,educated_at,Q3268666,Lycée Faidherbe,"school in Lille, France",entity,France,,wikidata
+Bernard Arnault & family,Q32055,child,Q105037450,Jean Arnault,Bernard Arnault's son,person,,,wikidata
+Bernard Arnault & family,Q32055,child,Q2853612,Antoine Arnault,French businessman,person,,,wikidata
+Bernard Arnault & family,Q32055,educated_at,Q273626,École polytechnique,French engineering grande école (selective higher education institution),entity,France,higher education,wikidata
+Bernard Arnault & family,Q32055,mother,Q105037484,Marie Josephe Arnault,,person,,,wikidata
+Bernard Arnault & family,Q32055,child,Q3021804,Delphine Arnault,French businesswoman,person,,,wikidata
+Bernard Arnault & family,Q32055,position_held,Q140686,chairperson,leading or presiding officer of an organized group,entity,,,wikidata
+Bernard Arnault & family,Q32055,child,Q105037449,Frédéric Arnault,French businessman,person,,,wikidata
+Bernard Arnault & family,Q32055,spouse,Q18046005,Anne Dewavrin,,person,,,wikidata
+Bernard Arnault & family,Q32055,spouse,Q3144816,Hélène Mercier-Arnault,Canadian-born classical pianist (born 1960),person,,,wikidata
+Bernard Arnault & family,Q32055,position_held,Q705996,director,person deciding on the business management of the company,entity,,,wikidata
+Bernard Arnault & family,Q32055,father,Q105037483,Q105037483,,person,,,wikidata
+Bernard Arnault & family,Q32055,position_held,Q428322,président-directeur général,CEO position in France,entity,,,wikidata
+Bernard Arnault & family,Q32055,position_held,Q3020072,De Beers LV,Firm,company,France,,wikidata
+Bernard Arnault & family,Q32055,position_held,Q504998,LVMH,French multinational luxury goods conglomerate,company,France,retail,wikidata
+Bernard Arnault & family,Q32055,board_chair_of,Q542767,Christian Dior,French multinational luxury fashion house,company,France,holding company activities,wikidata
+Elon Musk,Q317521,owner_of,Q478214,Tesla,"American automotive, energy storage and solar power company",org,United States,solar industry,wikidata
+Elon Musk,Q317521,employer,Q478214,Tesla,"American automotive, energy storage and solar power company",company,United States,solar industry,wikidata
+Elon Musk,Q317521,educated_at,Q1329269,The Wharton School,business school of the University of Pennsylvania,university,United States,,wikidata
+Elon Musk,Q317521,owner_of,Q918,X,American social networking service founded in 2006,entity,United States,Internet,wikidata
+Elon Musk,Q317521,child,Q101674980,Vivian Wilson,American social media personality and daughter of Elon Musk (born 2004),person,,,wikidata
+Elon Musk,Q317521,child,Q101675036,Saxon Musk,son of Elon Musk,person,,,wikidata
+Elon Musk,Q317521,child,Q101675234,Damian Musk,son of Elon Musk,person,,,wikidata
+Elon Musk,Q317521,educated_at,Q49117,University of Pennsylvania,"private research university in Philadelphia, Pennsylvania, United States",university,United States,higher education,wikidata
+Elon Musk,Q317521,educated_at,Q7242167,Pretoria Boys High School,school in South Africa,entity,South Africa,,wikidata
+Elon Musk,Q317521,educated_at,Q48817614,Bryanston High School,"public school in Sandton, South Africa",entity,South Africa,,wikidata
+Elon Musk,Q317521,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Elon Musk,Q317521,owner_of,Q46845259,Elon Musk's Tesla Roadster,sports car launched into space in 2018,entity,,,wikidata
+Elon Musk,Q317521,sibling,Q6409751,Kimbal Musk,South African-Canadian-American entrepreneur and restaurateur (born 1972),person,,,wikidata
+Elon Musk,Q317521,educated_at,Q1420038,Queen's University,"university in Kingston, Ontario, Canada",entity,Canada,,wikidata
+Elon Musk,Q317521,employer,Q193701,SpaceX,American private aerospace company,company,United States,space industry,wikidata
+Elon Musk,Q317521,owner_of,Q193701,SpaceX,American private aerospace company,company,United States,space industry,wikidata
+Elon Musk,Q317521,educated_at,Q7974160,Waterkloof House Preparatory School,"school in Pretoria, Gauteng, South Africa",school,South Africa,,wikidata
+Elon Musk,Q317521,spouse,Q269309,Talulah Riley,British actress,person,,,wikidata
+Elon Musk,Q317521,employer,Q21708200,OpenAI,American artificial intelligence research organization,company,United States,artificial intelligence,wikidata
+Elon Musk,Q317521,member_of_org,Q123885,Royal Society,English learned society for science,org,United Kingdom,higher education,wikidata
+Elon Musk,Q317521,position_held,Q140686,chairperson,leading or presiding officer of an organized group,entity,,,wikidata
+Elon Musk,Q317521,spouse,Q6318376,Justine Musk,Canadian author (born 1972),person,,,wikidata
+Elon Musk,Q317521,member_of_org,Q671782,The Planetary Society,American non-profit research society,nonprofit,United States,,wikidata
+Elon Musk,Q317521,employer,Q483959,PayPal,American worldwide online payments system,entity,United States,,wikidata
+Elon Musk,Q317521,educated_at,Q604444,University of Pretoria,university in South Africa,university,South Africa,,wikidata
+Elon Musk,Q317521,educated_at,Q41506,Stanford University,"private research university in Stanford, California, USA",university,United States,higher education,wikidata
+Elon Musk,Q317521,sibling,Q7827568,Tosca Musk,South African filmmaker (born 1974),person,,,wikidata
+Elon Musk,Q317521,employer,Q28874479,The Boring Company,infrastructure and tunneling company,company,United States,transport infrastructure,wikidata
+Elon Musk,Q317521,owner_of,Q28874479,The Boring Company,infrastructure and tunneling company,company,United States,transport infrastructure,wikidata
+Elon Musk,Q317521,employer,Q29043471,Neuralink,American brain-computer interface company,company,United States,neurotechnology,wikidata
+Elon Musk,Q317521,employer,Q7555824,SolarCity,American provider of energy services,company,United States,solar industry,wikidata
+Elon Musk,Q317521,educated_at,Q105424537,Smith School of Business,"academic institute in Kingston, Ontario, Canada",entity,Canada,,wikidata
+Elon Musk,Q317521,owner_of,Q30686532,X.com,defunct online bank,entity,,,wikidata
+Elon Musk,Q317521,father,Q35723119,Errol Musk,South African businessman (born 1946) of Dutch-British descent,person,,,wikidata
+Elon Musk,Q317521,participated_in,Q17521923,Ice Bucket Challenge,fictional meme,entity,,,wikidata
+Elon Musk,Q317521,child,Q93418989,X Æ A-Ⅻ Musk,child of Grimes and Elon Musk,person,,,wikidata
+Elon Musk,Q317521,sibling,Q104721244,Elliot Rush Musk,half-brother and step-nephew of Elon Musk,person,,,wikidata
+Elon Musk,Q317521,mother,Q24007468,Maye Musk,Canadian-South African model and dietitian,person,,,wikidata
+Elon Musk,Q317521,member_of_org,Q7156556,PayPal Mafia,term used to indicate a group of former PayPal employees and founders who have since founded and developed additional technology companies,entity,,,wikidata
+Elon Musk,Q317521,child,Q97572429,Kai Musk,son of Elon Musk,person,,,wikidata
+Elon Musk,Q317521,position_held,Q7450652,Senior Advisor to the President of the United States,title of political advisor to the US president,entity,United States,,wikidata
+Elon Musk,Q317521,child,Q95724881,Griffin Musk,son of Elon Musk,person,,,wikidata
+Elon Musk,Q317521,child,Q111204042,Exa Musk,daughter of Elon Musk and Grimes,person,,,wikidata
+Elon Musk,Q317521,owner_of,Q112626243,"X Holdings I, Inc.",holding company owned by Elon Musk,company,United States,,wikidata
+Elon Musk,Q317521,owner_of,Q112626244,"X Holdings II, Inc.",holding company owned by Elon Musk,company,United States,,wikidata
+Elon Musk,Q317521,owner_of,Q112626245,"X Holdings III, LLC",holding company owned by Elon Musk,company,United States,,wikidata
+Elon Musk,Q317521,child,Q139766849,Q139766849,son of Ashley St. Clair and Elon Musk,person,,,wikidata
+Elon Musk,Q317521,participated_in,Q114714069,B20 Bali 2022,,entity,,,wikidata
+Elon Musk,Q317521,child,Q133206081,Seldon Musk,14th child of Elon Musk,person,,,wikidata
+Elon Musk,Q317521,sibling,Q111363577,Asha Rose Musk,half-sister of Elon Musk,person,,,wikidata
+Elon Musk,Q317521,sibling,Q105538968,Alexandra Musk,half-sister of Elon Musk,person,,,wikidata
+Elon Musk,Q317521,position_held,Q105490190,co-president,leader of an organization,entity,,,wikidata
+Elon Musk,Q317521,employer,Q131158869,Department of Government Efficiency,US government organization and initiative,entity,United States,,wikidata
+Elon Musk,Q317521,child,Q109731214,Nevada Musk,first son of Elon Musk,person,,,wikidata
+Elon Musk,Q317521,member_of_org,Q134513950,Network of the Department of Government Efficiency,Individuals leading Elon Musk's DOGE across various federal government agencies,entity,,,wikidata
+Elon Musk,Q317521,child,Q122374054,Tau Musk,son of Elon Musk and Grimes,person,,,wikidata
+Elon Musk,Q317521,child,Q133456202,Arcadia Musk,daughter of Elon Musk and Shivon Zilis,person,,,wikidata
+Elon Musk,Q317521,child,Q122374852,Azure Musk,daughter of Elon Musk and Shivon Zilis,person,,,wikidata
+Elon Musk,Q317521,child,Q122374820,Strider Musk,son of Elon Musk and Shivon Zilis,person,,,wikidata
+Elon Musk,Q317521,founded,Q135219011,America Party,proposed political party in the United States,political_party,United States,,wikidata
+Elon Musk,Q317521,board_chair_of,Q7555824,SolarCity,American provider of energy services,org,United States,solar industry,wikidata
+Elon Musk,Q317521,founded,Q29043471,Neuralink,American brain-computer interface company,company,United States,neurotechnology,wikidata
+Elon Musk,Q317521,position_held,Q29043471,Neuralink,American brain-computer interface company,company,United States,neurotechnology,wikidata
+Elon Musk,Q317521,position_held,Q478214,Tesla,"American automotive, energy storage and solar power company",org,United States,solar industry,wikidata
+Elon Musk,Q317521,founded,Q117617480,X Corp.,American technology company,company,United States,social media,wikidata
+Elon Musk,Q317521,board_chair_of,Q117617480,X Corp.,American technology company,company,United States,social media,wikidata
+Elon Musk,Q317521,founded,Q109332244,Texas Institute of Technology & Science,,entity,United States,,wikidata
+Elon Musk,Q317521,founded,Q127790371,America PAC,conservative political action committee linked to Elon Musk,entity,United States,,wikidata
+Elon Musk,Q317521,position_held,Q138921124,Xale AI,,company,,,wikidata
+Elon Musk,Q317521,founded,Q483959,PayPal,American worldwide online payments system,entity,United States,,wikidata
+Elon Musk,Q317521,founded,Q117705742,X Holdings Corp,Holding company,company,United States,holding industry,wikidata
+Elon Musk,Q317521,founded,Q193701,SpaceX,American private aerospace company,company,United States,space industry,wikidata
+Elon Musk,Q317521,position_held,Q193701,SpaceX,American private aerospace company,company,United States,space industry,wikidata
+Elon Musk,Q317521,founded,Q123376376,Astra Nova School,private online school,school,United States,,wikidata
+Elon Musk,Q317521,founded,Q28222602,Zip2,American software company,company,,Monty,wikidata
+Elon Musk,Q317521,founded,Q21708200,OpenAI,American artificial intelligence research organization,company,United States,artificial intelligence,wikidata
+Elon Musk,Q317521,founded,Q115815194,Thud,American media company (2017–2019),company,,,wikidata
+Elon Musk,Q317521,founded,Q28874479,The Boring Company,infrastructure and tunneling company,company,United States,transport infrastructure,wikidata
+Elon Musk,Q317521,founded,Q120599684,SpaceXAI,American artificial intelligence and social media division of SpaceX,company,United States,artificial intelligence,wikidata
+Elon Musk,Q317521,founded,Q30686532,X.com,defunct online bank,entity,,,wikidata
+Elon Musk,Q317521,position_held,Q1390577,Twitter,defunct American social media company,company,United States,Internet industry,wikidata
+Jeff Bezos,Q312556,owner_of,Q3884,Amazon,American multinational technology company,company,United States,web hosting service,wikidata
+Jeff Bezos,Q312556,member_of_org,Q1938003,Phi Beta Kappa Society,honor society for the liberal arts and sciences in the United States,org,United States,higher education,wikidata
+Jeff Bezos,Q312556,employer,Q3884,Amazon,American multinational technology company,company,United States,web service,wikidata
+Jeff Bezos,Q312556,member_of_org,Q1493021,National Academy of Engineering,engineering branch of the United States National Academies,entity,United States,,wikidata
+Jeff Bezos,Q312556,educated_at,Q7337668,River Oaks Elementary School,"public elementary school in Houston, Texas, United States",school,United States,,wikidata
+Jeff Bezos,Q312556,owner_of,Q166032,The Washington Post,"daily broadsheet newspaper in Washington, D.C.",company,United States,,wikidata
+Jeff Bezos,Q312556,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Jeff Bezos,Q312556,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Jeff Bezos,Q312556,position_held,Q2534525,chairman of the executive board,person in charge of an organization or business,entity,,,wikidata
+Jeff Bezos,Q312556,employer,Q1151402,D.E. Shaw,company,exchange,United States,hedge fund,wikidata
+Jeff Bezos,Q312556,spouse,Q10322797,MacKenzie Scott,American philanthropist and novelist,person,,,wikidata
+Jeff Bezos,Q312556,father,Q97749941,Ted Jorgensen,American unicycle hockey player & biological father of Jeff Bezos (1944-2015),person,,,wikidata
+Jeff Bezos,Q312556,spouse,Q4407963,Lauren Sánchez,American media personality,person,,,wikidata
+Jeff Bezos,Q312556,educated_at,Q21578,Princeton University,"private Ivy League research university in Princeton, New Jersey, United States",university,United States,higher education,wikidata
+Jeff Bezos,Q312556,sibling,Q23784752,Mark Bezos,American space tourist,person,,,wikidata
+Jeff Bezos,Q312556,mother,Q92464290,Jackie Bezos,American billionaire (1946–2025),person,,,wikidata
+Jeff Bezos,Q312556,child,Q102433534,Preston Bezos,first son of Jeff Bezos,person,,,wikidata
+Jeff Bezos,Q312556,child,Q102433548,second son of Jeff Bezos,son of Jeff Bezos,person,,,wikidata
+Jeff Bezos,Q312556,child,Q102433555,third son of Jeff Bezos,son of Jeff Bezos,person,,,wikidata
+Jeff Bezos,Q312556,employer,Q5453113,First International Telecom,former Taiwanes telecommunications company,company,Taiwan,telecommunications,wikidata
+Jeff Bezos,Q312556,participated_in,Q17521923,Ice Bucket Challenge,fictional meme,entity,,,wikidata
+Jeff Bezos,Q312556,educated_at,Q6827378,Miami Palmetto High School,"high school in Miami-Dade County, Florida, United States",entity,United States,,wikidata
+Jeff Bezos,Q312556,employer,Q806739,Bankers Trust,banking organization,company,United States,financial services,wikidata
+Jeff Bezos,Q312556,owner_of,Q21680767,Nash Holdings,American company founded by Jeff Bezos,company,United States,,wikidata
+Jeff Bezos,Q312556,founded,Q3884,Amazon,American multinational technology company,company,United States,web hosting service,wikidata
+Jeff Bezos,Q312556,position_held,Q3884,Amazon,American multinational technology company,company,United States,web hosting service,wikidata
+Jeff Bezos,Q312556,founded,Q885836,Blue Origin,American aerospace developer and manufacturer,company,United States,aerospace industry,wikidata
+Jeff Bezos,Q312556,founded,Q85746831,Bezos Earth Fund,climate change organization established in 2020,entity,,,wikidata
+Jeff Bezos,Q312556,founded,Q21680767,Nash Holdings,American company founded by Jeff Bezos,company,United States,,wikidata
+Larry Ellison,Q92759,educated_at,Q457281,University of Illinois Urbana-Champaign,"public research university in Urbana and Champaign, Illinois, United States",entity,United States,,wikidata
+Larry Ellison,Q92759,owner_of,Q19900,Oracle Corporation,American multinational computer corporation,company,United States,software development,wikidata
+Larry Ellison,Q92759,child,Q1840340,Megan Ellison,American film producer from California,person,,,wikidata
+Larry Ellison,Q92759,owner_of,Q974505,Indian Wells Open,combined WTA/ATP tournament,entity,United States,,wikidata
+Larry Ellison,Q92759,mother,Q30302765,Florence Spellman,,person,,,wikidata
+Larry Ellison,Q92759,spouse,Q22244566,Adda Quinn,,person,,,wikidata
+Larry Ellison,Q92759,spouse,Q22244572,Barbara Boothe,,person,,,wikidata
+Larry Ellison,Q92759,spouse,Q22244570,Nancy Wheeler Jenkins,,person,,,wikidata
+Larry Ellison,Q92759,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Larry Ellison,Q92759,child,Q5233363,David Ellison,American film producer (born 1983),person,,,wikidata
+Larry Ellison,Q92759,owner_of,Q187063,Lanai,"island in Hawaii, USA",entity,United States,,wikidata
+Larry Ellison,Q92759,position_held,Q140686,chairperson,leading or presiding officer of an organized group,entity,,,wikidata
+Larry Ellison,Q92759,employer,Q261952,Ampex,American audio and video recorder and storage media company,company,United States,electronics industry,wikidata
+Larry Ellison,Q92759,position_held,Q5287861,chief technology officer,"executive-level position overseeing technical, technological or scientific areas",entity,,,wikidata
+Larry Ellison,Q92759,educated_at,Q131252,University of Chicago,"private university in Chicago, Illinois",university,United States,higher education,wikidata
+Larry Ellison,Q92759,spouse,Q4239903,Melanie Craft,Fourth wife of American billionaire Larry Ellison,person,,,wikidata
+Larry Ellison,Q92759,owner_of,Q1810787,Q1810787,motor yacht built by Lürssen,entity,,,wikidata
+Larry Ellison,Q92759,member_of_org,Q203807,The Giving Pledge,charitable campaign for rich people to donate at least 50% of their wealth,entity,United States,,wikidata
+Larry Ellison,Q92759,owner_of,Q4879682,Beechwood,"mansion in Newport, Rhode Island, United States",entity,United States,,wikidata
+Larry Ellison,Q92759,position_held,Q2824523,board member,position in an organization,entity,,,wikidata
+Larry Ellison,Q92759,owner_of,Q56275621,Musashi,yacht built in 2011,entity,,,wikidata
+Larry Ellison,Q92759,educated_at,Q7568443,South Shore High School,high school in Chicago,entity,United States,,wikidata
+Larry Ellison,Q92759,employer,Q2842504,Amdahl Corporation,American mainframe computer manufacturer,company,United States,,wikidata
+Larry Ellison,Q92759,owner_of,Q1427761,Indian Wells Tennis Garden,"tennis venue in Indian Wells, California, USA",entity,United States,,wikidata
+Larry Ellison,Q92759,position_held,Q16242963,Annapurna Pictures,American independent film company,entity,United States,television,wikidata
+Larry Ellison,Q92759,founded,Q19900,Oracle Corporation,American multinational computer corporation,company,United States,software development,wikidata
+Larry Ellison,Q92759,board_chair_of,Q19900,Oracle Corporation,American multinational computer corporation,company,United States,software development,wikidata
+Larry Ellison,Q92759,founded,Q43401211,Oracle Cloud,cloud computing platform,entity,,,wikidata
+Larry Ellison,Q92759,founded,Q5366056,Ellison Medical Foundation,organization,org,United States,,wikidata
+Larry Ellison,Q92759,founded,Q45135220,Lawrence Ellison Foundation,foundation in United States of America,entity,United States,,wikidata
+Larry Ellison,Q92759,founded,Q74108059,SailGP,international sailing competition,entity,,,wikidata
+Larry Ellison,Q92759,position_held,Q1288534,VistaDB,,company,,,wikidata
+Larry Ellison,Q92759,founded,Q48977048,Oracle Cloud Platform,Platform as a Service,entity,,cloud computing,wikidata
+Larry Ellison,Q92759,founded,Q111425252,F50 League LLC,organization that organizes SailGP,company,,,wikidata
+Warren Buffett,Q47213,owner_of,Q217583,Berkshire Hathaway,American multinational conglomerate holding company,company,United States,aircraft industry,wikidata
+Warren Buffett,Q47213,educated_at,Q1329269,The Wharton School,business school of the University of Pennsylvania,university,United States,,wikidata
+Warren Buffett,Q47213,educated_at,Q8033204,Jackson-Reed High School,"high school in Washington, D.C.",entity,United States,,wikidata
+Warren Buffett,Q47213,educated_at,Q907481,Columbia Business School,business school,entity,United States,,wikidata
+Warren Buffett,Q47213,educated_at,Q1353679,University of Nebraska–Lincoln,"public university in Lincoln, Nebraska, United States",university,United States,,wikidata
+Warren Buffett,Q47213,educated_at,Q49117,University of Pennsylvania,"private research university in Philadelphia, Pennsylvania, United States",university,United States,higher education,wikidata
+Warren Buffett,Q47213,sibling,Q56222319,Doris Buffett,American philanthropist,person,,,wikidata
+Warren Buffett,Q47213,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Warren Buffett,Q47213,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Warren Buffett,Q47213,spouse,Q96756817,Astrid Menks,second wife of Warren Buffett,person,,,wikidata
+Warren Buffett,Q47213,father,Q723488,Howard Homan Buffett,United States Representative from Nebraska (1903-1964),person,,,wikidata
+Warren Buffett,Q47213,sibling,Q102197117,Roberta Buffett Elliott,American philanthropist,person,,,wikidata
+Warren Buffett,Q47213,spouse,Q7647630,Susan Buffett,American activist (1932-2004),person,,,wikidata
+Warren Buffett,Q47213,child,Q4079744,Howard Graham Buffett,American photographer and philanthropist,person,,,wikidata
+Warren Buffett,Q47213,child,Q7173047,Peter Buffett,American musician and writer,person,,,wikidata
+Warren Buffett,Q47213,child,Q7647504,Susan Alice Buffett,American philanthropist,person,,,wikidata
+Warren Buffett,Q47213,educated_at,Q16254414,New York Institute of Finance,educational enviroment,entity,United States,,wikidata
+Warren Buffett,Q47213,mother,Q55979202,Leila Stahl Buffett,Warren Buffet's mother,person,,,wikidata
+Warren Buffett,Q47213,board_chair_of,Q217583,Berkshire Hathaway,American multinational conglomerate holding company,company,United States,aircraft industry,wikidata
+Warren Buffett,Q47213,founded,Q56284740,biBERK Business Insurance,Business insurance company for small businesses,company,United States,,wikidata
+Warren Buffett,Q47213,founded,Q203807,The Giving Pledge,charitable campaign for rich people to donate at least 50% of their wealth,entity,United States,,wikidata
+Bill Gates,Q5284,owner_of,Q217583,Berkshire Hathaway,American multinational conglomerate holding company,company,United States,aircraft industry,wikidata
+Bill Gates,Q5284,owner_of,Q371973,Bill Gates's house,building,entity,United States,,wikidata
+Bill Gates,Q5284,member_of_org,Q1493021,National Academy of Engineering,engineering branch of the United States National Academies,entity,United States,,wikidata
+Bill Gates,Q5284,educated_at,Q7879362,Lakeside School,"school in Haller Lake, Seattle",school,United States,,wikidata
+Bill Gates,Q5284,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Bill Gates,Q5284,child,Q23011254,Jennifer Katherine Gates,"show jumper, Melinda and Bill Gates' eldest child",person,,,wikidata
+Bill Gates,Q5284,child,Q23011256,Phoebe Adele Gates,daughter of Bill and Melinda Gates,person,,,wikidata
+Bill Gates,Q5284,child,Q23011257,Rory John Gates,son of Bill and Melinda Gates,person,,,wikidata
+Bill Gates,Q5284,employer,Q655286,Gates Foundation,private foundation founded by Bill and Melinda Gates,nonprofit,United States,research,wikidata
+Bill Gates,Q5284,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Bill Gates,Q5284,participated_in,Q114717230,World Economic Forum Annual Meeting 2014,,entity,,,wikidata
+Bill Gates,Q5284,participated_in,Q114717231,World Economic Forum Annual Meeting 2015,,entity,,,wikidata
+Bill Gates,Q5284,participated_in,Q114717229,World Economic Forum Annual Meeting 2013,,entity,,,wikidata
+Bill Gates,Q5284,participated_in,Q114717235,World Economic Forum Annual Meeting 2019,,entity,,,wikidata
+Bill Gates,Q5284,participated_in,Q114717232,World Economic Forum Annual Meeting 2016,,entity,,,wikidata
+Bill Gates,Q5284,participated_in,Q114717233,World Economic Forum Annual Meeting 2017,,entity,,,wikidata
+Bill Gates,Q5284,participated_in,Q114717238,World Economic Forum Annual Meeting 2022,,entity,,,wikidata
+Bill Gates,Q5284,spouse,Q463877,Melinda Gates,American philanthropist,person,,,wikidata
+Bill Gates,Q5284,owner_of,Q390285,Branded Entertainment Network,stock photo licensing company.,entity,United States,advertising agency,wikidata
+Bill Gates,Q5284,mother,Q454928,Mary Maxwell Gates,American businesswoman (1929–1994),person,,,wikidata
+Bill Gates,Q5284,educated_at,Q49123,Harvard College,"undergraduate college of Harvard University in Cambridge, Massachusetts",entity,United States,,wikidata
+Bill Gates,Q5284,member_of_org,Q689633,Chinese Academy of Engineering,academy of sciences,entity,People's Republic of China,,wikidata
+Bill Gates,Q5284,sibling,Q92466067,Kristianne Gates,sister of Bill Gates,person,,,wikidata
+Bill Gates,Q5284,sibling,Q92466304,Libby Gates MacPhee,sister of Bill Gates,person,,,wikidata
+Bill Gates,Q5284,owner_of,Q683814,Codex Leicester,scientific manuscript by Leonardo da Vinci,entity,,,wikidata
+Bill Gates,Q5284,owner_of,Q2283,Microsoft,American multinational technology corporation,company,United States,International Standard Industrial Classification,wikidata
+Bill Gates,Q5284,participated_in,Q16972891,commencement at the Harvard University,,entity,,,wikidata
+Bill Gates,Q5284,participated_in,Q17521923,Ice Bucket Challenge,fictional meme,entity,,,wikidata
+Bill Gates,Q5284,father,Q684014,Bill Gates Sr.,American attorney and philanthropist (1925–2020),person,,,wikidata
+Bill Gates,Q5284,participated_in,Q99999126,commencement at the Stanford University,,entity,,,wikidata
+Bill Gates,Q5284,founded,Q2632842,Traf-O-Data,early predecessor company to Microsoft,entity,United States,transportation engineering,wikidata
+Bill Gates,Q5284,founded,Q65062758,Goalkeepers (Gates Foundation),global initiative by the Gates Foundation,org,United States,,wikidata
+Bill Gates,Q5284,founded,Q4050859,TerraPower,nuclear reactor design company,company,United States,energy industry,wikidata
+Bill Gates,Q5284,founded,Q655286,Gates Foundation,private foundation founded by Bill and Melinda Gates,nonprofit,United States,research,wikidata
+Bill Gates,Q5284,board_chair_of,Q655286,Gates Foundation,private foundation founded by Bill and Melinda Gates,nonprofit,United States,research,wikidata
+Bill Gates,Q5284,founded,Q390285,Branded Entertainment Network,stock photo licensing company.,entity,United States,advertising agency,wikidata
+Bill Gates,Q5284,board_chair_of,Q390285,Branded Entertainment Network,stock photo licensing company.,entity,United States,advertising agency,wikidata
+Bill Gates,Q5284,founded,Q73801,Xbox Game Studios,American video game company,entity,United States,video game industry,wikidata
+Bill Gates,Q5284,founded,Q2283,Microsoft,American multinational technology corporation,company,United States,International Standard Industrial Classification,wikidata
+Bill Gates,Q5284,founded,Q15064314,FWD.us,lobbying group for immigration and education reform in the US,entity,,immigration policy,wikidata
+Bill Gates,Q5284,founded,Q1144725,Microsoft Research,research division of Microsoft Corporation,entity,United States,,wikidata
+Bill Gates,Q5284,founded,Q203807,The Giving Pledge,charitable campaign for rich people to donate at least 50% of their wealth,entity,United States,,wikidata
+Bill Gates,Q5284,founded,Q4206709,Cascade Investment,American holding and investment company,entity,United States,investment,wikidata
+Bill Gates,Q5284,board_chair_of,Q4206709,Cascade Investment,American holding and investment company,entity,United States,investment,wikidata
+Bill Gates,Q5284,founded,Q22317498,Breakthrough Energy Coalition,"umbrella name of several organizations, founded by Bill Gates in 2015, that aim to accelerate innovation in sustainable energy and other technologies to reduce greenhouse gas emissions",entity,,,wikidata
+Bill Gates,Q5284,founded,Q1181663,DATA,organization,org,,,wikidata
+Bill Gates,Q5284,founded,Q1050976,bgC3,company,company,United States,,wikidata
+Michael Bloomberg,Q607,educated_at,Q49126,Harvard Business School,"business school in Boston, Massachusetts, USA",org,United States,,wikidata
+Michael Bloomberg,Q607,mother,Q22339203,Charlotte Bloomberg,,person,,,wikidata
+Michael Bloomberg,Q607,member_of_org,Q2822445,New York Academy of Medicine,US nonprofit health policy and advocacy organization founded in 1847,nonprofit,United States,,wikidata
+Michael Bloomberg,Q607,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Michael Bloomberg,Q607,position_held,Q785304,Mayor of New York City,head of the executive branch of New York City's government,entity,United States,,wikidata
+Michael Bloomberg,Q607,employer,Q2034767,Salomon Brothers,former American investment bank,company,,financial services,wikidata
+Michael Bloomberg,Q607,position_held,Q140686,chairperson,leading or presiding officer of an organized group,entity,,,wikidata
+Michael Bloomberg,Q607,member_of_org,Q6367005,Kappa Beta Phi,secret society,org,United States,,wikidata
+Michael Bloomberg,Q607,father,Q22339200,William Henry Bloomberg,,person,,,wikidata
+Michael Bloomberg,Q607,educated_at,Q193727,Johns Hopkins University,"private university in Baltimore, Maryland, USA",university,United States,research,wikidata
+Michael Bloomberg,Q607,child,Q980958,Georgina Bloomberg,"American equestrian, daughter of Michael Bloomberg",person,,,wikidata
+Michael Bloomberg,Q607,child,Q17978424,Emma Bloomberg,,person,,,wikidata
+Michael Bloomberg,Q607,spouse,Q22290413,Susan Brown,Michael Bloomberg's ex-wife,person,,,wikidata
+Michael Bloomberg,Q607,employer,Q45132200,Bloomberg Family Foundation,foundation in United States of America,entity,United States,,wikidata
+Michael Bloomberg,Q607,educated_at,Q16147904,Hebrew school,Jewish schools for Hebrew studies (Mainly outside of Israel),school,,,wikidata
+Michael Bloomberg,Q607,educated_at,Q6805312,Medford High School,"Public high school in Medford, Massachusetts, U.S.",entity,United States,,wikidata
+Michael Bloomberg,Q607,sibling,Q22339052,Marjorie Tiven,,person,,,wikidata
+Michael Bloomberg,Q607,founded,Q13977,Bloomberg L.P.,American multinational mass media corporation,company,United States,media industry,wikidata
+Michael Bloomberg,Q607,board_chair_of,Q18152059,Perelman Performing Arts Center,performing arts center at the World Trade Center in New York City,org,United States,,wikidata
+Michael Bloomberg,Q607,founded,Q42393368,Willett Advisors,Investment arm for the personal and philanthropic assets of former New York Mayor Michael R. Bloomberg,company,,financial services,wikidata
+Michael Bloomberg,Q607,founded,Q31122925,Bloomberg IP Holdings LLC,operator of Internet domain .bloomberg,entity,,,wikidata
+Michael Bloomberg,Q607,founded,Q16987920,Bloomberg Philanthropies,charitable organization,entity,United States,,wikidata
+Carlos Slim Helu & family,Q170419,owner_of,Q2529982,The New York Times Company,American mass media company,company,United States,journalism,wikidata
+Carlos Slim Helu & family,Q170419,child,Q5042663,Carlos Slim Domit,"Mexican businessman, son of Carlos Slim Helú",person,,,wikidata
+Carlos Slim Helu & family,Q170419,employer,Q482267,América Móvil,Mexican multinational telecommunications company,company,Mexico,mobile phone industry,wikidata
+Carlos Slim Helu & family,Q170419,spouse,Q101482501,Soumaya Domit Gemayel,,person,,,wikidata
+Carlos Slim Helu & family,Q170419,employer,Q1420164,Telmex,Mexican telephone company,company,,telecommunications,wikidata
+Carlos Slim Helu & family,Q170419,owner_of,Q1770208,Claro,Latin American communications services brand owned by the Mexican company América Móvil,company,,wireless communication,wikidata
+Carlos Slim Helu & family,Q170419,owner_of,Q947870,Torre Latinoamericana,tower in Mexico City,entity,Mexico,,wikidata
+Carlos Slim Helu & family,Q170419,mother,Q105855215,Linda Helú Atta,,person,,,wikidata
+Carlos Slim Helu & family,Q170419,employer,Q1396455,Grupo Carso,company,company,,,wikidata
+Carlos Slim Helu & family,Q170419,educated_at,Q222738,National Autonomous University of Mexico,public research university in Mexico,university,Mexico,,wikidata
+Carlos Slim Helu & family,Q170419,child,Q105853973,Marco Antonio Slim Domit,,person,,,wikidata
+Carlos Slim Helu & family,Q170419,father,Q105855206,Julián Slim Haddad,,person,,,wikidata
+Carlos Slim Helu & family,Q170419,founded,Q482267,América Móvil,Mexican multinational telecommunications company,company,Mexico,telecommunications,wikidata
+Carlos Slim Helu & family,Q170419,founded,Q3517255,Telcel,Mobile telephony operator in Mexico,company,Mexico,telecommunications,wikidata
+Carlos Slim Helu & family,Q170419,position_held,Q1420164,Telmex,Mexican telephone company,company,,telecommunications,wikidata
+Carlos Slim Helu & family,Q170419,board_chair_of,Q1420164,Telmex,Mexican telephone company,company,,telecommunications,wikidata
+Carlos Slim Helu & family,Q170419,founded,Q2919781,Claro TV,Latin American operator of Pay television,company,Mexico,telecommunications,wikidata
+Carlos Slim Helu & family,Q170419,founded,Q2097646,Museo Soumaya,"art museum in Mexico City, Mexico, with two venues: Plaza Carso and Plaza Loreto.",entity,Mexico,,wikidata
+Carlos Slim Helu & family,Q170419,founded,Q1396455,Grupo Carso,company,company,,,wikidata
+Mukesh Ambani,Q298547,owner_of,Q18712205,EPIC TV,Indian Infotainment Channel,entity,India,,wikidata
+Mukesh Ambani,Q298547,educated_at,Q1413558,Stanford Graduate School of Business,"professional school of Stanford University, in Stanford, California",org,United States,,wikidata
+Mukesh Ambani,Q298547,owner_of,Q1195237,Mumbai Indians,IPL franchise,entity,India,,wikidata
+Mukesh Ambani,Q298547,owner_of,Q18643672,Jio,telecommunications network in India,entity,India,mobile phone industry,wikidata
+Mukesh Ambani,Q298547,owner_of,Q908931,Reliance Industries Limited,Indian company,company,India,petroleum industry,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114717220,World Economic Forum Annual Meeting 2004,,entity,,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114717230,World Economic Forum Annual Meeting 2014,,entity,,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114717231,World Economic Forum Annual Meeting 2015,,entity,,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114717229,World Economic Forum Annual Meeting 2013,,entity,,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114717234,World Economic Forum Annual Meeting 2018,,entity,,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114717235,World Economic Forum Annual Meeting 2019,,entity,,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114717232,World Economic Forum Annual Meeting 2016,,entity,,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114717233,World Economic Forum Annual Meeting 2017,,entity,,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114717238,World Economic Forum Annual Meeting 2022,,entity,,,wikidata
+Mukesh Ambani,Q298547,sibling,Q381748,Anil Ambani,Indian businessman (1959-present),person,,,wikidata
+Mukesh Ambani,Q298547,child,Q94524844,Anant Ambani,youngest son of Indian billionaire Mukesh Ambani,person,,,wikidata
+Mukesh Ambani,Q298547,owner_of,Q649632,Dharavi,large slum and administrative ward in Mumbai,entity,India,,wikidata
+Mukesh Ambani,Q298547,educated_at,Q41506,Stanford University,"private research university in Stanford, California, USA",university,United States,higher education,wikidata
+Mukesh Ambani,Q298547,educated_at,Q6040089,Institute of Chemical Technology,"chemical technology research university in Mumbai, India",entity,India,,wikidata
+Mukesh Ambani,Q298547,educated_at,Q406402,University of Mumbai,"state public university in Mumbai, Maharashtra, India",university,India,,wikidata
+Mukesh Ambani,Q298547,father,Q468364,Dhirubhai Ambani,Indian business tycoon (1932–2002),person,,,wikidata
+Mukesh Ambani,Q298547,child,Q23772157,Akash Ambani,Chairman of Reliance Jio,person,,,wikidata
+Mukesh Ambani,Q298547,spouse,Q7041178,Nita Ambani,Indian philanthropist and businesswoman,person,,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114867875,FII 6th Edition in Riyadh,,entity,Saudi Arabia,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114874094,FII 3rd Edition in Riyadh,,entity,Saudi Arabia,,wikidata
+Mukesh Ambani,Q298547,participated_in,Q114874095,FII 4th Edition in Riyadh,,entity,Saudi Arabia,,wikidata
+Mukesh Ambani,Q298547,educated_at,Q5762136,Hill Grange High School,private school in India,entity,India,,wikidata
+Mukesh Ambani,Q298547,mother,Q124435495,Kokilaben Ambani,wife of Dhirubhai Ambani,person,,,wikidata
+Mukesh Ambani,Q298547,sibling,Q65681317,Deepti Salgaocar,"Indian businesswoman, vice-chairperson and member of the advisory board of Sunaparanta, Goa Centre of arts",person,,,wikidata
+Mukesh Ambani,Q298547,sibling,Q65681343,Nina Kothari,"Indian businesswoman, chairperson of Kothari Sugars and Chemicals Limited",person,,,wikidata
+Mukesh Ambani,Q298547,child,Q23799828,Isha Ambani,Indian heiress,person,,,wikidata
+Mukesh Ambani,Q298547,founded,Q18643672,Jio,telecommunications network in India,entity,India,mobile phone industry,wikidata
+Mukesh Ambani,Q298547,founded,Q122189669,Jio Financial,Indian Financial Company,company,India,financial services,wikidata
+Mukesh Ambani,Q298547,position_held,Q908931,Reliance Industries Limited,Indian company,company,India,petroleum industry,wikidata
+Mukesh Ambani,Q298547,founded,Q7311028,Reliance Retail,Indian retail company,company,India,retail,wikidata
+Mukesh Ambani,Q298547,founded,Q51752119,Jio Payments Bank Limited,Indian payments bank,entity,,financial services,wikidata
+Mukesh Ambani,Q298547,founded,Q18393981,Reliance Foundation,private non-profit organization by Reliance Industries Ltd,entity,India,nonprofit organization,wikidata
+Mukesh Ambani,Q298547,founded,Q96418672,Jio Platforms,Indian telecommunications and technology company,company,India,technology,wikidata
+Mukesh Ambani,Q298547,founded,Q24589909,LYF,"mobile handset company in India, subsidiary of Jio",company,India,consumer electronics industry,wikidata
+Steve Ballmer,Q181162,educated_at,Q13371,Harvard University,"private university in Cambridge, Massachusetts",university,United States,higher education,wikidata
+Steve Ballmer,Q181162,educated_at,Q1413558,Stanford Graduate School of Business,"professional school of Stanford University, in Stanford, California",org,United States,,wikidata
+Steve Ballmer,Q181162,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Steve Ballmer,Q181162,educated_at,Q6504630,Lawrence Technological University,"private university in Southfield, Michigan, United States",university,United States,higher education,wikidata
+Steve Ballmer,Q181162,educated_at,Q49123,Harvard College,"undergraduate college of Harvard University in Cambridge, Massachusetts",entity,United States,,wikidata
+Steve Ballmer,Q181162,owner_of,Q976396,Los Angeles Clippers,American professional basketball team,entity,United States,,wikidata
+Steve Ballmer,Q181162,educated_at,Q5265893,Detroit Country Day School,"private school in Beverly Hills, Michigan, U.S",entity,United States,,wikidata
+Steve Ballmer,Q181162,employer,Q2283,Microsoft,American multinational technology corporation,company,United States,International Standard Industrial Classification,wikidata
+Steve Ballmer,Q181162,owner_of,Q2283,Microsoft,American multinational technology corporation,company,United States,International Standard Industrial Classification,wikidata
+Steve Ballmer,Q181162,participated_in,Q116813846,Global Conference 2022,conference,entity,,,wikidata
+Steve Ballmer,Q181162,founded,Q30636266,USAFacts,American nonprofit organization,nonprofit,United States,,wikidata
+Francoise Bettencourt Meyers & family,Q516720,position_held,Q1127270,deputy chairperson,high-ranking organizational officer who acts as a proxy or assistant to a chairperson,entity,,,wikidata
+Francoise Bettencourt Meyers & family,Q516720,spouse,Q3169570,Jean-Pierre Meyers,grandson of Robert Meyers and husband of Françoise Bettencourt,person,,,wikidata
+Francoise Bettencourt Meyers & family,Q516720,mother,Q297804,Liliane Bettencourt,"French heiress, socialite and businesswoman",person,,,wikidata
+Francoise Bettencourt Meyers & family,Q516720,child,Q3170071,Jean-Victor Meyers,businessman,person,,,wikidata
+Francoise Bettencourt Meyers & family,Q516720,father,Q517072,André Bettencourt,French politician (1919-2007),person,,,wikidata
+Francoise Bettencourt Meyers & family,Q516720,founded,Q22131867,Fondation Bettencourt-Schueller,,nonprofit,France,other voluntary membership organizations (France),wikidata
+Francoise Bettencourt Meyers & family,Q516720,founded,Q60171166,Fondation Pour l’Audition,French foundation,entity,France,,wikidata
+Larry Page,Q4934,employer,Q95,Google,"American multinational technology company, a subsidiary of Alphabet Inc.",company,United States,Internet,wikidata
+Larry Page,Q4934,educated_at,Q230492,University of Michigan,"public research university in Ann Arbor, Michigan",entity,United States,,wikidata
+Larry Page,Q4934,member_of_org,Q1493021,National Academy of Engineering,engineering branch of the United States National Academies,entity,United States,,wikidata
+Larry Page,Q4934,sibling,Q105100607,"Carl Victor Page, Jr.",,person,,,wikidata
+Larry Page,Q4934,owner_of,Q20800404,Alphabet Inc.,American multinational technology conglomerate,company,United States,information technology,wikidata
+Larry Page,Q4934,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Larry Page,Q4934,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Larry Page,Q4934,participated_in,Q114717220,World Economic Forum Annual Meeting 2004,,entity,,,wikidata
+Larry Page,Q4934,educated_at,Q6047120,Interlochen Center for the Arts,non-profit organization in the USA,nonprofit,United States,,wikidata
+Larry Page,Q4934,educated_at,Q41506,Stanford University,"private research university in Stanford, California, USA",university,United States,higher education,wikidata
+Larry Page,Q4934,father,Q15791098,Carl Victor Page,American university teacher (1938-1996),person,,,wikidata
+Larry Page,Q4934,spouse,Q14251045,Lucinda Southworth,,person,,,wikidata
+Larry Page,Q4934,position_held,Q55168644,board of directors member,position held; member of the Board of Directors of an organization,entity,,,wikidata
+Larry Page,Q4934,educated_at,Q5328806,East Lansing High School,"building in Michigan, United States",entity,United States,,wikidata
+Larry Page,Q4934,founded,Q95,Google,"American multinational technology company, a subsidiary of Alphabet Inc.",company,United States,Internet,wikidata
+Larry Page,Q4934,founded,Q20800404,Alphabet Inc.,American multinational technology conglomerate,company,United States,information technology,wikidata
+Larry Page,Q4934,founded,Q125499816,Google Photos,mobile app,entity,,,wikidata
+Larry Page,Q4934,founded,Q1324301,Google Summer of Code,annual program that offers open-source software projects to post-secondary student developers,entity,,,wikidata
+Larry Page,Q4934,founded,Q694178,Googleplex,"building complex in California, United States",entity,United States,,wikidata
+Larry Page,Q4934,founded,Q9366,Google Search,search engine by Google LLC,entity,United States,online advertising,wikidata
+Larry Page,Q4934,founded,Q20007086,Google Photos,photo storage service developed by Google,entity,,,wikidata
+Larry Page,Q4934,founded,Q90921713,"H211, LLC",,entity,United States,,wikidata
+Amancio Ortega,Q29279,father,Q136761400,Antonio Ortega Rodríguez,,person,,,wikidata
+Amancio Ortega,Q29279,spouse,Q103911950,Flora Pérez,Spanish businesswoman,person,,,wikidata
+Amancio Ortega,Q29279,child,Q103256812,Marcos Ortega Mer,son of Amancio Ortega and Rosalía Mera,person,,,wikidata
+Amancio Ortega,Q29279,owner_of,Q147662,Zara,"retailer for clothing, headquartered in Spain",company,Spain,fast fashion,wikidata
+Amancio Ortega,Q29279,spouse,Q1086680,Rosalía Mera,"Spanish businesswoman; co-founder of Inditex, Zara (1944-2013)",person,,,wikidata
+Amancio Ortega,Q29279,owner_of,Q44504,Inditex,Spanish multinational clothing company,company,Spain,fast fashion,wikidata
+Amancio Ortega,Q29279,owner_of,Q20548134,Pazo de Anceis,,entity,Spain,,wikidata
+Amancio Ortega,Q29279,child,Q20532802,Marta Ortega,Spanish businesswoman,person,,,wikidata
+Amancio Ortega,Q29279,sibling,Q136762276,Q136762276,,person,,,wikidata
+Amancio Ortega,Q29279,sibling,Q136762344,Q136762344,,person,,,wikidata
+Amancio Ortega,Q29279,sibling,Q136762145,Antonio Ortega Gaona,,person,,,wikidata
+Amancio Ortega,Q29279,mother,Q136761549,Josefina Gaona Hernández,,person,,,wikidata
+Amancio Ortega,Q29279,child,Q18536851,Sandra Ortega Mera,"Spanish billionaire, daughter of the founders of the clothing giant Inditex",person,,,wikidata
+Amancio Ortega,Q29279,owner_of,Q60969048,Valoria B,ship built in 2018,entity,,,wikidata
+Amancio Ortega,Q29279,founded,Q827258,Bershka,"clothing retailer, part of the Spanish Inditex group",company,Spain,retail,wikidata
+Amancio Ortega,Q29279,founded,Q147662,Zara,"retailer for clothing, headquartered in Spain",company,Spain,fast fashion,wikidata
+Amancio Ortega,Q29279,founded,Q44504,Inditex,Spanish multinational clothing company,company,Spain,fast fashion,wikidata
+Amancio Ortega,Q29279,founded,Q61388253,Q61388253,,company,Spain,construction industry,wikidata
+Amancio Ortega,Q29279,founded,Q3328552,Uterqüe,clothing and accessories brand of Massimo Dutti,company,Spain,retail,wikidata
+Amancio Ortega,Q29279,founded,Q61390081,Pontegadea,,company,Spain,,wikidata
+Amancio Ortega,Q29279,founded,Q31282845,Fundación Amancio Ortega,Spanish non-profit organization,nonprofit,Spain,,wikidata
+Amancio Ortega,Q29279,board_chair_of,Q31282845,Fundación Amancio Ortega,Spanish non-profit organization,nonprofit,Spain,,wikidata
+Sergey Brin,Q92764,sibling,Q105100797,Sam Brin,Sergey Brin's brother,person,,,wikidata
+Sergey Brin,Q92764,member_of_org,Q1493021,National Academy of Engineering,engineering branch of the United States National Academies,entity,United States,,wikidata
+Sergey Brin,Q92764,employer,Q20800404,Alphabet Inc.,American multinational technology conglomerate,company,United States,information technology,wikidata
+Sergey Brin,Q92764,owner_of,Q20800404,Alphabet Inc.,American multinational technology conglomerate,company,United States,information technology,wikidata
+Sergey Brin,Q92764,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Sergey Brin,Q92764,owner_of,Q137710657,Dragonfly,2024 superyacht by Lürssen,entity,,,wikidata
+Sergey Brin,Q92764,educated_at,Q14691919,Eleanor Roosevelt High School,"public high school in Greenbelt, Maryland, United States",entity,United States,,wikidata
+Sergey Brin,Q92764,participated_in,Q114717220,World Economic Forum Annual Meeting 2004,,entity,,,wikidata
+Sergey Brin,Q92764,participated_in,Q114717233,World Economic Forum Annual Meeting 2017,,entity,,,wikidata
+Sergey Brin,Q92764,educated_at,Q503415,University of Maryland,"public research university in the city of College Park in Prince George's County, Maryland, USA",entity,United States,,wikidata
+Sergey Brin,Q92764,educated_at,Q41506,Stanford University,"private research university in Stanford, California, USA",university,United States,higher education,wikidata
+Sergey Brin,Q92764,child,Q22442744,Benji Wojin,,person,,,wikidata
+Sergey Brin,Q92764,child,Q22442746,Chloe Wojin,,person,,,wikidata
+Sergey Brin,Q92764,spouse,Q105100778,Nicole Shanahan,"American entrepreneur, attorney, and 2024 vice-presidential nominee of Robert F. Kennedy Jr. (born 1985)",person,,,wikidata
+Sergey Brin,Q92764,father,Q15455589,Michael Brin,Russian mathematician,person,,,wikidata
+Sergey Brin,Q92764,spouse,Q2069573,Anne Wojcicki,"American biotech analyst, biologist, businesswoman, and co-founder of 23andMe",person,,,wikidata
+Sergey Brin,Q92764,position_held,Q55168644,board of directors member,position held; member of the Board of Directors of an organization,entity,,,wikidata
+Sergey Brin,Q92764,educated_at,Q5059890,Johns Hopkins Center for Talented Youth,gifted education program,entity,United States,,wikidata
+Sergey Brin,Q92764,mother,Q13377792,Eugenia Brin,researcher at Goddard Space Flight Center,person,,,wikidata
+Sergey Brin,Q92764,founded,Q95,Google,"American multinational technology company, a subsidiary of Alphabet Inc.",company,United States,Internet,wikidata
+Sergey Brin,Q92764,founded,Q20800404,Alphabet Inc.,American multinational technology conglomerate,company,United States,information technology,wikidata
+Sergey Brin,Q92764,founded,Q17278380,Breakthrough Prize in Mathematics,mathematics award,entity,Russia,,wikidata
+Sergey Brin,Q92764,founded,Q1324301,Google Summer of Code,annual program that offers open-source software projects to post-secondary student developers,entity,,,wikidata
+Sergey Brin,Q92764,founded,Q9366,Google Search,search engine by Google LLC,entity,United States,online advertising,wikidata
+Sergey Brin,Q92764,founded,Q45310290,New Horizons in Mathematics Prize,Mathematics award for early-career researchers,entity,,,wikidata
+Sergey Brin,Q92764,founded,Q112958228,Lighter Than Air Research,aerospace research and development company,company,United States,,wikidata
+Sergey Brin,Q92764,founded,Q90921713,"H211, LLC",,entity,United States,,wikidata
+Zhong Shanshan,Q99312028,educated_at,Q1540301,Hong Kong Metropolitan University,university in Hong Kong,university,British Hong Kong,,wikidata
+Zhong Shanshan,Q99312028,position_held,Q428322,président-directeur général,CEO position in France,entity,,,wikidata
+Zhong Shanshan,Q99312028,founded,Q10895089,Nongfu Spring,Chinese company,company,,,wikidata
+Zhong Shanshan,Q99312028,position_held,Q10895089,Nongfu Spring,Chinese company,company,,,wikidata
+Mark Zuckerberg,Q36215,educated_at,Q13371,Harvard University,"private university in Cambridge, Massachusetts",university,United States,higher education,wikidata
+Mark Zuckerberg,Q36215,educated_at,Q4788298,Ardsley High School,"public high school in Ardsley, New York, U.S.",entity,United States,,wikidata
+Mark Zuckerberg,Q36215,educated_at,Q1426464,Phillips Exeter Academy,"private college preparatory school in Exeter, New Hampshire",university,United States,,wikidata
+Mark Zuckerberg,Q36215,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Mark Zuckerberg,Q36215,child,Q123336416,Aurelia Chan Zuckerberg,daughter of Mark Zuckerberg and Priscilla Chan,person,,,wikidata
+Mark Zuckerberg,Q36215,child,Q102400157,August Chan Zuckerberg,daughter of Mark Zuckerberg and Priscilla Chan,person,,,wikidata
+Mark Zuckerberg,Q36215,educated_at,Q16951582,Mercy University,"university in Dobbs Ferry, USA",university,United States,higher education,wikidata
+Mark Zuckerberg,Q36215,mother,Q20900226,Karen Kempner,mother of Mark Zuckerberg,person,,,wikidata
+Mark Zuckerberg,Q36215,member_of_org,Q16955,Tsinghua University,"public university in Beijing, China",university,People's Republic of China,,wikidata
+Mark Zuckerberg,Q36215,employer,Q380,Meta,American technology company,company,United States,information technology,wikidata
+Mark Zuckerberg,Q36215,owner_of,Q380,Meta,American technology company,company,United States,information technology,wikidata
+Mark Zuckerberg,Q36215,father,Q20900225,Edwardes Zuckerberg,father of Mark Zuckerberg,person,,,wikidata
+Mark Zuckerberg,Q36215,spouse,Q20900227,Priscilla Chan,American pediatrician and philanthropist,person,,,wikidata
+Mark Zuckerberg,Q36215,child,Q22302383,Maxima Chan Zuckerberg,daughter of Mark Zuckerberg and Priscilla Chan,person,,,wikidata
+Mark Zuckerberg,Q36215,participated_in,Q16972891,commencement at the Harvard University,,entity,,,wikidata
+Mark Zuckerberg,Q36215,educated_at,Q4115972,New York Medical College,"private medical school in Valhalla, New York",entity,United States,higher education,wikidata
+Mark Zuckerberg,Q36215,participated_in,Q17521923,Ice Bucket Challenge,fictional meme,entity,,,wikidata
+Mark Zuckerberg,Q36215,sibling,Q292708,Randi Zuckerberg,American businesswoman,person,,,wikidata
+Mark Zuckerberg,Q36215,sibling,Q22276668,Arielle Zuckerberg,,person,,,wikidata
+Mark Zuckerberg,Q36215,sibling,Q22276670,Donna Zuckerberg,"American classicist, editor-in-chief of Eidolon",person,,,wikidata
+Mark Zuckerberg,Q36215,educated_at,Q5059890,Johns Hopkins Center for Talented Youth,gifted education program,entity,United States,,wikidata
+Mark Zuckerberg,Q36215,founded,Q21623039,Chan Zuckerberg Initiative,company founded by Marc Zuckerberg and Priscilla Chan,org,United States,philanthropy,wikidata
+Mark Zuckerberg,Q36215,founded,Q355,Q355,American online social media and social networking service,entity,,,wikidata
+Mark Zuckerberg,Q36215,founded,Q17278380,Breakthrough Prize in Mathematics,mathematics award,entity,Russia,,wikidata
+Mark Zuckerberg,Q36215,founded,Q380,Meta,American technology company,company,United States,information technology,wikidata
+Mark Zuckerberg,Q36215,position_held,Q380,Meta,American technology company,company,United States,information technology,wikidata
+Mark Zuckerberg,Q36215,board_chair_of,Q380,Meta,American technology company,company,United States,information technology,wikidata
+Mark Zuckerberg,Q36215,founded,Q15064314,FWD.us,lobbying group for immigration and education reform in the US,entity,,immigration policy,wikidata
+Mark Zuckerberg,Q36215,founded,Q45310290,New Horizons in Mathematics Prize,Mathematics award for early-career researchers,entity,,,wikidata
+Charles Koch & family,Q1066551,sibling,Q4909771,Bill Koch,American businessman and sailor,person,,,wikidata
+Charles Koch & family,Q1066551,sibling,Q1174641,David Koch,American billionaire heir and businessman (1940–2019),person,,,wikidata
+Charles Koch & family,Q1066551,educated_at,Q49108,Massachusetts Institute of Technology,"private university in Cambridge, Massachusetts, USA, founded 1861",university,United States,higher education,wikidata
+Charles Koch & family,Q1066551,employer,Q1496384,"Koch, Inc.",second largest privately held company in the United States,company,United States,petroleum industry,wikidata
+Charles Koch & family,Q1066551,child,Q25189417,Elizabeth Koch,American publisher and writer,person,,,wikidata
+Charles Koch & family,Q1066551,mother,Q104450812,Mary Clementine Koch,(1907-1990),person,,,wikidata
+Charles Koch & family,Q1066551,board_chair_of,Q26234446,Charles Koch Institute,libertarian-oriented public policy research organization,org,United States,,wikidata
+Charles Koch & family,Q1066551,employer,Q709066,Arthur D. Little,company,entity,United States,management consulting industry,wikidata
+Charles Koch & family,Q1066551,sibling,Q5498590,Frederick R. Koch,American philanthropist (1933–2020),person,,,wikidata
+Charles Koch & family,Q1066551,child,Q23771630,Chase Koch,"American businessman, venture capitalist, and President of Koch Disruptive Technologies",person,,,wikidata
+Charles Koch & family,Q1066551,member_of_org,Q4897282,Beta Theta Pi,college social fraternity,entity,United States,,wikidata
+Charles Koch & family,Q1066551,board_chair_of,Q30271264,Charles Koch Foundation,"nonprofit organization in Arlington, United States",nonprofit,United States,,wikidata
+Charles Koch & family,Q1066551,father,Q338986,Fred Chase Koch,American chemical engineer and entrepreneur (1900–1967),person,,,wikidata
+Charles Koch & family,Q1066551,member_of_org,Q688638,Mont Pelerin Society,international neoliberal organization,entity,United States,,wikidata
+Charles Koch & family,Q1066551,position_held,Q1496384,"Koch, Inc.",second largest privately held company in the United States,company,United States,petroleum industry,wikidata
+Charles Koch & family,Q1066551,founded,Q26234446,Charles Koch Institute,libertarian-oriented public policy research organization,org,United States,,wikidata
+Charles Koch & family,Q1066551,founded,Q86754305,Stand Together,American nonprofit of Charles Koch,nonprofit,United States,,wikidata
+Charles Koch & family,Q1066551,founded,Q1051256,Cato Institute,American libertarian think tank,nonprofit,United States,,wikidata
+Charles Koch & family,Q1066551,founded,Q86754306,The Seminar Network,,org,,,wikidata
+Charles Koch & family,Q1066551,founded,Q4911506,Bill of Rights Institute,Nonprofit organization in the U.S.,nonprofit,United States,,wikidata
+Charles Koch & family,Q1066551,founded,Q6039320,Institute for Energy Research,organization,nonprofit,United States,,wikidata
+Charles Koch & family,Q1066551,founded,Q6770643,Market-Based Management Institute,American non-profit organisation,entity,United States,,wikidata
+Charles Koch & family,Q1066551,founded,Q30271264,Charles Koch Foundation,"nonprofit organization in Arlington, United States",nonprofit,United States,,wikidata
+Julia Koch & family,Q116037165,educated_at,wiki_university_of_central_arkansas,University of Central Arkansas,(from Wikipedia infobox),university,,,wikipedia
+Rob Walton & family,Q736477,child,Q20685109,Carrie Walton Penner,member of Walton family,person,,,wikidata
+Rob Walton & family,Q736477,educated_at,Q1070333,University of Arkansas,"public research university in Fayetteville, Arkansas, USA",entity,United States,,wikidata
+Rob Walton & family,Q736477,spouse,Q101567015,Melani Lowman-Walton,,person,,,wikidata
+Rob Walton & family,Q736477,sibling,Q289571,Alice Walton,"American heiress to the fortune of Wal-Mart Stores, Inc.",person,,,wikidata
+Rob Walton & family,Q736477,father,Q497827,Sam Walton,American businessman (1918–1992),person,,,wikidata
+Rob Walton & family,Q736477,educated_at,Q1149089,Columbia Law School,law school of Columbia University,entity,United States,,wikidata
+Rob Walton & family,Q736477,owner_of,Q17343056,Walton Enterprises,Family office of the Waltons,company,,,wikidata
+Rob Walton & family,Q736477,mother,Q256075,Helen Walton,co-owner and cofounder of Walmart Inc.,person,,,wikidata
+Rob Walton & family,Q736477,sibling,Q484669,John T. Walton,American war veteran; son of Walmart founder Sam Walton (1946–2005),person,,,wikidata
+Rob Walton & family,Q736477,sibling,Q741784,Jim Walton,American businessman,person,,,wikidata
+Alice Walton,Q289571,educated_at,Q1311379,Trinity University,"university in San Antonio, Texas",university,United States,higher education,wikidata
+Alice Walton,Q289571,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Alice Walton,Q289571,father,Q497827,Sam Walton,American businessman (1918–1992),person,,,wikidata
+Alice Walton,Q289571,owner_of,Q17343056,Walton Enterprises,Family office of the Waltons,company,,,wikidata
+Alice Walton,Q289571,owner_of,Q2855146,Portrait of Professor Benjamin H. Rand,painting by Thomas Eakins,entity,United States,,wikidata
+Alice Walton,Q289571,mother,Q256075,Helen Walton,co-owner and cofounder of Walmart Inc.,person,,,wikidata
+Alice Walton,Q289571,sibling,Q736477,S. Robson Walton,American billionaire and heir,person,,,wikidata
+Alice Walton,Q289571,sibling,Q484669,John T. Walton,American war veteran; son of Walmart founder Sam Walton (1946–2005),person,,,wikidata
+Alice Walton,Q289571,sibling,Q741784,Jim Walton,American businessman,person,,,wikidata
+Alice Walton,Q289571,founded,Q1142334,Crystal Bridges Museum of American Art,"art museum in Bentonville, Arkansas",entity,United States,,wikidata
+Alice Walton,Q289571,founded,Q23777930,Llama Company,former American investment bank founded by Alice Walton,company,,investment bank,wikidata
+Phil Knight & family,Q557305,educated_at,Q861888,Oregon State University,"public research university in Corvallis, Oregon, United States",university,United States,,wikidata
+Phil Knight & family,Q557305,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Phil Knight & family,Q557305,educated_at,Q766145,University of Oregon,"public research university in Eugene, Oregon, USA",university,United States,,wikidata
+Phil Knight & family,Q557305,father,Q8019802,William W. Knight,American lawyer and politician (1909-1981),person,,,wikidata
+Phil Knight & family,Q557305,mother,Q107539681,Lota Cloy Hatfield,,person,,,wikidata
+Phil Knight & family,Q557305,educated_at,Q5132154,Cleveland High School,"high school in Oregon, United States",entity,United States,,wikidata
+Phil Knight & family,Q557305,employer,Q327247,ASICS,Japanese athletic equipment company,company,United States,textile industry,wikidata
+Phil Knight & family,Q557305,educated_at,Q41506,Stanford University,"private research university in Stanford, California, USA",university,United States,higher education,wikidata
+Phil Knight & family,Q557305,child,Q107539165,Matthew Knight,,person,,,wikidata
+Phil Knight & family,Q557305,child,Q7836302,Travis Knight,"American animator, producer, director, and former rapper",person,,,wikidata
+Phil Knight & family,Q557305,educated_at,Q19866455,Charles H. Lundquist College of Business,"college within University of Oregon, in Eugene, Oregon",entity,United States,,wikidata
+Phil Knight & family,Q557305,founded,Q483915,Nike,American athletic equipment company,company,United States,clothing industry,wikidata
+Phil Knight & family,Q557305,founded,Q1314323,Laika,American stop-motion animation studio,entity,United States,film industry,wikidata
+Zhang Yiming,Q25252626,educated_at,wiki_nankai_university,Nankai University,(from Wikipedia infobox),university,,,wikipedia
+Dieter Schwarz,Q130769241,child,wiki_2_daughters,2 daughters,(from Wikipedia infobox),person,,,wikipedia
+François Pinault & family,Q1451167,owner_of,Q2968952,Q2968952,,entity,France,,wikidata
+François Pinault & family,Q1451167,child,Q106578009,Dominique Pinault,,person,,,wikidata
+François Pinault & family,Q1451167,father,Q106577957,François Pinault,4 Dec 1896 - 4 Sep 1959,person,,,wikidata
+François Pinault & family,Q1451167,member_of_org,Q2867737,association of large french companies,French organisation,nonprofit,France,"business and professional associations, unions",wikidata
+François Pinault & family,Q1451167,child,Q106577999,Laurence Pinault,President of the Board of Directors of the Marigny theater,person,,,wikidata
+François Pinault & family,Q1451167,owner_of,Q1090583,Château Latour,winery,entity,France,,wikidata
+François Pinault & family,Q1451167,owner_of,Q2971305,Château de la Mormaire,,entity,France,,wikidata
+François Pinault & family,Q1451167,member_of_org,Q2980182,Club des Trente,,entity,France,,wikidata
+François Pinault & family,Q1451167,child,Q1371822,François-Henri Pinault,French businessman (born 1962),person,,,wikidata
+François Pinault & family,Q1451167,mother,Q106577955,Eugénie Pinault,,person,,,wikidata
+François Pinault & family,Q1451167,spouse,Q106578098,Louise Gautier,,person,,,wikidata
+François Pinault & family,Q1451167,educated_at,Q3268928,Lycée Saint-Martin,"French school in Rennes, France",entity,France,,wikidata
+François Pinault & family,Q1451167,founded,Q931207,Kering,French business (1962-),company,France,activities of head offices,wikidata
+François Pinault & family,Q1451167,founded,Q2866000,Groupe Artémis,French holding company,company,France,holding company activities,wikidata
+François Pinault & family,Q1451167,founded,Q2278052,Pinault Collection,Art company of the Pinault family.,entity,,,wikidata
+Klaus-Michael Kuehne,Q97739,employer,Q671267,Kuehne + Nagel,global logistics company based in Switzerland,company,Switzerland,freight transport,wikidata
+Klaus-Michael Kuehne,Q97739,participated_in,Q114717234,World Economic Forum Annual Meeting 2018,,entity,,,wikidata
+Klaus-Michael Kuehne,Q97739,educated_at,Q18625342,Heinrich-Hertz-Schule,"secondary school in Hamburg, Germany",school,Germany,,wikidata
+Klaus-Michael Kuehne,Q97739,owner_of,Q42419453,HSV Fußball AG,"stock corporation, whose shares are owned by Hamburger SV e. V., Kühne Holding AG and various minority shareholders. It runs the professional football department and the youth departments from the U16 onwards at HSV",entity,,,wikidata
+Klaus-Michael Kuehne,Q97739,father,Q22001178,Alfred Kühne,German businessman,person,,,wikidata
+Giovanni Ferrero,Q3767222,educated_at,Q6511142,Lebanon Valley College,"private college in Pennsylvania, USA",school,United States,higher education,wikidata
+Giovanni Ferrero,Q3767222,father,Q251751,Michele Ferrero,Italian entrepreneur (1925-2015),person,,,wikidata
+Giovanni Ferrero,Q3767222,sibling,Q515349,Pietro Ferrero Jr.,Italian businessman,person,,,wikidata
+Giovanni Ferrero,Q3767222,mother,Q22277798,Maria Franca Fissolo,Italian businesswoman,person,,,wikidata
+Giovanni Ferrero,Q3767222,position_held,Q269792,Ferrero SpA,Italian manufacturer of chocolate and confectionery products,company,Italy,food industry,wikidata
+Lee Shau Kee,Q716047,owner_of,Q1604969,KOLOUR,Citistore,company,Hong Kong,real estate industry,wikidata
+Lee Shau Kee,Q716047,child,Q6775988,Martin Lee,Hong Kong businessman (1971-),person,,,wikidata
+Lee Shau Kee,Q716047,child,Q7175408,Peter Lee Ka-kit,Hong Kong businessman,person,,,wikidata
+Lee Shau Kee,Q716047,founded,Q7638341,Sun Hung Kai & Co.,listed non-bank financial corporation in Hong Kong,company,People's Republic of China,financial services,wikidata
+Lee Shau Kee,Q716047,founded,Q1789188,Sun Hung Kai Properties,Hong Kong real estate developer,company,Hong Kong,real estate industry,wikidata
+Lee Shau Kee,Q716047,founded,Q1604969,KOLOUR,Citistore,company,Hong Kong,real estate industry,wikidata
+Lee Shau Kee,Q716047,position_held,Q1604969,KOLOUR,Citistore,company,Hong Kong,real estate industry,wikidata
+Lee Shau Kee,Q716047,founded,Q5713273,Henderson China Holdings Ltd.,Chinese real estate developer,company,People's Republic of China,,wikidata
+Jeff Yass,Q6175302,member_of_org,Q1051256,Cato Institute,American libertarian think tank,nonprofit,United States,,wikidata
+Jeff Yass,Q6175302,founded,Q7649307,Susquehanna International Group,Trading firm,company,,investment,wikidata
+Jeff Yass,Q6175302,educated_at,wiki_binghamton_university,Binghamton University,(from Wikipedia infobox),university,,,wikipedia
+Jeff Yass,Q6175302,educated_at,wiki_new_york_university,New York University,(from Wikipedia infobox),university,,,wikipedia
+Jeff Yass,Q6175302,spouse,wiki_janine_coslett,Janine Coslett,(from Wikipedia infobox),person,,,wikipedia
+Jim Simons,Q560847,educated_at,Q168756,"University of California, Berkeley","public university in Berkeley, California, USA",entity,United States,,wikidata
+Jim Simons,Q560847,employer,Q13371,Harvard University,"private university in Cambridge, Massachusetts",university,United States,higher education,wikidata
+Jim Simons,Q560847,employer,Q49108,Massachusetts Institute of Technology,"private university in Cambridge, Massachusetts, USA, founded 1861",university,United States,higher education,wikidata
+Jim Simons,Q560847,educated_at,Q49108,Massachusetts Institute of Technology,"private university in Cambridge, Massachusetts, USA, founded 1861",university,United States,higher education,wikidata
+Jim Simons,Q560847,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Jim Simons,Q560847,member_of_org,Q270794,National Academy of Sciences,science branch of the United States National Academies,entity,United States,,wikidata
+Jim Simons,Q560847,employer,Q262854,University of Lancaster,"research university in Lancaster, United Kingdom",university,United Kingdom,,wikidata
+Jim Simons,Q560847,spouse,Q14250,Barbara Simons,American computer scientist,person,,,wikidata
+Jim Simons,Q560847,spouse,Q117249182,Marilyn Simons,"President, Simons Foundation",person,,,wikidata
+Jim Simons,Q560847,child,Q30122788,Nat Simons,American businessman,person,,,wikidata
+Jim Simons,Q560847,founded,Q6786774,Math for America,"organization in New York, United States",nonprofit,United States,,wikidata
+Jim Simons,Q560847,founded,Q3424738,Renaissance Technologies,American hedge fund firm,company,United States,hedge fund,wikidata
+Jim Simons,Q560847,board_chair_of,Q3424738,Renaissance Technologies,American hedge fund firm,company,United States,hedge fund,wikidata
+Jim Simons,Q560847,founded,Q28148561,Simons Foundation,"nonprofit organization in New York, United States",entity,United States,,wikidata
+Stephen Schwarzman,Q552465,educated_at,Q49126,Harvard Business School,"business school in Boston, Massachusetts, USA",org,United States,,wikidata
+Stephen Schwarzman,Q552465,employer,Q49112,Yale University,"private university in New Haven, Connecticut",university,United States,higher education,wikidata
+Stephen Schwarzman,Q552465,educated_at,Q4667874,Abington Senior High School,"public school in Abington, Montgomery County, Pennsylvania, United States",entity,United States,,wikidata
+Stephen Schwarzman,Q552465,educated_at,Q49112,Yale University,"private university in New Haven, Connecticut",university,United States,higher education,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114717220,World Economic Forum Annual Meeting 2004,,entity,,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114717230,World Economic Forum Annual Meeting 2014,,entity,,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114717231,World Economic Forum Annual Meeting 2015,,entity,,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114717229,World Economic Forum Annual Meeting 2013,,entity,,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114717234,World Economic Forum Annual Meeting 2018,,entity,,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114717235,World Economic Forum Annual Meeting 2019,,entity,,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114717232,World Economic Forum Annual Meeting 2016,,entity,,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114717233,World Economic Forum Annual Meeting 2017,,entity,,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114717236,World Economic Forum Annual Meeting 2020,,entity,,,wikidata
+Stephen Schwarzman,Q552465,educated_at,Q2599077,Yale College,Yale University's undergraduate liberal arts college,entity,United States,,wikidata
+Stephen Schwarzman,Q552465,child,Q19309867,Teddy Schwarzman,American film producer and former lawyer,person,,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114867875,FII 6th Edition in Riyadh,,entity,Saudi Arabia,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q116813843,Global Conference 2019,conference,entity,,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114874094,FII 3rd Edition in Riyadh,,entity,Saudi Arabia,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114874095,FII 4th Edition in Riyadh,,entity,Saudi Arabia,,wikidata
+Stephen Schwarzman,Q552465,participated_in,Q114874096,FII 5th Edition in Riyadh,,entity,Saudi Arabia,,wikidata
+Stephen Schwarzman,Q552465,educated_at,Q5230230,Davenport College,residential college at Yale University,entity,United States,,wikidata
+Stephen Schwarzman,Q552465,position_held,Q1255921,president,leader of an organization,entity,,,wikidata
+Stephen Schwarzman,Q552465,child,Q97446528,Zibby Owens,American writer and podcaster,person,,,wikidata
+Stephen Schwarzman,Q552465,founded,Q880942,Blackstone Inc.,American alternative investment company,company,United States,financial services,wikidata
+Stephen Schwarzman,Q552465,position_held,Q880942,Blackstone Inc.,American alternative investment company,company,United States,financial services,wikidata
+Stephen Schwarzman,Q552465,board_chair_of,Q1631981,John F. Kennedy Center for the Performing Arts,"performing arts center in Washington, D.C., United States",nonprofit,United States,,wikidata
+Stephen Schwarzman,Q552465,board_chair_of,Q30693303,Strategic and Policy Forum,U.S. presidential business forum,entity,United States,,wikidata
+Susanne Klatten,Q289590,spouse,Q2561068,Werner E. Klatten,,person,,,wikidata
+Susanne Klatten,Q289590,sibling,Q75900,Stefan Quandt,German businessman,person,,,wikidata
+Susanne Klatten,Q289590,educated_at,Q869975,Kaiserin-Friedrich-Gymnasium,"school in Bad Homburg vor der Höhe, Hesse, Germany",school,Germany,,wikidata
+Susanne Klatten,Q289590,father,Q72524,Herbert Quandt,German businessman (1910–1982),person,,,wikidata
+Susanne Klatten,Q289590,educated_at,Q2010561,University of Buckingham,"private university in Buckinghamshire, UK",university,United Kingdom,,wikidata
+Susanne Klatten,Q289590,educated_at,Q667972,International Institute for Management Development,"business school in Lausanne, Switzerland",university,Switzerland,,wikidata
+Susanne Klatten,Q289590,mother,Q75882,Johanna Quandt,German businesswoman (1926-2015),person,,,wikidata
+Susanne Klatten,Q289590,position_held,Q320207,SGL Carbon SE,German maufacturing company,company,Germany,specialty chemicals,wikidata
+Susanne Klatten,Q289590,founded,Q136786373,Q136786373,,nonprofit,Germany,,wikidata
+Susanne Klatten,Q289590,position_held,Q136786373,Q136786373,,nonprofit,Germany,,wikidata
+Gina Rinehart,Q242982,child,Q125493364,Bianca Rinehart,,person,,,wikidata
+Gina Rinehart,Q242982,child,Q20684250,John Hancock,West Australian mining magnate,person,,,wikidata
+Gina Rinehart,Q242982,educated_at,Q7593374,St Hilda's Anglican School for Girls,"independent primary and secondary school in Mosman Park, WA, Australia",entity,Australia,,wikidata
+Gina Rinehart,Q242982,employer,Q5647056,Hancock Prospecting,Australian mining and agriculture company,company,Australia,mining,wikidata
+Gina Rinehart,Q242982,father,Q1804844,Lang Hancock,Australian businessman (1909–1992),person,,,wikidata
+Gina Rinehart,Q242982,board_chair_of,Q5647056,Hancock Prospecting,Australian mining and agriculture company,company,Australia,mining,wikidata
+William Ding,Q5278137,position_held,Q51078983,member of the National Committee of the Chinese People's Political Consultative Conference,,entity,People's Republic of China,,wikidata
+William Ding,Q5278137,educated_at,Q5971900,University of Electronic Science and Technology of China,a key multidisciplinary research-oriented university,university,People's Republic of China,,wikidata
+William Ding,Q5278137,founded,Q196259,NetEase,Chinese Internet technology company,company,Cayman Islands,technology industry,wikidata
+William Ding,Q5278137,position_held,Q196259,NetEase,Chinese Internet technology company,company,Cayman Islands,technology industry,wikidata
+Germán Larrea Mota Velasco & family,Q1395411,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Germán Larrea Mota Velasco & family,Q1395411,educated_at,Q7894232,Universidad Anáhuac,Private university in Mexico,entity,Mexico,,wikidata
+Germán Larrea Mota Velasco & family,Q1395411,owner_of,Q135991992,Q135991992,,company,Mexico,,wikidata
+Germán Larrea Mota Velasco & family,Q1395411,mother,Q52431402,Sara Mota de Larrea,"Mexican billionaire, major owner of Grupo México",person,,,wikidata
+Germán Larrea Mota Velasco & family,Q1395411,position_held,Q623591,Grupo México,company,company,Mexico,mining,wikidata
+Germán Larrea Mota Velasco & family,Q1395411,position_held,Q977145,Ferromex,Mexican railway company,entity,Mexico,,wikidata
+Shiv Nadar,Q3522726,sibling,Q17460795,S N Balakrishnan,Indian academic,person,,,wikidata
+Shiv Nadar,Q3522726,educated_at,Q7120651,PSG College of Technology,"Engineering college in Coimbatore, India",entity,India,,wikidata
+Shiv Nadar,Q3522726,participated_in,Q114717230,World Economic Forum Annual Meeting 2014,,entity,,,wikidata
+Shiv Nadar,Q3522726,educated_at,Q7829974,Town Higher Secondary School,"school in Kumbakonam, Tamil Nadu, India",entity,India,,wikidata
+Shiv Nadar,Q3522726,educated_at,Q4743438,"American College, Madurai",co-educational college in India,entity,India,,wikidata
+Shiv Nadar,Q3522726,mother,Q105771399,Vamasundari Devi,,person,,,wikidata
+Shiv Nadar,Q3522726,child,Q7368846,Roshni Nadar,Indian businesswoman,person,,,wikidata
+Shiv Nadar,Q3522726,spouse,Q6414815,Kiran Nadar,Indian art collector and philanthropist,person,,,wikidata
+Shiv Nadar,Q3522726,father,Q105771416,Sivasubramaniya Nadar,,person,,,wikidata
+Shiv Nadar,Q3522726,educated_at,Q3276104,Madurai Kamaraj University,"state public university in Madurai, Tamil Nadu, India",entity,India,,wikidata
+Shiv Nadar,Q3522726,founded,Q5629103,HCL Technologies,"information technology consulting, outsourcing services and software development company",company,India,software development,wikidata
+Shiv Nadar,Q3522726,founded,Q5629100,HCL Infosystems,,company,,,wikidata
+Shiv Nadar,Q3522726,founded,Q1418936,HCL Enterprise,,company,,,wikidata
+Low Tuck Kwong,Q1659240,member_of_org,Q117864911,Indonesian Chinese Entrepreneur Association,,entity,Indonesia,,wikidata
+Low Tuck Kwong,Q1659240,child,Q118630449,Low Yi Ngo,,person,,,wikidata
+Low Tuck Kwong,Q1659240,child,Q118631177,Elaine Low,,person,,,wikidata
+Low Tuck Kwong,Q1659240,position_held,Q118630569,PT Bara Tabang,,entity,Indonesia,,wikidata
+Thomas Peterffy,Q7793127,founded,Q20011294,Interactive Brokers,American multinational brokerage firm,company,United States,financial services,wikidata
+Thomas Peterffy,Q7793127,educated_at,wiki_new_york_university,New York University,(from Wikipedia infobox),university,,,wikipedia
+Thomas Peterffy,Q7793127,spouse,wiki_dale_mcdonald,Dale McDonald,(from Wikipedia infobox),person,,,wikipedia
+Andrey Melnichenko & family,Q502071,spouse,Q15137788,Aleksandra Melnichenko,Serbian model,person,,,wikidata
+Andrey Melnichenko & family,Q502071,owner_of,Q4418250,Siberian Coal Energy Company,Russian business,company,Russia,coal industry,wikidata
+Andrey Melnichenko & family,Q502071,educated_at,Q2004114,Plekhanov Russian Economic University,university in Russia,university,Russia,,wikidata
+Andrey Melnichenko & family,Q502071,educated_at,Q13164,Lomonosov Moscow State University,"public research university in Moscow, Russia",university,Russia,,wikidata
+Andrey Melnichenko & family,Q502071,owner_of,Q21064707,White Pearl,sail-assisted motor yacht built in Kiel by Nobiskrug,entity,Bermuda,,wikidata
+Andrey Melnichenko & family,Q502071,owner_of,Q905159,EuroChem,company,company,,chemical industry,wikidata
+Andrey Melnichenko & family,Q502071,owner_of,Q300311,A,motor yacht built in 2008,entity,,,wikidata
+Andrey Melnichenko & family,Q502071,founded,Q4418250,Siberian Coal Energy Company,Russian business,company,Russia,coal industry,wikidata
+Andrey Melnichenko & family,Q502071,founded,Q905159,EuroChem,company,company,,chemical industry,wikidata
+Andrey Melnichenko & family,Q502071,position_held,Q905159,EuroChem,company,company,,chemical industry,wikidata
+Stefan Quandt,Q75900,educated_at,Q309988,Karlsruhe Institute of Technology,"technical university and research center in Karlsruhe, Germany",org,Germany,research,wikidata
+Stefan Quandt,Q75900,owner_of,Q26678,BMW,"German automobile manufacturer, and conglomerate",company,Germany,automotive industry,wikidata
+Stefan Quandt,Q75900,educated_at,Q869975,Kaiserin-Friedrich-Gymnasium,"school in Bad Homburg vor der Höhe, Hesse, Germany",school,Germany,,wikidata
+Stefan Quandt,Q75900,father,Q72524,Herbert Quandt,German businessman (1910–1982),person,,,wikidata
+Stefan Quandt,Q75900,sibling,Q289590,Susanne Klatten,German businesswoman,person,,,wikidata
+Stefan Quandt,Q75900,mother,Q75882,Johanna Quandt,German businesswoman (1926-2015),person,,,wikidata
+MacKenzie Scott,Q10322797,spouse,Q312556,Jeff Bezos,American business magnate (born 1964),person,,,wikidata
+MacKenzie Scott,Q10322797,educated_at,Q1630782,Hotchkiss School,"school in Lakeville, Connecticut",entity,United States,,wikidata
+MacKenzie Scott,Q10322797,educated_at,Q21578,Princeton University,"private Ivy League research university in Princeton, New Jersey, United States",university,United States,higher education,wikidata
+MacKenzie Scott,Q10322797,spouse,Q5213754,Dan Jewett,American journalist,person,,,wikidata
+MacKenzie Scott,Q10322797,child,Q102433534,Preston Bezos,first son of Jeff Bezos,person,,,wikidata
+MacKenzie Scott,Q10322797,child,Q102433590,adoptive daughter of Jeff Bezos,adopted daughter of Jeff Bezos,person,,,wikidata
+MacKenzie Scott,Q10322797,child,Q102433548,second son of Jeff Bezos,son of Jeff Bezos,person,,,wikidata
+MacKenzie Scott,Q10322797,child,Q102433555,third son of Jeff Bezos,son of Jeff Bezos,person,,,wikidata
+MacKenzie Scott,Q10322797,founded,Q130426051,Yield Giving,American philanthropy founded by MacKenzie Scott,org,United States,,wikidata
+MacKenzie Scott,Q10322797,founded,Q19865877,Bystander Revolution,organization,org,United States,,wikidata
+R. Budi Hartono,Q2156645,spouse,Q100900659,Widowati Hartono,,person,,,wikidata
+R. Budi Hartono,Q2156645,educated_at,Q4200627,Diponegoro University,"national university in Central Java, Indonesia",university,Indonesia,,wikidata
+R. Budi Hartono,Q2156645,father,Q7078539,Oei Wie Gwan,Chinese-Indonesian businessman and founder of Djarum,person,,,wikidata
+R. Budi Hartono,Q2156645,child,Q93085730,Victor Hartono,president director of Djarum Foundation,person,,,wikidata
+R. Budi Hartono,Q2156645,child,Q93085636,Martin Hartono,Indonesian businessman,person,,,wikidata
+R. Budi Hartono,Q2156645,owner_of,Q55264501,Djarum Group,,company,,,wikidata
+R. Budi Hartono,Q2156645,mother,Q102369983,Goei Tjoe Nio,,person,,,wikidata
+R. Budi Hartono,Q2156645,sibling,Q6828395,Michael Bambang Hartono,Indonesian businessman,person,,,wikidata
+R. Budi Hartono,Q2156645,child,Q93085224,Armand Wahyudi Hartono,"Director, PT Bank Central Asia Tbk.",person,,,wikidata
+Vladimir Potanin,Q739315,educated_at,Q322964,Moscow State Institute of International Relations,diplomatic school of the Ministry of Foreign Affairs of Russia,university,Russia,,wikidata
+Vladimir Potanin,Q739315,member_of_org,Q4330221,fourth Civic Chamber of the Russian Federation,2012–2015,entity,,,wikidata
+Vladimir Potanin,Q739315,owner_of,Q1534233,Interros,company,company,Russia,financial services,wikidata
+Vladimir Potanin,Q739315,member_of_org,Q4330218,first Civic Chamber of the Russian Federation,,entity,Russia,,wikidata
+Vladimir Potanin,Q739315,member_of_org,Q4330219,third Civic Chamber of the Russian Federation,2010–2012,entity,,,wikidata
+Vladimir Potanin,Q739315,child,Q47453423,Anastasia Potanina,,person,,,wikidata
+Vladimir Potanin,Q739315,position_held,Q1965788,First Deputy Chairman of the Government of the Russian Federation,member of the Russian Government,entity,Russia,,wikidata
+Vladimir Potanin,Q739315,member_of_org,Q4330217,second Civic Chamber of the Russian Federation,2008–2010,entity,Russia,,wikidata
+Vladimir Potanin,Q739315,child,Q115727797,Ivan Potanin,Russian sportperson,person,,,wikidata
+Vladimir Potanin,Q739315,founded,Q1534233,Interros,company,company,Russia,financial services,wikidata
+Vladimir Potanin,Q739315,position_held,Q1534233,Interros,company,company,Russia,financial services,wikidata
+Vladimir Potanin,Q739315,founded,Q4087915,Vladimir Potanin Foundation,private foundation,nonprofit,Russia,charity,wikidata
+Jack Ma,Q1137062,position_held,Q37226,teacher,"person who helps others to acquire knowledge, competences or values",entity,,,wikidata
+Jack Ma,Q1137062,child,Q105037371,Ma Yuanbao,daughter of businessman Jack Ma,person,,,wikidata
+Jack Ma,Q1137062,child,Q105037369,Ma Yuankun,son of businessman Jack Ma,person,,,wikidata
+Jack Ma,Q1137062,participated_in,Q114717231,World Economic Forum Annual Meeting 2015,,entity,,,wikidata
+Jack Ma,Q1137062,participated_in,Q114717234,World Economic Forum Annual Meeting 2018,,entity,,,wikidata
+Jack Ma,Q1137062,participated_in,Q114717235,World Economic Forum Annual Meeting 2019,,entity,,,wikidata
+Jack Ma,Q1137062,participated_in,Q114717232,World Economic Forum Annual Meeting 2016,,entity,,,wikidata
+Jack Ma,Q1137062,participated_in,Q114717233,World Economic Forum Annual Meeting 2017,,entity,,,wikidata
+Jack Ma,Q1137062,educated_at,Q673841,Cheung Kong Graduate School of Business,"Private graduate school of business in Beijing, China",entity,People's Republic of China,,wikidata
+Jack Ma,Q1137062,mother,Q105037384,Cui Wencai,,person,,,wikidata
+Jack Ma,Q1137062,educated_at,Q5648125,Hangzhou Normal University,university in China,university,People's Republic of China,,wikidata
+Jack Ma,Q1137062,father,Q105037391,Ma Laifa,,person,,,wikidata
+Jack Ma,Q1137062,participated_in,Q116672235,IMF 2018 Annual Meetings,,entity,,,wikidata
+Jack Ma,Q1137062,position_held,Q428322,président-directeur général,CEO position in France,entity,,,wikidata
+Jack Ma,Q1137062,spouse,Q23011253,Zhang Ying,Jack Ma's wife,person,,,wikidata
+Jack Ma,Q1137062,founded,Q16947973,Cainiao,package delivery service in China,company,,logistics,wikidata
+Jack Ma,Q1137062,founded,Q513307,alibaba.com,B2B website owned by Alibaba Group,company,,e-commerce,wikidata
+Jack Ma,Q1137062,founded,Q493556,Alipay,third-party online payment platform in China,entity,,financial services,wikidata
+Jack Ma,Q1137062,founded,Q1359568,Alibaba Group,Chinese multinational technology company,company,People's Republic of China,e-commerce,wikidata
+Jack Ma,Q1137062,founded,Q17278380,Breakthrough Prize in Mathematics,mathematics award,entity,Russia,,wikidata
+Jack Ma,Q1137062,founded,Q21979415,Ant Group,Chinese company,company,People's Republic of China,financial services,wikidata
+Jack Ma,Q1137062,founded,Q45310290,New Horizons in Mathematics Prize,Mathematics award for early-career researchers,entity,,,wikidata
+He Xiangjian & family,Q1515641,founded,Q2609533,Midea,Chinese electrical appliance manufacturer,company,People's Republic of China,industrial manufacturing,wikidata
+He Xiangjian & family,Q1515641,spouse,wiki_married,Married,(from Wikipedia infobox),person,,,wikipedia
+Iris Fontbona & family,Q19518169,spouse,Q525025,Andrónico Lukšić,Chilean businessman (1926–2005),person,,,wikidata
+Iris Fontbona & family,Q19518169,child,Q5928591,Jean-Paul Luksic Fontbona,Chilean heir and businessman,person,,,wikidata
+Iris Fontbona & family,Q19518169,spouse,wiki_andr_nico_luksic_abaroa,Andrónico Luksic Abaroa,(from Wikipedia infobox),person,,,wikipedia
+Iris Fontbona & family,Q19518169,child,wiki_including_jean_paul_luksic_fontbona,including Jean-Paul Luksic Fontbona,(from Wikipedia infobox),person,,,wikipedia
+Michael Hartono,Q106678612,spouse,Q100900833,Shannon Margaret Hartono,Vice President at Time International,person,,,wikidata
+James Ratcliffe,Q1440023,educated_at,Q223429,University of Birmingham,"university in Birmingham, England, United Kingdom",entity,United Kingdom,,wikidata
+James Ratcliffe,Q1440023,educated_at,Q4899415,Beverley Grammar School,"school in East Riding of Yorkshire, UK",entity,United Kingdom,,wikidata
+James Ratcliffe,Q1440023,educated_at,Q1481050,London Business School,business school affiliated to the University of London,university,United Kingdom,,wikidata
+James Ratcliffe,Q1440023,employer,Q673231,Ineos,privately owned multinational chemicals company,company,United Kingdom,petroleum industry,wikidata
+James Ratcliffe,Q1440023,employer,Q379801,Advent International,American global private equity firm,company,United States,,wikidata
+James Ratcliffe,Q1440023,founded,Q673231,Ineos,privately owned multinational chemicals company,company,United Kingdom,petroleum industry,wikidata
+James Ratcliffe,Q1440023,position_held,Q673231,Ineos,privately owned multinational chemicals company,company,United Kingdom,petroleum industry,wikidata
+Wang Chuanfu,Q716030,employer,Q2608329,Q2608329,Chinese battery and electric vehicles manufacturer,company,People's Republic of China,battery industry,wikidata
+Wang Chuanfu,Q716030,owner_of,Q2608329,Q2608329,Chinese battery and electric vehicles manufacturer,company,People's Republic of China,battery industry,wikidata
+Wang Chuanfu,Q716030,educated_at,Q5061828,Central South University,national university of China,university,People's Republic of China,,wikidata
+Wang Chuanfu,Q716030,position_held,Q2608329,Q2608329,Chinese battery and electric vehicles manufacturer,company,People's Republic of China,battery industry,wikidata
+Wang Chuanfu,Q716030,founded,Q27423,BYD Auto,Chinese automobile manufacturer,company,People's Republic of China,automotive industry,wikidata
+Wang Chuanfu,Q716030,position_held,Q27423,BYD Auto,Chinese automobile manufacturer,company,People's Republic of China,automotive industry,wikidata
+Harold Hamm & family,Q1585842,educated_at,Q5378873,Enid High School,"American public secondary school in Enid, Oklahoma USA",entity,United States,,wikidata
+Harold Hamm & family,Q1585842,educated_at,Q7185942,Phillips University,"American a private liberal arts institution in Enid, Oklahoma USA",university,United States,,wikidata
+Harold Hamm & family,Q1585842,founded,Q5165314,Continental Resources,American oil and natural gas company,company,United States,extraction of crude petroleum and natural gas,wikidata
+David Tepper,Q459538,employer,Q193326,Goldman Sachs,American investment bank,company,United States,"financial service activities, except insurance and pension funding",wikidata
+David Tepper,Q459538,educated_at,Q235034,University of Pittsburgh,"state-related research university located in Pittsburgh, Pennsylvania, United States",university,United States,,wikidata
+David Tepper,Q459538,educated_at,Q7701381,Tepper School of Business,business school of Carnegie Mellon University,entity,United States,,wikidata
+David Tepper,Q459538,owner_of,Q330120,Carolina Panthers,"National Football League franchise in Charlotte, North Carolina",entity,United States,,wikidata
+David Tepper,Q459538,educated_at,Q15265769,Peabody High School,"high school in Pennsylvania, United States",entity,United States,,wikidata
+David Tepper,Q459538,owner_of,Q4780897,Appaloosa Management,American hedge fund,company,United States,hedge fund,wikidata
+David Tepper,Q459538,founded,Q4780897,Appaloosa Management,American hedge fund,company,United States,hedge fund,wikidata
+David Tepper,Q459538,position_held,Q4780897,Appaloosa Management,American hedge fund,company,United States,hedge fund,wikidata
+Gennady Timchenko,Q1502398,owner_of,Q15910944,Volga Group,private investment vehicle managing assets on behalf of Gennady Timchenko,company,,,wikidata
+Gennady Timchenko,Q1502398,educated_at,Q1628544,Baltic State Technical University,university,university,Russia,,wikidata
+Gennady Timchenko,Q1502398,child,Q100604499,Ksenia Frank,Russian businesswoman,person,,,wikidata
+Gennady Timchenko,Q1502398,member_of_org,Q110700815,Navalny 35,sanction list of human right abusers,entity,,,wikidata
+Gennady Timchenko,Q1502398,founded,Q665870,Gunvor,commodity trading company,company,Netherlands,energy sector,wikidata
+Daniel Gilbert,Q58496258,educated_at,Q1634522,Université du Québec à Montréal,"university based in Montreal, Quebec, Canada",entity,Canada,,wikidata
+Daniel Gilbert,Q58496258,employer,Q829449,Marie and Louis Pasteur University,French university based in Besançon,university,France,higher education,wikidata
+Lakshmi Mittal,Q191311,employer,Q27893,ArcelorMittal,multinational steel manufacturing corporation,company,Luxembourg,mining industry,wikidata
+Lakshmi Mittal,Q191311,child,Q7914953,Vanisha Mittal,Indian businesswoman,person,,,wikidata
+Lakshmi Mittal,Q191311,educated_at,Q7592175,"St. Xavier's College, Kolkata","College located in Kolkata, India",org,India,,wikidata
+Lakshmi Mittal,Q191311,owner_of,Q27893,ArcelorMittal,multinational steel manufacturing corporation,company,Luxembourg,mining industry,wikidata
+Lakshmi Mittal,Q191311,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Lakshmi Mittal,Q191311,participated_in,Q114717220,World Economic Forum Annual Meeting 2004,,entity,,,wikidata
+Lakshmi Mittal,Q191311,participated_in,Q114717230,World Economic Forum Annual Meeting 2014,,entity,,,wikidata
+Lakshmi Mittal,Q191311,participated_in,Q114717231,World Economic Forum Annual Meeting 2015,,entity,,,wikidata
+Lakshmi Mittal,Q191311,participated_in,Q114717229,World Economic Forum Annual Meeting 2013,,entity,,,wikidata
+Lakshmi Mittal,Q191311,participated_in,Q114717234,World Economic Forum Annual Meeting 2018,,entity,,,wikidata
+Lakshmi Mittal,Q191311,participated_in,Q114717235,World Economic Forum Annual Meeting 2019,,entity,,,wikidata
+Lakshmi Mittal,Q191311,participated_in,Q114717232,World Economic Forum Annual Meeting 2016,,entity,,,wikidata
+Lakshmi Mittal,Q191311,participated_in,Q114717233,World Economic Forum Annual Meeting 2017,,entity,,,wikidata
+Lakshmi Mittal,Q191311,participated_in,Q114717238,World Economic Forum Annual Meeting 2022,,entity,,,wikidata
+Lakshmi Mittal,Q191311,participated_in,Q114717236,World Economic Forum Annual Meeting 2020,,entity,,,wikidata
+Lakshmi Mittal,Q191311,educated_at,Q1145306,University of Calcutta,"state public university in Kolkata, West Bengal, India",university,India,,wikidata
+Lakshmi Mittal,Q191311,owner_of,Q4745956,Amevi,motor yacht built in 2007,entity,Marshall Islands,,wikidata
+Lakshmi Mittal,Q191311,father,Q106481567,Mohan Lal Mittal,,person,,,wikidata
+Lakshmi Mittal,Q191311,member_of_org,Q115725302,ABLF alumni network,,entity,United Arab Emirates,,wikidata
+Lakshmi Mittal,Q191311,child,Q357616,Aditya Mittal,Indian businessman,person,,,wikidata
+Lakshmi Mittal,Q191311,position_held,Q2500495,co-ownership,system whereby two football clubs own the contract of a player jointly,entity,Italy,,wikidata
+Lakshmi Mittal,Q191311,educated_at,Q6020723,Indian Institute of Social Welfare and Business Management,Management Institution in West Bengal,entity,India,,wikidata
+Lakshmi Mittal,Q191311,sibling,Q19561601,Pramod Mittal,Indian Businessman,person,,,wikidata
+Lakshmi Mittal,Q191311,mother,Q106481568,Geeta Mittal,,person,,,wikidata
+Lakshmi Mittal,Q191311,owner_of,Q50810093,Value Holdings II,Luxembourgish holding company,company,Luxembourg,,wikidata
+Lakshmi Mittal,Q191311,spouse,Q106481572,Usha Mittal,,person,,,wikidata
+Lakshmi Mittal,Q191311,position_held,Q2824523,board member,position in an organization,entity,,,wikidata
+Lakshmi Mittal,Q191311,sibling,Q104541091,Seema Mittal,,person,,,wikidata
+Lakshmi Mittal,Q191311,founded,Q27879,Mittal Steel Company,steel producer from India till 2006,company,Netherlands,iron and steel industry,wikidata
+Lakshmi Mittal,Q191311,position_held,Q27879,Mittal Steel Company,steel producer from India till 2006,company,Netherlands,iron and steel industry,wikidata
+Lakshmi Mittal,Q191311,founded,Q27893,ArcelorMittal,multinational steel manufacturing corporation,company,Luxembourg,mining industry,wikidata
+Lakshmi Mittal,Q191311,board_chair_of,Q27893,ArcelorMittal,multinational steel manufacturing corporation,company,Luxembourg,mining industry,wikidata
+Lakshmi Mittal,Q191311,founded,Q132402972,ArcelorMittal Temirtau,,company,Kazakhstan,mining,wikidata
+Savitri Jindal & family,Q541662,child,Q7295449,Ratan Jindal,Indian businessman,person,,,wikidata
+Savitri Jindal & family,Q541662,spouse,Q260004,O. P. Jindal,Indian politician (1930-2005),person,,,wikidata
+Savitri Jindal & family,Q541662,child,Q7402688,Sajjan Jindal,Indian businessman,person,,,wikidata
+Savitri Jindal & family,Q541662,child,Q7077154,Naveen Jindal,Indian politician,person,,,wikidata
+Savitri Jindal & family,Q541662,position_held,Q24497178,Member of the Haryana Legislative Assembly,political position in India,entity,India,,wikidata
+Savitri Jindal & family,Q541662,child,Q16730305,Prithviraj Jindal,businessperson,person,,,wikidata
+Savitri Jindal & family,Q541662,position_held,Q1509905,Jindal Steel,Indian multi-national corporation,company,,iron and steel industry,wikidata
+Steve Cohen,Q512330,educated_at,Q7227035,Polytechnic School,"private K–12 school in Pasadena, California, United States",entity,United States,,wikidata
+Steve Cohen,Q512330,position_held,Q42178,vice president,"officer in government, business or educational institutions",entity,,,wikidata
+Steve Cohen,Q512330,position_held,Q994779,delegate,individual who speaks or acts on behalf of an organization,entity,,,wikidata
+Steve Cohen,Q512330,educated_at,Q5055985,Cecil C. Humphreys School of Law,American law school in Memphis (1962-),entity,United States,,wikidata
+Steve Cohen,Q512330,member_of_org,Q28154497,U.S.-Japan Caucus,political party in United States,entity,Japan,,wikidata
+Steve Cohen,Q512330,position_held,Q13218630,United States representative,elected member of the U.S. House of Representatives,entity,United States,,wikidata
+Steve Cohen,Q512330,position_held,Q18534307,member of the State Senate of Tennessee,position,entity,United States,,wikidata
+Steve Cohen,Q512330,educated_at,Q29052,Vanderbilt University,"private university in Nashville, Tennessee, US",university,United States,higher education,wikidata
+Steve Cohen,Q512330,educated_at,Q5169462,Coral Gables Senior High School,"public secondary school in Coral Gables, Florida, USA",entity,United States,,wikidata
+Steve Cohen,Q512330,educated_at,Q2094177,University of Memphis,"public research university in Memphis, Tennessee, USA",entity,United States,,wikidata
+Steve Cohen,Q512330,position_held,Q524778,commissioner,title given to a member of a commission or to an individual who has been given a commission,entity,,,wikidata
+Steve Cohen,Q512330,member_of_org,Q1125994,Congressional Progressive Caucus,caucus within the Democratic congressional caucus in the United States Congress,entity,United States,,wikidata
+Carl Icahn,Q981479,educated_at,Q21578,Princeton University,"private Ivy League research university in Princeton, New Jersey, United States",university,United States,higher education,wikidata
+Carl Icahn,Q981479,educated_at,Q3100195,Grossman School of Medicine,medical school of New York University,org,United States,,wikidata
+Carl Icahn,Q981479,educated_at,Q5434604,Far Rockaway High School,"public high school in Far Rockaway, Queens, New York City, which operated from 1897 to 2011",entity,United States,,wikidata
+Carl Icahn,Q981479,child,Q16202347,Brett Icahn,American businessman and investor,person,,,wikidata
+Donald Bren,Q554822,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Donald Bren,Q554822,educated_at,Q219563,University of Washington,"public research university in Seattle, Washington, United States",university,United States,,wikidata
+Donald Bren,Q554822,father,Q6861118,Milton H. Bren,American film producer and businessman,person,,,wikidata
+Donald Bren,Q554822,mother,Q6765256,Marion Jorgensen,American philanthropist,person,,,wikidata
+Donald Bren,Q554822,educated_at,Q5473751,University of Washington Michael G. Foster School of Business,business school,entity,United States,,wikidata
+"John Menard, Jr.",Q6248460,educated_at,Q14714594,Regis High School,"Catholic high school in Eau Claire, Wisconsin",entity,United States,,wikidata
+"John Menard, Jr.",Q6248460,educated_at,Q3551771,University of Wisconsin–Eau Claire,"public university in Eau Claire, Wisconsin",university,United States,,wikidata
+"John Menard, Jr.",Q6248460,child,Q2879369,Paul Menard,American racing driver,person,,,wikidata
+"John Menard, Jr.",Q6248460,founded,Q1639897,Menards,American home improvement store chain,company,United States,retail,wikidata
+Rupert Murdoch & family,Q53944,sibling,Q76040517,Anne Kantor,Australian psychotherapist and philanthropist,person,,,wikidata
+Rupert Murdoch & family,Q53944,educated_at,Q34433,University of Oxford,"collegiate research university in Oxford, England",university,United Kingdom,,wikidata
+Rupert Murdoch & family,Q53944,child,Q471851,James Murdoch,British media executive (born 1972),person,,,wikidata
+Rupert Murdoch & family,Q53944,sibling,Q76040516,Janet Calvert-Jones,Australian businesswoman and philanthropist,person,,,wikidata
+Rupert Murdoch & family,Q53944,child,Q23005272,Grace Helen Murdoch,(born 2001),person,,,wikidata
+Rupert Murdoch & family,Q53944,child,Q3215817,Lachlan Murdoch,British-American-Australian businessman (born 1971),person,,,wikidata
+Rupert Murdoch & family,Q53944,educated_at,Q633448,Geelong Grammar School,"boarding school in Victoria, Australia",nonprofit,Australia,,wikidata
+Rupert Murdoch & family,Q53944,position_held,Q140686,chairperson,leading or presiding officer of an organized group,entity,,,wikidata
+Rupert Murdoch & family,Q53944,spouse,Q126360949,Elena Zhukova,wife of Rupert Murdoch,person,,,wikidata
+Rupert Murdoch & family,Q53944,educated_at,Q780745,Worcester College,college of the University of Oxford,entity,United Kingdom,,wikidata
+Rupert Murdoch & family,Q53944,mother,Q713195,Elisabeth Murdoch,Australian philanthropist and mother of international media proprietor Rupert Murdoch (1909-2012),person,,,wikidata
+Rupert Murdoch & family,Q53944,child,Q23005288,Chloe Murdoch,(born 2003),person,,,wikidata
+Rupert Murdoch & family,Q53944,spouse,Q23002984,Patricia Booker,former flight attendant,person,,,wikidata
+Rupert Murdoch & family,Q53944,spouse,Q2213516,Wendi Murdoch,Chinese-American businesswoman (1968-),person,,,wikidata
+Rupert Murdoch & family,Q53944,child,Q26924403,Prudence Murdoch,daughter of Rupert Murdoch,person,,,wikidata
+Rupert Murdoch & family,Q53944,child,Q3051101,Elisabeth Murdoch,Australian television industry and international media executive (born 1968),person,,,wikidata
+Rupert Murdoch & family,Q53944,father,Q3132687,Keith Murdoch,Australian journalist (1885–1952),person,,,wikidata
+Rupert Murdoch & family,Q53944,sibling,Q76061867,Helen Handbury,Australian philanthropist (1929–2004),person,,,wikidata
+Rupert Murdoch & family,Q53944,spouse,Q239476,Jerry Hall,American model,person,,,wikidata
+Rupert Murdoch & family,Q53944,spouse,Q15522089,Anna Murdoch Mann,Scottish journalist and author (1944–2026),person,,,wikidata
+Rupert Murdoch & family,Q53944,founded,Q3496935,Star,American celebrity tabloid magazine,entity,,,wikidata
+Rupert Murdoch & family,Q53944,founded,Q386442,Fox Networks Group,a subsidiary of Walt Disney Direct-to-Consumer & International,company,United States,television,wikidata
+Rupert Murdoch & family,Q53944,founded,Q925249,Fox Entertainment Group,American entertainment company,company,United States,film industry,wikidata
+Rupert Murdoch & family,Q53944,founded,Q23012801,Fox Networks Group Latin America,,entity,,,wikidata
+Rupert Murdoch & family,Q53944,founded,Q185278,News Corporation,multinational media corporation (1980–2013),company,United States,entertainment industry,wikidata
+Rupert Murdoch & family,Q53944,position_held,Q185278,News Corporation,multinational media corporation (1980–2013),company,United States,entertainment industry,wikidata
+Rupert Murdoch & family,Q53944,founded,Q60238941,Fox Corporation,"American mass media company, successor to 21st Century Fox",company,United States,media industry,wikidata
+Rupert Murdoch & family,Q53944,founded,Q918390,Sky Group,British media and telecommunications conglomerate,company,United Kingdom,media industry,wikidata
+Rupert Murdoch & family,Q53944,founded,Q166419,Fox Broadcasting Company,American commercial broadcast television network,entity,United States,,wikidata
+Rupert Murdoch & family,Q53944,founded,Q16606776,Sky Italia (company),Italian company,company,Italy,telecommunications,wikidata
+Rupert Murdoch & family,Q53944,founded,Q14289857,News Corp,American multinational mass media company (2013-),company,United States,journalism,wikidata
+Rupert Murdoch & family,Q53944,position_held,Q14289857,News Corp,American multinational mass media company (2013-),company,United States,journalism,wikidata
+Rupert Murdoch & family,Q53944,founded,Q51381461,Sky España,Spanish pay-TV provider owned by Sky,entity,Spain,,wikidata
+Rupert Murdoch & family,Q53944,founded,Q5476713,21st Century Fox,American multinational mass media corporation (2013–2019),company,United States,journalism,wikidata
+Rupert Murdoch & family,Q53944,founded,Q5476982,Fox Television Stations,television station division of Fox,company,United States,terrestrial television,wikidata
+Rupert Murdoch & family,Q53944,founded,Q796719,Sky Italia,Italian television platform,company,Italy,media industry,wikidata
+Rupert Murdoch & family,Q53944,founded,Q110565573,FX Networks,American mass media company owned by Disney,company,,entertainment,wikidata
+Rupert Murdoch & family,Q53944,founded,Q961065,NDS Group,technology company,company,,,wikidata
+Vicky Safra & family,Q105816537,spouse,Q731621,Joseph Safra,Brazilian banker (1938–2020),person,,,wikidata
+Vicky Safra & family,Q105816537,child,wiki_including_alberto_j_safra,including Alberto J. Safra,(from Wikipedia infobox),person,,,wikipedia
+Renata Kellnerova & family,Q19602629,spouse,Q1395375,Petr Kellner,Czech businessman (1964-2021),person,,,wikidata
+Renata Kellnerova & family,Q19602629,child,Q116054063,Lara Kellnerová,child of Petr Kellner,person,,,wikidata
+Renata Kellnerova & family,Q19602629,child,Q116054091,Marie Isabella Kellnerová,child of Petr Kellner,person,,,wikidata
+Renata Kellnerova & family,Q19602629,owner_of,Q60712251,PPF Holdings,Netherlandese holding company,company,Netherlands,,wikidata
+Renata Kellnerova & family,Q19602629,child,Q23072395,Anna Kellnerová,Czech equestrian,person,,,wikidata
+Renata Kellnerova & family,Q19602629,owner_of,Q1979720,PPF Group,Czech financial group,company,Czech Republic,,wikidata
+Renata Kellnerova & family,Q19602629,founded,Q12040282,Nadace Educa,,org,Czech Republic,,wikidata
+Renata Kellnerova & family,Q19602629,founded,Q7744076,The Kellner Family Foundation,Czech charitable organization,org,Czech Republic,,wikidata
+"Theo Albrecht, Jr. & family",Q18704846,employer,Q125054,Aldi,brand name of two global discount supermarket chains,entity,United States,discount store,wikidata
+"Theo Albrecht, Jr. & family",Q18704846,sibling,Q655637,Berthold Albrecht,German businessman (1954–2012),person,,,wikidata
+"Theo Albrecht, Jr. & family",Q18704846,father,Q57771,Theo Albrecht,German entrepreneur (1922-2010),person,,,wikidata
+"Theo Albrecht, Jr. & family",Q18704846,mother,Q59245705,Cäcilie Albrecht,,person,,,wikidata
+Li Xiting,Q11979011,position_held,Q1144278,diocesan bishop,"bishop in pastoral charge of a diocese, as opposed to a titular bishop",entity,,,wikidata
+Li Xiting,Q11979011,educated_at,wiki_university_of_science_and_technology_of_china,University of Science and Technology of China,(from Wikipedia infobox),university,,,wikipedia
+Eric Schmidt,Q92747,educated_at,Q168756,"University of California, Berkeley","public university in Berkeley, California, USA",entity,United States,,wikidata
+Eric Schmidt,Q92747,employer,Q312,Apple Inc.,"American multinational technology company based in Cupertino, California",company,United States,digital distribution,wikidata
+Eric Schmidt,Q92747,member_of_org,Q1493021,National Academy of Engineering,engineering branch of the United States National Academies,entity,United States,,wikidata
+Eric Schmidt,Q92747,member_of_org,Q7891195,United States President's Council of Advisors on Science and Technology,White House advisory board,org,United States,,wikidata
+Eric Schmidt,Q92747,employer,Q20800404,Alphabet Inc.,American multinational technology conglomerate,company,United States,information technology,wikidata
+Eric Schmidt,Q92747,owner_of,Q20800404,Alphabet Inc.,American multinational technology conglomerate,company,United States,information technology,wikidata
+Eric Schmidt,Q92747,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Eric Schmidt,Q92747,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Eric Schmidt,Q92747,participated_in,Q114717220,World Economic Forum Annual Meeting 2004,,entity,,,wikidata
+Eric Schmidt,Q92747,participated_in,Q114717230,World Economic Forum Annual Meeting 2014,,entity,,,wikidata
+Eric Schmidt,Q92747,participated_in,Q114717231,World Economic Forum Annual Meeting 2015,,entity,,,wikidata
+Eric Schmidt,Q92747,participated_in,Q114717234,World Economic Forum Annual Meeting 2018,,entity,,,wikidata
+Eric Schmidt,Q92747,participated_in,Q114717232,World Economic Forum Annual Meeting 2016,,entity,,,wikidata
+Eric Schmidt,Q92747,participated_in,Q114717233,World Economic Forum Annual Meeting 2017,,entity,,,wikidata
+Eric Schmidt,Q92747,child,Q71579443,Sophie Schmidt,American tech entrepreneur,person,,,wikidata
+Eric Schmidt,Q92747,educated_at,Q21578,Princeton University,"private Ivy League research university in Princeton, New Jersey, United States",university,United States,higher education,wikidata
+Eric Schmidt,Q92747,member_of_org,Q66087960,National Security Commission on Artificial Intelligence,United States Commission tasked with advising the federal government on artificial intelligence,entity,United States,,wikidata
+Eric Schmidt,Q92747,spouse,Q16186882,Wendy Schmidt,philanthropist,person,,,wikidata
+Eric Schmidt,Q92747,employer,Q41506,Stanford University,"private research university in Stanford, California, USA",university,United States,higher education,wikidata
+Eric Schmidt,Q92747,member_of_org,Q63344709,Steering Committee of the Bilderberg Meetings,organisation which plans and organises annual Bilderberg Group conferences,entity,,,wikidata
+Eric Schmidt,Q92747,participated_in,Q116813843,Global Conference 2019,conference,entity,,,wikidata
+Eric Schmidt,Q92747,participated_in,Q116813846,Global Conference 2022,conference,entity,,,wikidata
+Eric Schmidt,Q92747,educated_at,Q8055805,Yorktown High School,"public high school in Arlington County, Virginia",entity,United States,,wikidata
+Eric Schmidt,Q92747,position_held,Q55168644,board of directors member,position held; member of the Board of Directors of an organization,entity,,,wikidata
+Eric Schmidt,Q92747,founded,Q17092916,Schmidt Ocean Institute,oceanographic research foundation,nonprofit,United States,,wikidata
+Eric Schmidt,Q92747,founded,Q5583845,Jigsaw,technology incubator operated by Alphabet,org,United States,,wikidata
+Eric Schmidt,Q92747,founded,Q111146691,Schmidt Futures,American philanthropy,entity,United States,,wikidata
+Eric Schmidt,Q92747,founded,Q45761111,The Eric and Wendy Schmidt Fund for Strategic Innovation,"private foundation in Palo Alto, California, United States",nonprofit,United States,,wikidata
+Eric Schmidt,Q92747,position_held,Q54263821,Relativity Space,American aerospace manufacturer,entity,United States,space industry,wikidata
+Eric Schmidt,Q92747,founded,Q90921713,"H211, LLC",,entity,United States,,wikidata
+Eric Schmidt,Q92747,founded,Q133190183,Schmidt Sciences,philanthropic organization established in 2024,entity,United States,,wikidata
+Stefan Persson,Q732202,sibling,Q4982435,Lottie Tham,"Swedish businesswoman, heiress (H&M), billionaire",person,,,wikidata
+Stefan Persson,Q732202,educated_at,Q221645,Stockholm University,"state university of Stockholm, Sweden",university,Sweden,,wikidata
+Stefan Persson,Q732202,owner_of,Q188326,H&M,Swedish multinational clothing-retail company,company,Sweden,retail,wikidata
+Stefan Persson,Q732202,member_of_org,Q3394637,Royal Swedish Academy of Engineering Sciences,Swedish learned society,entity,Sweden,,wikidata
+Stefan Persson,Q732202,child,Q19060216,Tom Persson,Swedish businessman,person,,,wikidata
+Stefan Persson,Q732202,educated_at,Q3499600,Stockholm Business School,department at the University of Stockholm,entity,Sweden,,wikidata
+Stefan Persson,Q732202,father,Q3544628,Erling Persson,Swedish businessman (1917–2002),person,,,wikidata
+Stefan Persson,Q732202,child,Q16596556,Charlotte Söderström,"Swedish 3rd generation H&M heiress, billionaire",person,,,wikidata
+Stefan Persson,Q732202,sibling,Q18934583,Sian Persson,"Swedish, daughter of H&M founder Erling Persson (1945-1992)",person,,,wikidata
+Stefan Persson,Q732202,child,Q1719952,Karl-Johan Persson,Swedish businessman,person,,,wikidata
+Stefan Persson,Q732202,employer,Q1061504,Stockholm School of Economics,Swedish business school,entity,Sweden,,wikidata
+Pang Kang,Q19893905,spouse,wiki_married,Married,(from Wikipedia infobox),person,,,wikipedia
+Huang Shilin,Q111914923,employer,Q18653563,Contemporary Amperex Technology Co. Limited,Chinese battery company,company,People's Republic of China,Manufacture of batteries and accumulators,wikidata
+Huang Shilin,Q111914923,educated_at,Q5698213,Hefei University of Technology,university in China,university,People's Republic of China,,wikidata
+Dhanin Chearavanont,Q731705,father,Q106680338,Chia Ek Chor,,person,,,wikidata
+Dhanin Chearavanont,Q731705,child,Q7644370,Suphachai Chearavanont,businessperson,person,,,wikidata
+Dhanin Chearavanont,Q731705,child,Q105763245,Soopakij Chearavanont,Chairman - Charoen Pokphand Group Company Limited,person,,,wikidata
+Dhanin Chearavanont,Q731705,owner_of,Q611064,Charoen Pokphand,Thai multinational conglomerate,company,Thailand,food industry,wikidata
+Dhanin Chearavanont,Q731705,child,Q85522629,Varnnee Chearavanont Ross,"Thai business woman and founder of concordian international school, Thailand.",person,,,wikidata
+Dhanin Chearavanont,Q731705,child,Q105763253,Narong Chearavanont,,person,,,wikidata
+Dhanin Chearavanont,Q731705,child,Q105763290,Tipaporn Chearavanont,,person,,,wikidata
+Dhanin Chearavanont,Q731705,founded,Q3268422,True Corporation,Thai telecommunications company,company,Thailand,mobile phone industry,wikidata
+Dhanin Chearavanont,Q731705,founded,Q1067634,Charoen Pokphand Foods,company,company,Thailand,industrial agriculture,wikidata
+Dhanin Chearavanont,Q731705,position_held,Q611064,Charoen Pokphand,Thai multinational conglomerate,company,Thailand,food industry,wikidata
+David Green & family,Q5234347,educated_at,Q5338120,PennWest Edinboro,"public university in Pennsylvania, U.S.",university,United States,,wikidata
+David Green & family,Q5234347,educated_at,Q7330707,Richlands High School,"high school in North Carolina, United States",entity,United States,,wikidata
+Charoen Sirivadhanabhakdi,Q6658006,founded,Q15304350,ThaiBev,Thai beverage company,company,Thailand,beverage industry,wikidata
+Charoen Sirivadhanabhakdi,Q6658006,board_chair_of,Q77761013,Frasers Property,multi-national real estate and property management company,company,Singapore,,wikidata
+Charoen Sirivadhanabhakdi,Q6658006,spouse,wiki_khunying_wanna_sirivadhanabhakdi,Khunying Wanna Sirivadhanabhakdi,(from Wikipedia infobox),person,,,wikipedia
+Charoen Sirivadhanabhakdi,Q6658006,child,wiki_including_thapana_sirivadhanabhakdi_and_wallapa_traisorat,including Thapana Sirivadhanabhakdi and Wallapa Traisorat,(from Wikipedia infobox),person,,,wikipedia
+Stanley Kroenke,Q945207,spouse,Q4766736,Ann Walton Kroenke,"American businesswoman, heiress to the Walmart fortune",person,,,wikidata
+Stanley Kroenke,Q945207,position_held,Q60197108,Q60197108,,entity,United Kingdom,,wikidata
+Stanley Kroenke,Q945207,educated_at,Q579968,University of Missouri,"public research university in Columbia, Missouri, USA",entity,United States,,wikidata
+Stanley Kroenke,Q945207,owner_of,Q21175268,Waggoner Ranch,historic ranch in northwest Texas,entity,United States,,wikidata
+Stanley Kroenke,Q945207,child,Q16731064,Whitney Ann Kroenke,American heiress,person,,,wikidata
+Stanley Kroenke,Q945207,educated_at,Q913611,Trulaske College of Business,business school,entity,United States,,wikidata
+Stanley Kroenke,Q945207,employer,Q29438842,Kroenke Sports & Entertainment,"an American sports and entertainment holding company based in Denver, Colorado",company,United States,professional sport,wikidata
+Stanley Kroenke,Q945207,owner_of,Q29438842,Kroenke Sports & Entertainment,"an American sports and entertainment holding company based in Denver, Colorado",company,United States,professional sport,wikidata
+Stanley Kroenke,Q945207,position_held,Q428322,président-directeur général,CEO position in France,entity,,,wikidata
+Stanley Kroenke,Q945207,child,Q16221008,Josh Kroenke,"American heir, businessman",person,,,wikidata
+Stanley Kroenke,Q945207,owner_of,Q137227294,Winecup Gamble Ranch,large ranch in Nevada,company,United States,,wikidata
+Stanley Kroenke,Q945207,founded,Q29438842,Kroenke Sports & Entertainment,"an American sports and entertainment holding company based in Denver, Colorado",company,United States,professional sport,wikidata
+Stanley Kroenke,Q945207,founded,Q4736735,Altitude Sports and Entertainment,regional sports network in Colorado,entity,United States,,wikidata
+Stanley Kroenke,Q945207,board_chair_of,Q9617,Arsenal F.C.,"association football club in London, England",entity,United Kingdom,,wikidata
+Mikhail Fridman,Q732142,member_of_org,Q4330218,first Civic Chamber of the Russian Federation,,entity,Russia,,wikidata
+Mikhail Fridman,Q732142,owner_of,Q20182134,LetterOne,Luxembourgish investment company,company,Luxembourg,investment,wikidata
+Mikhail Fridman,Q732142,owner_of,Q1377835,Alfa-Bank,European private bank headquartered in Russia,company,Russia,,wikidata
+Mikhail Fridman,Q732142,educated_at,Q4315005,National University of Science and Technology,"university in Moscow, Russia",entity,Russia,,wikidata
+Mikhail Fridman,Q732142,owner_of,Q4815607,Athlone House,"Large Victorian house near Hampstead Heath, London",entity,United Kingdom,,wikidata
+Mikhail Fridman,Q732142,founded,Q20182134,LetterOne,Luxembourgish investment company,company,Luxembourg,investment,wikidata
+Mikhail Fridman,Q732142,founded,Q2004123,Alfa Group,big industrial and financial group in Russia,company,,,wikidata
+Mikhail Fridman,Q732142,position_held,Q2004123,Alfa Group,big industrial and financial group in Russia,company,,,wikidata
+Sarath Ratanavadi,Q106977260,educated_at,Q4614,University of Southern California,"private university in Los Angeles, California, United States",university,United States,higher education,wikidata
+Sarath Ratanavadi,Q106977260,educated_at,Q855730,Chulalongkorn University,"autonomous public research university in Bangkok, Thailand",university,Thailand,,wikidata
+Sarath Ratanavadi,Q106977260,spouse,Q137798063,Nalinee Ratanavadi,Wife of billionaire Sarath Ratanavadi,person,,,wikidata
+Dang Yanbao,Q111649065,educated_at,Q16952,Peking University,"university in Beijing, China",university,People's Republic of China,,wikidata
+Dang Yanbao,Q111649065,employer,Q105976216,"Ningxia Baofeng Energy Group Co., Ltd.","Chinese company producing and selling coal chemicals which includes tar, thiamine, and benzol",company,People's Republic of China,coal industry,wikidata
+Dang Yanbao,Q111649065,position_held,Q140686,chairperson,leading or presiding officer of an organized group,entity,,,wikidata
+Shahid Khan,Q40960510,educated_at,Q35794,University of Cambridge,"collegiate public research university in Cambridge, England, United Kingdom",entity,United Kingdom,,wikidata
+Shahid Khan,Q40960510,employer,Q326044,Francis Crick Institute,biomedical research centre in London,entity,United Kingdom,research,wikidata
+Shahid Khan,Q40960510,employer,Q156598,Leiden University,public university in the Netherlands,university,Netherlands,,wikidata
+Shahid Khan,Q40960510,employer,Q1732774,National Institute for Medical Research,"medical research institute in London, United Kingdom",entity,United Kingdom,,wikidata
+Laurene Powell Jobs & family,Q3133593,employer,Q193326,Goldman Sachs,American investment bank,company,United States,"financial service activities, except insurance and pension funding",wikidata
+Laurene Powell Jobs & family,Q3133593,educated_at,Q1329269,The Wharton School,business school of the University of Pennsylvania,university,United States,,wikidata
+Laurene Powell Jobs & family,Q3133593,educated_at,Q49117,University of Pennsylvania,"private research university in Philadelphia, Pennsylvania, United States",university,United States,higher education,wikidata
+Laurene Powell Jobs & family,Q3133593,educated_at,Q1413558,Stanford Graduate School of Business,"professional school of Stanford University, in Stanford, California",org,United States,,wikidata
+Laurene Powell Jobs & family,Q3133593,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Laurene Powell Jobs & family,Q3133593,member_of_org,Q1127365,Conservation International,nonprofit environmental organization,nonprofit,United States,environment,wikidata
+Laurene Powell Jobs & family,Q3133593,child,Q2983236,Lisa Brennan-Jobs,American writer,person,,,wikidata
+Laurene Powell Jobs & family,Q3133593,participated_in,Q114717233,World Economic Forum Annual Meeting 2017,,entity,,,wikidata
+Laurene Powell Jobs & family,Q3133593,member_of_org,Q594712,Council on Foreign Relations,American think tank on foreign policy,nonprofit,United States,,wikidata
+Laurene Powell Jobs & family,Q3133593,member_of_org,Q5474421,Foundation for Excellence in Education,American education think tank,entity,United States,,wikidata
+Laurene Powell Jobs & family,Q3133593,educated_at,Q41506,Stanford University,"private research university in Stanford, California, USA",university,United States,higher education,wikidata
+Laurene Powell Jobs & family,Q3133593,member_of_org,Q41506,Stanford University,"private research university in Stanford, California, USA",university,United States,higher education,wikidata
+Laurene Powell Jobs & family,Q3133593,member_of_org,Q766546,Udacity,for-profit educational organization,company,United States,online education,wikidata
+Laurene Powell Jobs & family,Q3133593,child,Q20895866,Erin Sienna,daughter of Steve Jobs and Laurene Powell Jobs,person,,,wikidata
+Laurene Powell Jobs & family,Q3133593,child,Q20895867,Eve Jobs,daughter of Steve Jobs and Laurene Powell Jobs,person,,,wikidata
+Laurene Powell Jobs & family,Q3133593,child,Q20895861,Reed Paul,son of Steve Jobs and Laurene Powell Jobs,person,,,wikidata
+Laurene Powell Jobs & family,Q3133593,spouse,Q19837,Steve Jobs,American entrepreneur; co-founder of Apple Inc. (1955–2011),person,,,wikidata
+Laurene Powell Jobs & family,Q3133593,founded,Q39086631,Emerson Collective,social change organization,org,United States,,wikidata
+Laurene Powell Jobs & family,Q3133593,founded,Q111170551,XQ Institute,California non-profit offering improvements for high school education,org,United States,,wikidata
+Laurene Powell Jobs & family,Q3133593,founded,Q124618897,Steve Jobs Archive,collection of artefacts related to American businessman Steve Jobs,entity,,,wikidata
+Robert Kuok,Q2121595,child,Q106623003,Jill Friedman,,person,,,wikidata
+Robert Kuok,Q2121595,child,Q106623033,Ruth Kuok,,person,,,wikidata
+Robert Kuok,Q2121595,child,Q106622976,Yen Kuok,,person,,,wikidata
+Robert Kuok,Q2121595,sibling,Q105758584,Phillip Kuok Hock Khee,"Malaysian Ambassador to Germany, Yugoslavia, Netherlands, Belgium, Luxembourg and Denmark",person,,,wikidata
+Robert Kuok,Q2121595,child,Q15304503,Kuok Khoon Ean,,person,,,wikidata
+Robert Kuok,Q2121595,educated_at,Q3244528,Raffles Institution,school in Singapore for pre-tertiary education,entity,Singapore,,wikidata
+Robert Kuok,Q2121595,mother,Q105758590,Tang Kak Ji,,person,,,wikidata
+Robert Kuok,Q2121595,child,Q8979616,Beau Kuok,Malaysian businessperson,person,,,wikidata
+Robert Kuok,Q2121595,child,Q105758631,Kuok Hui Kwong,,person,,,wikidata
+Robert Kuok,Q2121595,child,Q105758656,Kuok Khoon Hua,,person,,,wikidata
+Robert Kuok,Q2121595,child,Q105758650,Sue Kuok Suon Kwong,,person,,,wikidata
+Robert Kuok,Q2121595,spouse,Q106622993,Joyce Kuok,,person,,,wikidata
+Robert Kuok,Q2121595,spouse,Q106622981,Pauline Ho,,person,,,wikidata
+Robert Kuok,Q2121595,father,Q105758579,Kuok Keng Kang,,person,,,wikidata
+Robert Kuok,Q2121595,founded,Q837244,Shangri-La Hotels and Resorts,hotel chain,company,People's Republic of China,hotel industry,wikidata
+Robert Kuok,Q2121595,founded,Q43386,Perlis Plantations Bhd,company,company,Malaysia,agriculture,wikidata
+Stephen Ross,Q531857,educated_at,Q13371,Harvard University,"private university in Cambridge, Massachusetts",university,United States,higher education,wikidata
+Stephen Ross,Q531857,employer,Q49108,Massachusetts Institute of Technology,"private university in Cambridge, Massachusetts, USA, founded 1861",university,United States,higher education,wikidata
+Stephen Ross,Q531857,employer,Q49117,University of Pennsylvania,"private research university in Philadelphia, Pennsylvania, United States",university,United States,higher education,wikidata
+Stephen Ross,Q531857,employer,Q49112,Yale University,"private university in New Haven, Connecticut",university,United States,higher education,wikidata
+Stephen Ross,Q531857,member_of_org,Q463303,American Academy of Arts and Sciences,United States honorary society and policy research center,nonprofit,United States,higher education,wikidata
+Stephen Ross,Q531857,employer,Q142740,MIT Sloan School of Management,business school of the Massachusetts Institute of Technology,entity,United States,,wikidata
+Stephen Ross,Q531857,educated_at,Q161562,California Institute of Technology,"private research university located in Pasadena, California, USA",university,United States,higher education,wikidata
+Stephen Ross,Q531857,member_of_org,Q1282089,Econometric Society,academic society and publisher,entity,United States,higher education,wikidata
+Pavel Durov,Q149067,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Pavel Durov,Q149067,owner_of,Q32049814,Telegram FZ-LLC,non-profit organization; Telegram messaging service operator,nonprofit,United Arab Emirates,software industry,wikidata
+Pavel Durov,Q149067,member_of_org,Q184194,Mensa International,high IQ society,entity,United Kingdom,,wikidata
+Pavel Durov,Q149067,owner_of,Q116933,VK,social networking service from Russia,entity,Russia,,wikidata
+Pavel Durov,Q149067,educated_at,Q3064300,Faculty of Philology of Saint Petersburg State University,,entity,Russia,,wikidata
+Pavel Durov,Q149067,father,Q4171104,Valery Durov,Russian philologist and teacher,person,,,wikidata
+Pavel Durov,Q149067,sibling,Q7035781,Nikolai Durov,Russian programmer and mathematician,person,,,wikidata
+Pavel Durov,Q149067,founded,Q16530750,Q16530750,,company,Russia,,wikidata
+Pavel Durov,Q149067,position_held,Q32049814,Telegram FZ-LLC,non-profit organization; Telegram messaging service operator,nonprofit,United Arab Emirates,software industry,wikidata
+Pavel Durov,Q149067,founded,Q15616276,Q15616276,instant messaging service,entity,,,wikidata
+Pavel Durov,Q149067,position_held,Q15616276,Q15616276,instant messaging service,entity,,,wikidata
+Pavel Durov,Q149067,founded,Q116933,VK,social networking service from Russia,entity,Russia,,wikidata
+Pavel Durov,Q149067,position_held,Q116933,VK,social networking service from Russia,entity,Russia,,wikidata
+Pavel Durov,Q149067,founded,Q41137028,Telegraph,web publishing platform,entity,,,wikidata
+Pavel Durov,Q149067,founded,Q53263815,Gram,cryptocurrency project initiated by Telegram,entity,,,wikidata
+Pavel Durov,Q149067,founded,Q14883323,Digital Fortress LLC,,company,United States,,wikidata
+Andreas Struengmann & family,Q4755637,sibling,Q7794253,Thomas Strüngmann,German entrepreneur,person,,,wikidata
+Viatcheslav Kantor,Q4212677,educated_at,Q1719898,Moscow Aviation Institute,"public university in Moscow, Russia",entity,Russia,,wikidata
+Viatcheslav Kantor,Q4212677,founded,Q4288338,International Luxembourg Forum on Preventing Nuclear Catastrophe,organization,entity,,,wikidata
+Viatcheslav Kantor,Q4212677,board_chair_of,Q4288338,International Luxembourg Forum on Preventing Nuclear Catastrophe,organization,entity,,,wikidata
+Anthony Pratt,Q115558766,participated_in,Q114717231,World Economic Forum Annual Meeting 2015,,entity,,,wikidata
+Anthony Pratt,Q115558766,participated_in,Q114717232,World Economic Forum Annual Meeting 2016,,entity,,,wikidata
+Anthony Pratt,Q115558766,participated_in,Q116813845,Global Conference 2021,conference,entity,,,wikidata
+Mikhail Prokhorov,Q233581,employer,Q191582,COMECON,former International Organization,org,,,wikidata
+Mikhail Prokhorov,Q233581,educated_at,Q1416632,Finance University under the Government of the Russian Federation,university,university,Russia,,wikidata
+Mikhail Prokhorov,Q233581,employer,Q1534233,Interros,company,company,Russia,financial services,wikidata
+Mikhail Prokhorov,Q233581,participated_in,Q64812721,Mikhail Prokhorov 2012 presidential campaign,Russian presidential campaign,entity,Russia,,wikidata
+Mikhail Prokhorov,Q233581,owner_of,Q572134,Brooklyn Nets,American professional basketball team,entity,United States,,wikidata
+Mikhail Prokhorov,Q233581,employer,Q1284261,Nornickel,Russian company,company,Russia,mining,wikidata
+Mikhail Prokhorov,Q233581,owner_of,Q115657357,New Jersey Nets,,entity,United States,,wikidata
+Mikhail Prokhorov,Q233581,sibling,Q4382195,Irina Prokhorova,Russian historian & critic (born 1956),person,,,wikidata
+Mikhail Prokhorov,Q233581,position_held,Q1255921,president,leader of an organization,entity,,,wikidata
+Mikhail Prokhorov,Q233581,owner_of,Q807966,Barclays Center,"arena in New York, United States",entity,United States,,wikidata
+Mikhail Prokhorov,Q233581,founded,Q4491652,Mikhail Prokhorov Foundation,private charity,nonprofit,Russia,,wikidata
+Mikhail Prokhorov,Q233581,founded,Q1021381,Civic Platform,political party in Russia,political_party,Russia,,wikidata
+Mikhail Prokhorov,Q233581,founded,Q4328957,ONEXIM Group,private investment fund,company,Russia,,wikidata
+Johann Rupert & family,Q6216224,educated_at,Q7153315,Paul Roos Gymnasium,school in Stellenbosch,entity,South Africa,,wikidata
+Johann Rupert & family,Q6216224,father,Q593618,Anton Edward Rupert,"Afrikaner South African billionaire entrepreneur, businessman and conservationist (1916–2006)",person,,,wikidata
+Johann Rupert & family,Q6216224,educated_at,Q1066492,Stellenbosch University,"public research university in Stellenbosch, Western Cape, South Africa",university,South Africa,,wikidata
+Johann Rupert & family,Q6216224,founded,Q689240,Richemont,Swiss holding company,company,Switzerland,,wikidata
+Giorgio Armani,Q157054,employer,Q635484,Giorgio Armani,Italy-based international luxury fashion house,entity,Italy,perfumes industry,wikidata
+Giorgio Armani,Q157054,educated_at,Q46210,University of Milan,"university in Milan, Italy",entity,Italy,,wikidata
+Giorgio Armani,Q157054,sibling,Q75471872,Rosanna Armani,Italian actress,person,,,wikidata
+Giorgio Armani,Q157054,founded,Q635484,Giorgio Armani,Italy-based international luxury fashion house,entity,Italy,perfumes industry,wikidata
+Gong Hongjia & family,Q18811132,educated_at,Q1711196,Huazhong University of Science and Technology,Chinese university,university,People's Republic of China,,wikidata
+Gong Hongjia & family,Q18811132,founded,Q5760704,Hikvision,Chinese video surveillance equipment company,company,People's Republic of China,closed-circuit television,wikidata
+Gong Hongjia & family,Q18811132,board_member_of,wiki_hikvision,Hikvision,(from Wikipedia infobox),company,,,wikipedia
+Zhang Zhidong,Q197344,spouse,Q63258146,Wang Yixian,,person,,,wikidata
+Zhang Zhidong,Q197344,child,Q8463075,Zhang Renli,,person,,,wikidata
+Zhang Zhidong,Q197344,position_held,Q11563236,viceroy of Huguang,"Regional viceroy in Qing Empire, overseeing Hubei and Hunan together",entity,Qing dynasty,,wikidata
+Zhang Zhidong,Q197344,child,Q63254320,Q63254320,,person,,,wikidata
+Zhang Zhidong,Q197344,father,Q134726960,Q134726960,,person,,,wikidata
+Zhang Zhidong,Q197344,position_held,Q10895045,Junji dachen,cabinet official reporting directly to Qing emperor,entity,Qing dynasty,,wikidata
+Zhang Zhidong,Q197344,sibling,Q98068287,Zhang Zhiyuan,,person,,,wikidata
+Zhang Zhidong,Q197344,position_held,Q24833635,Grand Secretary of Tiren Cabinet,"first rank cabinet members of the Qing Dynasty (est. by Emperor Qianlong) for handling national affairs, commendations, constitutional code, discussion of big rites",entity,Qing dynasty,,wikidata
+Zhang Zhidong,Q197344,child,Q11068639,Zhang Quan,Qing dynasty person CBDB = 346454,person,,,wikidata
+Zhang Zhidong,Q197344,mother,Q133824545,Q133824545,,person,,,wikidata
+Zhang Zhidong,Q197344,position_held,Q47176277,Q47176277,,entity,Qing dynasty,,wikidata
+Zhang Zhidong,Q197344,position_held,Q838102,Viceroy of Liangjiang,position,entity,,,wikidata
+Zhang Zhidong,Q197344,spouse,Q63258121,Q63258121,,person,,,wikidata
+Zhang Zhidong,Q197344,child,Q5970037,Zhang Yanqing,Chinese politician (1898–1951),person,,,wikidata
+Zhang Zhidong,Q197344,position_held,Q47178131,Liangguang Governor,,entity,,,wikidata
+Zhang Zhidong,Q197344,founded,Q15904002,Ziqiang Institute,,entity,Qing dynasty,,wikidata
+Zhang Zhidong,Q197344,founded,Q1531286,Guangdong Guangya High School,high school,entity,People's Republic of China,,wikidata
+Zhang Zhidong,Q197344,founded,Q7489121,Shanxi Experimental Secondary School,"school in Taiyuan, Shanxi, People's Republic of China",school,People's Republic of China,,wikidata
+Philip Anschutz,Q1133456,educated_at,Q52413,University of Kansas,"public research university in Kansas, United States",university,United States,,wikidata
+Philip Anschutz,Q1133456,employer,Q20183163,Union Pacific Corporation,American railroad company,company,United States,transport,wikidata
+Philip Anschutz,Q1133456,educated_at,Q7998127,Wichita East High School,"high school in Kansas, United States",entity,United States,,wikidata
+Philip Anschutz,Q1133456,sibling,Q26634979,Sue Anschutz-Rodgers,"American rancher, conservationist and philanthropist",person,,,wikidata
+Philip Anschutz,Q1133456,founded,Q113934140,The Anschutz Foundation,American private charitable foundation founded by Philip Anschutz,org,United States,,wikidata
+Philip Anschutz,Q1133456,founded,Q255700,Washington Examiner,American newspaper,company,United States,,wikidata
+Philip Anschutz,Q1133456,founded,Q765680,Qwest,former telecommunication company in the United States,company,,telecommunications,wikidata
+Judy Love & family,Q64520830,educated_at,Q3275637,University of Central Oklahoma,"public university in Edmond, Oklahoma, USA",university,United States,,wikidata
+Judy Love & family,Q64520830,educated_at,Q4917649,Bishop McGuinness High School,"high school in Oklahoma, United States",entity,United States,,wikidata
+Judy Love & family,Q64520830,spouse,Q19667891,Tom Love,American businessman,person,,,wikidata
+Judy Love & family,Q64520830,founded,Q1872496,Love's Travel Stops & Country Stores,truck stop chain in the United States,entity,United States,,wikidata
+Ricardo Salinas Pliego & family,Q664097,educated_at,Q1343885,Monterrey Institute of Technology and Higher Education,private multi-campus university in Mexico,nonprofit,Mexico,higher education,wikidata
+Ricardo Salinas Pliego & family,Q664097,educated_at,Q1193547,Tulane University of Louisiana,"private research university in New Orleans, Louisiana, United States",university,United States,higher education,wikidata
+Ricardo Salinas Pliego & family,Q664097,educated_at,Q14691627,Freeman School of Business,Business school of Tulane University,entity,United States,,wikidata
+Ricardo Salinas Pliego & family,Q664097,participated_in,Q114717220,World Economic Forum Annual Meeting 2004,,entity,,,wikidata
+Ricardo Salinas Pliego & family,Q664097,participated_in,Q114717229,World Economic Forum Annual Meeting 2013,,entity,,,wikidata
+Ricardo Salinas Pliego & family,Q664097,owner_of,Q4854076,Banco Azteca,South American banking chain,company,Mexico,financial services,wikidata
+Ricardo Salinas Pliego & family,Q664097,member_of_org,Q493078,The World's Billionaires,annual ranking by net worth by Forbes magazine,entity,,,wikidata
+Ricardo Salinas Pliego & family,Q664097,child,Q6043164,Ninfa Salinas Sada,Mexican politician,person,,,wikidata
+Ricardo Salinas Pliego & family,Q664097,employer,Q5612254,Grupo Salinas,Mexican corporate conglomerate,company,Mexico,,wikidata
+Ricardo Salinas Pliego & family,Q664097,father,Q16095872,Hugo Salinas Price,Mexican business magnate,person,,,wikidata
+Ricardo Salinas Pliego & family,Q664097,founded,Q1281055,TV Azteca,Mexican multimedia group,company,Mexico,television,wikidata
+Ricardo Salinas Pliego & family,Q664097,founded,Q6093543,Italika,Mexican motorcycle brand,company,Mexico,industrial manufacturing,wikidata
+Ricardo Salinas Pliego & family,Q664097,position_held,Q1142753,Grupo Elektra,"Mexican department store conglomerate, owned by Grupo Salinas",company,Mexico,retail,wikidata
+Ricardo Salinas Pliego & family,Q664097,founded,Q20013307,TV Azteca Internacional TV de Paga,,entity,Mexico,,wikidata
+Donald Newhouse,Q3036070,child,Q55440077,Steven O. Newhouse,American newspaper editor,person,,,wikidata
+Donald Newhouse,Q3036070,educated_at,Q617433,Syracuse University,"private university in Syracuse, New York, United States",university,United States,higher education,wikidata
+Donald Newhouse,Q3036070,educated_at,Q7387536,S.I. Newhouse School of Public Communications,communications school at Syracuse University,entity,United States,,wikidata
+Donald Newhouse,Q3036070,father,Q7411781,"Samuel Irving Newhouse, Sr.","American broadcasting businessman, magazine and newspaper publisher (1895-1979)",person,,,wikidata
+Donald Newhouse,Q3036070,sibling,Q2204566,S. I. Newhouse,"American publisher, media owner, art collector, philanthropist (1927–2017)",person,,,wikidata
+Donald Newhouse,Q3036070,mother,Q56668895,Mitzi E. Newhouse,American arts patron and philanthropist,person,,,wikidata
+Marcel Herrmann Telles & family,Q1893048,educated_at,wiki_federal_university_of_rio_de_janeiro,Federal University of Rio de Janeiro,(from Wikipedia infobox),university,,,wikipedia
+Carl Cook,Q112576626,educated_at,Q432475,University of Canterbury,"public research university in Christchurch, New Zealand",nonprofit,New Zealand,,wikidata
+Carl Cook,Q112576626,educated_at,wiki_purdue_university,Purdue University,(from Wikipedia infobox),university,,,wikipedia
+Carl Cook,Q112576626,educated_at,wiki_university_of_iowa,University of Iowa,(from Wikipedia infobox),university,,,wikipedia
+Mike Cannon-Brookes,Q23939846,employer,Q734764,University of New South Wales,"public research university in Kensington, Sydney, Australia",entity,Australia,,wikidata
+Mike Cannon-Brookes,Q23939846,position_held,Q484876,chief executive officer,highest-ranking corporate officer,entity,,,wikidata
+Mike Cannon-Brookes,Q23939846,employer,Q757307,Atlassian,Australian enterprise software company,company,Australia,software industry,wikidata
+Mike Cannon-Brookes,Q23939846,educated_at,Q5181957,Cranbrook School,"school in Sydney, New South Wales, Australia",nonprofit,Australia,,wikidata
+Mike Cannon-Brookes,Q23939846,educated_at,Q734764,University of New South Wales,"public research university in Kensington, Sydney, Australia",entity,Australia,,wikidata
+Mike Cannon-Brookes,Q23939846,founded,Q757307,Atlassian,Australian enterprise software company,company,Australia,software industry,wikidata
+Mike Cannon-Brookes,Q23939846,founded,Q117481197,Boundless Earth,,org,Australia,,wikidata
+Jeffery Hildebrand,Q6176049,educated_at,Q6815452,Memorial High School,"high school in Hedwig Village, Harris County, Texas",entity,United States,,wikidata
+Jeffery Hildebrand,Q6176049,educated_at,wiki_university_of_texas_at_austin_bs,University of Texas at Austin (BS,(from Wikipedia infobox),university,,,wikipedia
+Jeffery Hildebrand,Q6176049,educated_at,wiki_ms,MS,(from Wikipedia infobox),university,,,wikipedia
+Jeffery Hildebrand,Q6176049,spouse,wiki_melinda_hildebrand,Melinda Hildebrand,(from Wikipedia infobox),person,,,wikipedia
+Scott Farquhar,Q23939847,employer,Q757307,Atlassian,Australian enterprise software company,company,Australia,software industry,wikidata
+Scott Farquhar,Q23939847,educated_at,Q6142516,James Ruse Agricultural High School,"agricultural high school in Sydney, Australia",school,Australia,,wikidata
+Scott Farquhar,Q23939847,educated_at,Q734764,University of New South Wales,"public research university in Kensington, Sydney, Australia",entity,Australia,,wikidata
+Scott Farquhar,Q23939847,founded,Q757307,Atlassian,Australian enterprise software company,company,Australia,software industry,wikidata
+Quek Leng Chan,Q2122664,child,Q106707818,Quek Sue Yian,,person,,,wikidata
+Quek Leng Chan,Q2122664,child,Q106707852,Quek Kon Sean,,person,,,wikidata
+Quek Leng Chan,Q2122664,child,Q106707866,Quek Kon Ghee,,person,,,wikidata
+Quek Leng Chan,Q2122664,father,Q104668516,Kwek Hong Lye,,person,,,wikidata
+Quek Leng Chan,Q2122664,spouse,Q106707882,Yap Suan Leng,Indonesian-Chinese television presenter,person,,,wikidata
+Quek Leng Chan,Q2122664,educated_at,Q7927026,Victoria School,state secondary school in Singapore,entity,Singapore,,wikidata
+Wu Yajun,Q2594678,educated_at,Q673841,Cheung Kong Graduate School of Business,"Private graduate school of business in Beijing, China",entity,People's Republic of China,,wikidata
+Wu Yajun,Q2594678,member_of_org,Q673841,Cheung Kong Graduate School of Business,"Private graduate school of business in Beijing, China",entity,People's Republic of China,,wikidata
+Wu Yajun,Q2594678,educated_at,Q832550,Northwestern Polytechnical University,university in China,university,People's Republic of China,,wikidata
+Wu Yajun,Q2594678,position_held,Q140686,chairperson,leading or presiding officer of an organized group,entity,,,wikidata
+Wu Yajun,Q2594678,founded,Q11180568,Longfor Properties,investment holding company,company,,,wikidata
+Wu Yajun,Q2594678,position_held,Q10891456,National People's Congress deputy,member of Chinese National People's Congress,entity,People's Republic of China,,wikidata
+Autry Stephens,Q124537944,educated_at,wiki_university_of_texas_at_austin_bs,University of Texas at Austin (BS,(from Wikipedia infobox),university,,,wikipedia
+Autry Stephens,Q124537944,educated_at,wiki_ms,MS,(from Wikipedia infobox),university,,,wikipedia
+Autry Stephens,Q124537944,spouse,wiki_linda_stephens,Linda Stephens,(from Wikipedia infobox),person,,,wikipedia
+Liu Yongxing,Q1719548,educated_at,wiki_xihua_university,Xihua University,(from Wikipedia infobox),university,,,wikipedia
+Liu Yongxing,Q1719548,child,wiki_liu_shawn,Liu Shawn,(from Wikipedia infobox),person,,,wikipedia
+Tanya Saadé Zeenny,Q126720250,employer,Q126720148,Merit France SAS,holding,org,France,holding company activities,wikidata
+Tanya Saadé Zeenny,Q126720250,sibling,Q126720293,Jacques Junior Saadé,businessman,person,,,wikidata
+Tanya Saadé Zeenny,Q126720250,mother,Q129555919,Naila Saadé,,person,,,wikidata
+Tanya Saadé Zeenny,Q126720250,employer,Q1023867,CMA CGM,French shipping company,org,France,maritime and coastal freight transport,wikidata
+Tanya Saadé Zeenny,Q126720250,sibling,Q3438372,Q3438372,Franco-Lebanese businessman,person,,,wikidata
+Tanya Saadé Zeenny,Q126720250,father,Q3159949,Jacques Saadé,Lebanese businessman (1937–2018),person,,,wikidata
+Tanya Saadé Zeenny,Q126720250,position_held,Q136163074,CMA CGM Foundation,"Corporate foundation created in 2005 by CMA CGM, committed to solidarity, education and inclusion, supporting social, humanitarian and educational initiatives in France and internationally.",entity,France,,wikidata
+Rodolphe Saadé,Q3438372,participated_in,Q114717238,World Economic Forum Annual Meeting 2022,,entity,,,wikidata
+Rodolphe Saadé,Q3438372,participated_in,Q114717236,World Economic Forum Annual Meeting 2020,,entity,,,wikidata
+Rodolphe Saadé,Q3438372,educated_at,Q326342,Concordia University,"university in Montreal, Quebec, Canada",entity,Canada,,wikidata
+Rodolphe Saadé,Q3438372,sibling,Q126720293,Jacques Junior Saadé,businessman,person,,,wikidata
+Rodolphe Saadé,Q3438372,owner_of,Q1799045,La Provence,French newspaper belonging to CMA CGM,company,France,,wikidata
+Rodolphe Saadé,Q3438372,mother,Q129555919,Naila Saadé,,person,,,wikidata
+Rodolphe Saadé,Q3438372,spouse,Q129561189,Véronique Saadé,,person,,,wikidata
+Rodolphe Saadé,Q3438372,father,Q3159949,Jacques Saadé,Lebanese businessman (1937–2018),person,,,wikidata
+Rodolphe Saadé,Q3438372,sibling,Q126720250,Tania Saadé,,person,,,wikidata
+Rodolphe Saadé,Q3438372,position_held,Q1255921,president,leader of an organization,entity,,,wikidata
+Rodolphe Saadé,Q3438372,position_held,Q1023867,CMA CGM,French shipping company,org,France,maritime and coastal freight transport,wikidata
+Melker Schorling & family,Q1919467,educated_at,Q371522,University of Gothenburg,"university in Gothenburg, Sweden",university,Sweden,,wikidata
+Melker Schorling & family,Q1919467,educated_at,Q1064735,"School of Business, Economics and Law","business school of Gothenburg University, Sweden",entity,Sweden,,wikidata
+Melker Schorling & family,Q1919467,employer,Q1061504,Stockholm School of Economics,Swedish business school,entity,Sweden,,wikidata
+Melker Schorling & family,Q1919467,position_held,Q1537811,Skanska,Swedish multinational construction and development company,company,Sweden,construction,wikidata
+Melker Schorling & family,Q1919467,position_held,Q662174,Securitas,Swedish security services company,company,Sweden,private security company,wikidata
+Nicolas Puech,Q18745021,sibling,Q2899655,Bertrand Puech,French businessperson (1936–2024),person,,,wikidata
+Nicolas Puech,Q18745021,mother,Q121618365,Yvonne Hermès,eldest daughter of Émile-Maurice Hermès,person,,,wikidata
+Vinod Adani,Q103991895,mother,Q105069748,Shantaben Adani,,person,,,wikidata
+Vinod Adani,Q103991895,child,Q105069722,Krupa Adani,,person,,,wikidata
+Vinod Adani,Q103991895,child,Q59268431,Pranav Adani,Indian businessman,person,,,wikidata
+Vinod Adani,Q103991895,sibling,Q5527865,Gautam Adani,Indian businessman,person,,,wikidata
+Michael Kim,Q57418688,employer,Q5184029,Creighton University School of Medicine,American medical school,entity,United States,,wikidata

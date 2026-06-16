@@ -1,0 +1,508 @@
+id,name,qid,net_worth_usd_m,country,citizenship,industry,sourcecompany,organization,title,birth_date,gender,age,self_made,philanthropy_score,rank,state,city
+Bernard Arnault & family,Bernard Arnault & family,Q32055,211000.0,France,France,Fashion & Retail,LVMH,LVMH Moët Hennessy Louis Vuitton,Chairman and CEO,1949-03-05,M,74.0,False,,,,Paris
+Elon Musk,Elon Musk,Q317521,180000.0,United States,United States,Automotive,"Tesla, SpaceX",Tesla,CEO,1971-06-28,M,51.0,True,1.0,,Texas,Austin
+Jeff Bezos,Jeff Bezos,Q312556,114000.0,United States,United States,Technology,Amazon,Amazon,Chairman and Founder,1964-01-12,M,59.0,True,2.0,,Washington,Medina
+Larry Ellison,Larry Ellison,Q92759,107000.0,United States,United States,Technology,Oracle,Oracle,CTO and Founder,1944-08-17,M,78.0,True,1.0,,Hawaii,Lanai
+Warren Buffett,Warren Buffett,Q47213,106000.0,United States,United States,Finance & Investments,Berkshire Hathaway,Berkshire Hathaway Inc. (Cl A),CEO,1930-08-30,M,92.0,True,5.0,,Nebraska,Omaha
+Bill Gates,Bill Gates,Q5284,104000.0,United States,United States,Technology,Microsoft,Bill & Melinda Gates Foundation,Cochair,1955-10-28,M,67.0,True,5.0,,Washington,Medina
+Michael Bloomberg,Michael Bloomberg,Q607,94500.0,United States,United States,Media & Entertainment,Bloomberg LP,Bloomberg,CEO,1942-02-14,M,81.0,True,4.0,,New York,New York
+Carlos Slim Helu & family,Carlos Slim Helu & family,Q170419,93000.0,Mexico,Mexico,Telecom,Telecom,América Móvil,Honorary Chairman,1940-01-28,M,83.0,True,,,,Mexico City
+Mukesh Ambani,Mukesh Ambani,Q298547,83400.0,India,India,Diversified,Diversified,Reliance Industries Ltd.,Founder and Chairman,1957-04-19,M,65.0,False,,,,Mumbai
+Steve Ballmer,Steve Ballmer,Q181162,80700.0,United States,United States,Technology,Microsoft,Los Angeles Clippers,Owner,1956-03-24,M,67.0,True,2.0,,Washington,Hunts Point
+Francoise Bettencourt Meyers & family,Francoise Bettencourt Meyers & family,Q516720,80500.0,France,France,Fashion & Retail,L'Oréal,,,1953-07-10,F,69.0,False,,,,Paris
+Larry Page,Larry Page,Q4934,79200.0,United States,United States,Technology,Google,Alphabet,Cofounder and board member,1973-03-26,M,50.0,True,1.0,,California,Palo Alto
+Amancio Ortega,Amancio Ortega,Q29279,77300.0,Spain,Spain,Fashion & Retail,Zara,,,1936-03-28,M,87.0,True,,,,La Coruna
+Sergey Brin,Sergey Brin,Q92764,76000.0,United States,United States,Technology,Google,Alphabet,Cofounder and board member,1973-08-21,M,49.0,True,2.0,,California,Los Altos
+Zhong Shanshan,Zhong Shanshan,Q99312028,68000.0,China,China,Food & Beverage,"Beverages, pharmaceuticals",,,1954-12-01,M,68.0,True,,,,Hangzhou
+Mark Zuckerberg,Mark Zuckerberg,Q36215,64400.0,United States,United States,Technology,Facebook,Meta Platforms,Cofounder,1984-05-14,M,38.0,True,3.0,,California,Palo Alto
+Charles Koch & family,Charles Koch & family,Q1066551,59000.0,United States,United States,Diversified,Koch Industries,"Koch Industries, Inc.",Chairman and CEO,1935-11-01,M,87.0,False,2.0,,Kansas,Wichita
+Julia Koch & family,Julia Koch & family,Q116037165,59000.0,United States,United States,Diversified,Koch Industries,,,1962-04-12,F,60.0,False,2.0,,New York,New York
+Jim Walton,Jim Walton,Q20273945,58800.0,United States,United States,Fashion & Retail,Walmart,"Arvest Bank Group, Inc.",Chairman and CEO,1948-06-07,M,74.0,False,1.0,,Arkansas,Bentonville
+Rob Walton & family,Rob Walton & family,Q736477,57600.0,United States,United States,Fashion & Retail,Walmart,Walmart,Director,1944-10-27,M,78.0,False,1.0,,Arkansas,Bentonville
+Alice Walton,Alice Walton,Q289571,56700.0,United States,United States,Fashion & Retail,Walmart,Crystal Bridges Museum of American Art,Philanthropist,1949-10-07,F,73.0,False,2.0,,Texas,Fort Worth
+David Thomson & family,David Thomson & family,,54400.0,Canada,Canada,Media & Entertainment,Media,Thomson Reuters Corporation,Chairman,1957-06-12,M,65.0,False,,,,Toronto
+Michael Dell,Michael Dell,,50100.0,United States,United States,Technology,Dell Technologies,Dell Inc.,Chairman and CEO,1965-02-23,M,58.0,True,2.0,,Texas,Austin
+Gautam Adani,Gautam Adani,,47200.0,India,India,Diversified,"Infrastructure, commodities",,,1962-06-24,M,60.0,True,,,,Ahmedabad
+Phil Knight & family,Phil Knight & family,Q557305,45100.0,United States,United States,Fashion & Retail,Nike,Nike,Chairman,1938-02-24,M,85.0,True,3.0,,Oregon,Hillsboro
+Zhang Yiming,Zhang Yiming,Q25252626,45000.0,China,China,Technology,TikTok,ByteDance,Founder,1984-01-01,M,39.0,True,,,,Beijing
+Dieter Schwarz,Dieter Schwarz,Q130769241,42900.0,Germany,Germany,Fashion & Retail,Retail,,,1939-09-24,M,83.0,False,,,,Neckarsulm
+François Pinault & family,François Pinault & family,Q1451167,40100.0,France,France,Fashion & Retail,Luxury goods,,,1936-08-21,M,86.0,True,,,,Paris
+Klaus-Michael Kuehne,Klaus-Michael Kuehne,Q97739,39100.0,Switzerland,Germany,Logistics,Shipping,,,1937-06-02,M,85.0,False,,,,Schindellegi
+Giovanni Ferrero,Giovanni Ferrero,Q3767222,38900.0,Belgium,Italy,Food & Beverage,"Nutella, chocolates",,,1964-09-21,M,58.0,False,,,,Brussels
+Jacqueline Mars,Jacqueline Mars,,38300.0,United States,United States,Food & Beverage,"Candy, pet food",,,1939-10-10,F,83.0,False,,,Virginia,The Plains
+John Mars,John Mars,,38300.0,United States,United States,Food & Beverage,"Candy, pet food",,,1935-10-15,M,87.0,False,,,Wyoming,Jackson
+Li Ka-shing,Li Ka-shing,,38000.0,Hong Kong,Hong Kong,Diversified,Diversified,CK Hutchison Holdings,Senior Advisor,1928-06-13,M,94.0,True,,,,
+Ma Huateng,Ma Huateng,,35300.0,China,China,Technology,Internet media,Tencent,Chairman and CEO,1971-10-29,M,51.0,True,,,,Shenzhen
+Miriam Adelson & family,Miriam Adelson & family,,35000.0,United States,United States,Gambling & Casinos,Casinos,,,1945-10-10,F,77.0,False,2.0,,Nevada,Las Vegas
+Ken Griffin,Ken Griffin,,35000.0,United States,United States,Finance & Investments,Hedge funds,Citadel LLC,Founder & CEO,1968-10-15,M,54.0,True,1.0,,Florida,Miami
+Mark Mateschitz,Mark Mateschitz,,34700.0,Austria,Austria,Food & Beverage,Red Bull,,,1992-05-07,M,30.0,False,,,,Salzburg
+Robin Zeng,Robin Zeng,,33400.0,China,Hong Kong,Automotive,Batteries,,,1969-01-01,M,54.0,True,,,,Ningde
+Tadashi Yanai & family,Tadashi Yanai & family,,32600.0,Japan,Japan,Fashion & Retail,Fashion retail,,,1949-02-07,M,74.0,True,,,,Tokyo
+Len Blavatnik,Len Blavatnik,,32100.0,United Kingdom,United States,Diversified,"Music, chemicals",,,1957-06-01,M,65.0,True,2.0,,,London
+Gerard Wertheimer,Gerard Wertheimer,,31600.0,United States,France,Fashion & Retail,Chanel,,,1951-01-09,M,72.0,False,,,New York,New York
+Alain Wertheimer,Alain Wertheimer,,31600.0,United States,France,Fashion & Retail,Chanel,,,1948-08-28,M,74.0,False,,,New York,New York
+Gianluigi Aponte,Gianluigi Aponte,,31200.0,Switzerland,Switzerland,Logistics,Shipping,,,1940-06-27,M,82.0,True,,,,Geneva
+Rafaela Aponte-Diamant,Rafaela Aponte-Diamant,,31200.0,Switzerland,Switzerland,Logistics,Shipping,,,1945-03-26,F,78.0,True,,,,Geneva
+Colin Huang,Colin Huang,,30200.0,China,China,Technology,E-commerce,,,1980-02-02,M,43.0,True,,,,Shanghai
+Reinhold Wuerth & family,Reinhold Wuerth & family,,29700.0,Germany,Germany,Manufacturing,Fasteners,,,1935-04-20,M,87.0,True,,,,Kuenzelsau
+Lee Shau Kee,Lee Shau Kee,Q716047,29500.0,Hong Kong,Hong Kong,Real Estate,Real estate,,,1928-01-29,M,95.0,True,,,,Hong Kong
+Jeff Yass,Jeff Yass,Q6175302,28500.0,United States,United States,Finance & Investments,"Trading, investments",,,1958-07-17,M,64.0,True,1.0,,Pennsylvania,Haverford
+Jim Simons,Jim Simons,Q560847,28100.0,United States,United States,Finance & Investments,Hedge funds,Renaissance Technologies Corp.,Founder,1938-04-25,M,84.0,True,4.0,,New York,East Setauket
+Stephen Schwarzman,Stephen Schwarzman,Q552465,27800.0,United States,United States,Finance & Investments,Investments,Blackstone Group,Chairman and CEO,1947-02-14,M,76.0,True,2.0,,New York,New York
+Susanne Klatten,Susanne Klatten,Q289590,27400.0,Germany,Germany,Automotive,"BMW, pharmaceuticals",,,1962-04-28,F,60.0,False,,,,Bad Homburg
+Gina Rinehart,Gina Rinehart,Q242982,27000.0,Australia,Australia,Metals & Mining,Mining,Hancock Prospecting,Executive Chairman,1954-02-09,F,69.0,False,,,,Perth
+William Ding,William Ding,Q5278137,26700.0,China,China,Technology,Online games,,,1971-10-01,M,51.0,True,,,,Hangzhou
+Germán Larrea Mota Velasco & family,Germán Larrea Mota Velasco & family,Q1395411,26600.0,Mexico,Mexico,Metals & Mining,Mining,,,1953-10-26,M,69.0,False,,,,Mexico City
+Shiv Nadar,Shiv Nadar,Q3522726,25600.0,India,India,Technology,software services,,,1945-07-18,M,77.0,True,,,,Delhi
+Low Tuck Kwong,Low Tuck Kwong,Q1659240,25500.0,Indonesia,Indonesia,Energy,Coal,,,1948-04-17,M,74.0,True,,,,Jakarta
+Thomas Peterffy,Thomas Peterffy,Q7793127,25300.0,United States,United States,Finance & Investments,Discount brokerage,,,1944-09-30,M,78.0,True,1.0,,Florida,Palm Beach
+Andrey Melnichenko & family,Andrey Melnichenko & family,Q502071,25200.0,United Arab Emirates,Russia,Metals & Mining,"Fertilizers, coal",,,1972-03-08,M,51.0,True,,,,Ras Al Khaimah
+Stefan Quandt,Stefan Quandt,Q75900,24600.0,Germany,Germany,Automotive,BMW,,,1966-05-09,M,56.0,False,,,,Frankfurt
+MacKenzie Scott,MacKenzie Scott,Q10322797,24400.0,United States,United States,Technology,Amazon,,Philanthropist,1970-04-07,F,52.0,False,5.0,,Washington,Seattle
+R. Budi Hartono,R. Budi Hartono,Q2156645,24200.0,Indonesia,Indonesia,Finance & Investments,"Banking, tobacco",,,1941-01-01,M,82.0,False,,,,Kudus
+Vladimir Potanin,Vladimir Potanin,Q739315,23700.0,Russia,Russia,Metals & Mining,Metals,,,1961-01-03,M,62.0,True,,,,Moscow
+Jack Ma,Jack Ma,Q1137062,23500.0,China,China,Technology,E-commerce,,,1964-09-10,M,58.0,True,,,,Hangzhou
+He Xiangjian & family,He Xiangjian & family,Q1515641,23400.0,China,China,Manufacturing,Home appliances,,,1942-08-11,M,80.0,True,,,,Foshan
+Iris Fontbona & family,Iris Fontbona & family,Q19518169,23100.0,Chile,Chile,Metals & Mining,Mining,,,1943-01-01,F,80.0,False,,,,Santiago
+Michael Hartono,Michael Hartono,Q106678612,23100.0,Indonesia,Indonesia,Manufacturing,"Banking, tobacco",,,1939-10-02,M,83.0,False,,,,Kudus
+James Ratcliffe,James Ratcliffe,Q1440023,22900.0,United Kingdom,United Kingdom,Manufacturing,Chemicals,,,1953-01-01,M,70.0,True,,,,London
+Cyrus Poonawalla,Cyrus Poonawalla,,22600.0,India,India,Healthcare,Vaccines,,,1941-05-11,M,81.0,False,,,,Pune
+Masayoshi Son,Masayoshi Son,,22400.0,Japan,Japan,Telecom,"Internet, telecom",SoftBank Group Corp.,CEO,1957-08-11,M,65.0,True,,,,Tokyo
+Vladimir Lisin,Vladimir Lisin,,22100.0,Russia,Russia,Metals & Mining,"Steel, transport",,,1956-05-07,M,66.0,True,,,,Moscow
+Emmanuel Besnier,Emmanuel Besnier,,22000.0,France,France,Food & Beverage,Cheese,,,1970-09-18,M,52.0,False,,,,Laval
+Leonid Mikhelson & family,Leonid Mikhelson & family,,21600.0,Russia,Russia,Energy,"Gas, chemicals",,,1955-08-11,M,67.0,True,,,,Moscow
+Abigail Johnson,Abigail Johnson,,21600.0,United States,United States,Finance & Investments,Fidelity,Fidelity Investments,CEO,1961-12-19,F,61.0,False,1.0,,Massachusetts,Milton
+Lukas Walton,Lukas Walton,,21200.0,United States,United States,Fashion & Retail,Walmart,,,1986-09-19,M,36.0,False,1.0,,Illinois,Chicago
+Wang Wei,Wang Wei,,21200.0,China,China,Service,Package delivery,,,1970-10-01,M,52.0,True,,,,Shenzhen
+Jensen Huang,Jensen Huang,,21100.0,United States,United States,Technology,Semiconductors,Nvidia,CEO & President,1963-02-17,M,60.0,True,1.0,,California,Los Altos
+Leonard Lauder,Leonard Lauder,,21000.0,United States,United States,Fashion & Retail,Estee Lauder,The Estée Lauder Companies,Chairman Emeritus,1933-03-19,M,90.0,False,3.0,,New York,New York
+Takemitsu Takizaki,Takemitsu Takizaki,,21000.0,Japan,Japan,Manufacturing,Sensors,,,1945-06-10,M,77.0,True,,,,Osaka
+Alexey Mordashov & family,Alexey Mordashov & family,,20900.0,Russia,Russia,Metals & Mining,"Steel, investments",,,1965-09-26,M,57.0,True,,,,Moscow
+Vagit Alekperov,Vagit Alekperov,,20500.0,Russia,Russia,Energy,Oil,,,1950-09-01,M,72.0,True,,,,Moscow
+"Thomas Frist, Jr. & family","Thomas Frist, Jr. & family",,20200.0,United States,United States,Healthcare,Hospitals,,,1938-08-12,M,84.0,True,1.0,,Tennessee,Nashville
+Andrew Forrest,Andrew Forrest,,19600.0,Australia,Australia,Metals & Mining,Mining,,,1961-11-18,M,61.0,True,,,,Perth
+Ray Dalio,Ray Dalio,,19100.0,United States,United States,Finance & Investments,Hedge funds,Bridgewater Associates,Founder & Co-Chief Investment Officer,1949-08-08,M,73.0,True,3.0,,Connecticut,Greenwich
+Wang Wenyin,Wang Wenyin,,19000.0,China,China,Metals & Mining,"Mining, copper products",,,1968-03-01,M,55.0,True,,,,Shenzhen
+Eric Li,Eric Li,,19000.0,China,China,Automotive,Automobiles,,,1963-06-01,M,59.0,True,,,,Hangzhou
+Eyal Ofer,Eyal Ofer,,18900.0,Monaco,Israel,Diversified,"Real estate, shipping",,,1950-06-02,M,72.0,False,,,,Monte Carlo
+Qin Yinglin,Qin Yinglin,,18900.0,China,China,Food & Beverage,Pig breeding,,,1965-04-17,M,57.0,True,,,,Nanyang
+Wang Chuanfu,Wang Chuanfu,Q716030,18700.0,China,China,Automotive,"Batteries, automobiles",,,1966-02-15,M,57.0,True,,,,Shenzhen
+Harold Hamm & family,Harold Hamm & family,Q1585842,18500.0,United States,United States,Energy,Oil & gas,Continental Resources Inc. ,Chairman and CEO,1945-12-11,M,77.0,True,1.0,,Oklahoma,Oklahoma City
+David Tepper,David Tepper,Q459538,18500.0,United States,United States,Finance & Investments,Hedge funds,Appaloosa Management,President and Founder,1957-09-11,M,65.0,True,2.0,,Florida,Palm Beach
+Gennady Timchenko,Gennady Timchenko,Q1502398,18500.0,Russia,Russia,Energy,"Oil, gas",,,1952-11-09,M,70.0,True,,,,Moscow
+Daniel Gilbert,Daniel Gilbert,Q58496258,18000.0,United States,United States,Finance & Investments,Quicken Loans,,,1962-01-17,M,61.0,True,1.0,,Michigan,Franklin
+Lakshmi Mittal,Lakshmi Mittal,Q191311,17700.0,United Kingdom,India,Metals & Mining,Steel,ArcelorMittal (ADR),Chairman and CEO,1950-06-15,M,72.0,False,,,,London
+Savitri Jindal & family,Savitri Jindal & family,Q541662,17500.0,India,India,Metals & Mining,Steel,,,1950-03-20,F,73.0,False,,,,Hisar
+Steve Cohen,Steve Cohen,Q512330,17500.0,United States,United States,Finance & Investments,Hedge funds,Point72 Asset Management,Founder,1956-06-11,M,66.0,True,3.0,,Connecticut,Greenwich
+Carl Icahn,Carl Icahn,Q981479,17500.0,United States,United States,Finance & Investments,Investments,Icahn Capital Management,Founder,1936-02-16,M,87.0,True,2.0,,Florida,Indian Creek
+Donald Bren,Donald Bren,Q554822,17400.0,United States,United States,Real Estate,Real estate,Irvine Company,Chairman,1932-05-11,M,90.0,True,4.0,,California,Newport Beach
+"John Menard, Jr.","John Menard, Jr.",Q6248460,17400.0,United States,United States,Fashion & Retail,Home improvement stores,"Menard, Inc.",Founder,1940-01-22,M,83.0,True,1.0,,Wisconsin,Eau Claire
+Rupert Murdoch & family,Rupert Murdoch & family,Q53944,17100.0,United States,United States,Media & Entertainment,"Newspapers, TV network",News Corp Class A,Chairman and CEO,1931-03-11,M,92.0,False,1.0,,New York,New York
+Vicky Safra & family,Vicky Safra & family,Q105816537,16700.0,Switzerland,Brazil,Finance & Investments,Banking,,,1953-01-01,F,70.0,False,,,,Crans-Montana
+Renata Kellnerova & family,Renata Kellnerova & family,Q19602629,16500.0,Czech Republic,Czech Republic,Finance & Investments,"Finance, telecommunications",,,1967-07-04,F,55.0,False,,,,Prague
+"Theo Albrecht, Jr. & family","Theo Albrecht, Jr. & family",Q18704846,16500.0,Germany,Germany,Fashion & Retail,"Aldi, Trader Joe's",,,1951-01-01,M,72.0,False,,,,Mulheim an der Ruhr
+Li Xiting,Li Xiting,Q11979011,16300.0,China,Singapore,Healthcare,medical devices,,,1951-01-01,M,72.0,True,,,,Shenzhen
+Eric Schmidt,Eric Schmidt,Q92747,16200.0,United States,United States,Technology,Google,,,1955-04-27,M,67.0,True,2.0,,California,Atherton
+Stefan Persson,Stefan Persson,Q732202,16200.0,Sweden,Sweden,Fashion & Retail,H&M,Hennes & Mauritz Unsponsored ADR,Chairman,1947-10-04,M,75.0,False,,,,Stockholm
+Michael Platt,Michael Platt,Q131765850,16000.0,Switzerland,United Kingdom,Finance & Investments,Hedge funds,BlueCrest Capital Management,Founder ,1968-03-18,M,55.0,True,,,,Geneva
+Pang Kang,Pang Kang,Q19893905,15900.0,China,China,Food & Beverage,Soy sauce,,,1956-01-19,M,67.0,True,,,,Foshan
+Karl Albrecht Jr. & family,Karl Albrecht Jr. & family,,15800.0,Germany,Germany,Fashion & Retail,Supermarkets,,,,M,,False,,,,
+Beate Heister,Beate Heister,,15800.0,,Germany,Fashion & Retail,Supermarkets,,,,F,,False,,,,
+Jorge Paulo Lemann & family,Jorge Paulo Lemann & family,,15800.0,Switzerland,Brazil,Food & Beverage,Beer,,"Investor, Philanthropist",1939-08-26,M,83.0,True,,,,Zurich
+Peter Woo,Peter Woo,,15800.0,Hong Kong,Hong Kong,Real Estate,Real estate,,,1946-09-05,M,76.0,False,,,,Hong Kong
+Dilip Shanghvi,Dilip Shanghvi,,15600.0,India,India,Healthcare,Pharmaceuticals,,,1955-10-01,M,67.0,True,,,,Mumbai
+Robert Pera,Robert Pera,,15500.0,United States,United States,Technology,Wireless networking,Ubiquiti,Chief Executive Officer,1978-03-10,M,45.0,True,1.0,,California,San Jose
+Radhakishan Damani,Radhakishan Damani,,15300.0,India,India,Fashion & Retail,"Retail, investments",,,1955-01-01,M,68.0,True,,,,Mumbai
+Huang Shilin,Huang Shilin,Q111914923,15200.0,China,China,Automotive,Batteries,,,1967-01-01,M,56.0,True,,,,Ningde
+Dhanin Chearavanont,Dhanin Chearavanont,Q731705,14900.0,Thailand,Thailand,Diversified,Diversified,,,1939-04-19,M,83.0,False,,,,Bangkok
+David Green & family,David Green & family,Q5234347,14900.0,United States,United States,Fashion & Retail,Retail,Hobby Lobby,CEO,1941-11-13,M,81.0,True,2.0,,Oklahoma,Oklahoma City
+Charoen Sirivadhanabhakdi,Charoen Sirivadhanabhakdi,Q6658006,14800.0,Thailand,Thailand,Food & Beverage,"Alcohol, real estate",,,1944-05-02,M,78.0,True,,,,Bangkok
+Charlene de Carvalho-Heineken & family,Charlene de Carvalho-Heineken & family,,14700.0,United Kingdom,Netherlands,Food & Beverage,Heineken,,,1954-06-30,F,68.0,False,,,,London
+Xu Hang,Xu Hang,,14600.0,China,Hong Kong,Healthcare,Medical devices,,,1962-05-22,M,60.0,True,,,,Shenzhen
+Wei Jianjun & family,Wei Jianjun & family,,14500.0,China,China,Automotive,Automobiles,,,1964-03-01,M,59.0,True,,,,Baoding
+Alisher Usmanov,Alisher Usmanov,,14400.0,Uzbekistan,Russia,Metals & Mining,"Steel, telecom, investments",Metalloinvest,Founder,1953-09-09,M,69.0,True,,,,Tashkent
+Goh Cheng Liang,Goh Cheng Liang,,14300.0,Singapore,Singapore,Manufacturing,Paints,,,1927-06-27,M,95.0,True,,,,Singapore
+Kumar Birla,Kumar Birla,,14200.0,India,India,Diversified,Commodities,,,1967-06-14,M,55.0,False,,,,Mumbai
+Aliko Dangote,Aliko Dangote,,14200.0,Nigeria,Nigeria,Manufacturing,"Cement, sugar",Dangote Group,CEO,1957-04-10,M,65.0,True,,,,Lagos
+Kwong Siu-hing,Kwong Siu-hing,,14100.0,Hong Kong,Hong Kong,Real Estate,Real estate,,,1929-12-02,F,93.0,False,,,,Hong Kong
+Idan Ofer,Idan Ofer,,14000.0,United Kingdom,Israel,Diversified,Shipping,,,1955-10-02,M,67.0,False,,,,London
+Chen Bang,Chen Bang,,13900.0,China,China,Healthcare,Hospitals,,,1965-09-01,M,57.0,True,,,,Changsha
+Lui Che Woo,Lui Che Woo,,13900.0,Hong Kong,Hong Kong,Gambling & Casinos,Casinos/hotels,,,1929-04-01,M,94.0,True,,,,Hong Kong
+John Fredriksen,John Fredriksen,,13700.0,United Kingdom,Cyprus,Logistics,Shipping,,Investor,1945-02-01,M,78.0,True,,,,London
+Diane Hendricks,Diane Hendricks,,13700.0,United States,United States,Construction & Engineering,Building supplies,ABC Supply,Cofounder,1947-03-02,F,76.0,True,1.0,,Wisconsin,Afton
+Jan Koum,Jan Koum,,13700.0,United States,United States,Technology,WhatsApp,WhatsApp Inc.,"CEO, cofounder",1976-02-24,M,47.0,True,2.0,,California,Atherton
+Jerry Jones,Jerry Jones,,13300.0,United States,United States,Sports,Dallas Cowboys,Dallas Cowboys,President and General Manager,1942-10-13,M,80.0,True,1.0,,Texas,Dallas
+George Kaiser,George Kaiser,,13300.0,United States,United States,Energy,"Oil & gas, banking",BOK Financial Corp.,Chairman,1942-07-29,M,80.0,False,4.0,,Oklahoma,Tulsa
+Joseph Lau,Joseph Lau,,13300.0,Hong Kong,Hong Kong,Real Estate,Real estate,,,1951-07-21,M,71.0,True,,,,Hong Kong
+Lu Xiangyang,Lu Xiangyang,,13200.0,China,China,Automotive,"Automobiles, batteries",,,1962-12-28,M,60.0,True,,,,Guangzhou
+Harry Triguboff,Harry Triguboff,,13100.0,Australia,Australia,Real Estate,Real estate,,,1933-03-03,M,90.0,True,,,,Sydney
+Uday Kotak,Uday Kotak,,12900.0,India,India,Finance & Investments,Banking,,,1959-03-15,M,64.0,True,,,,Mumbai
+Stanley Kroenke,Stanley Kroenke,Q945207,12900.0,United States,United States,Sports,"Sports, real estate",,,1947-07-29,M,75.0,True,,,Texas,Electra
+Mikhail Fridman,Mikhail Fridman,Q732142,12600.0,United Kingdom,Russia,Energy,"Oil, banking, telecom",,,1964-04-21,M,58.0,True,,,,London
+Sarath Ratanavadi,Sarath Ratanavadi,Q106977260,12300.0,Thailand,Thailand,Energy,Energy,,,1965-07-12,M,57.0,True,,,,Bangkok
+Dang Yanbao,Dang Yanbao,Q111649065,12200.0,China,China,Metals & Mining,Coal,,,1973-02-01,M,50.0,True,,,,Yinchuan
+Jiang Rensheng & family,Jiang Rensheng & family,Q108561860,12200.0,China,China,Healthcare,Vaccines,,,1953-10-08,M,69.0,True,,,,Chongqing
+Shahid Khan,Shahid Khan,Q40960510,12100.0,United States,United States,Automotive,Auto parts,,,1950-07-18,M,72.0,True,1.0,,Florida,Naples
+Laurene Powell Jobs & family,Laurene Powell Jobs & family,Q3133593,12000.0,United States,United States,Technology,"Apple, Disney",Emerson Collective,"Investor, Philanthropist",1963-11-06,F,59.0,False,1.0,,California,Palo Alto
+Robert Kuok,Robert Kuok,Q2121595,11800.0,Hong Kong,Malaysia,Diversified,"Palm oil, shipping, property",,,1923-10-06,M,99.0,True,,,,Hong Kong
+Stephen Ross,Stephen Ross,Q531857,11600.0,United States,United States,Real Estate,Real estate,,,1940-05-10,M,82.0,True,2.0,,New York,New York
+Pavel Durov,Pavel Durov,Q149067,11500.0,United Arab Emirates,United Arab Emirates,Technology,Messaging app,,,1984-10-10,M,38.0,True,,,,Dubai
+Andreas Struengmann & family,Andreas Struengmann & family,Q4755637,11500.0,Germany,Germany,Healthcare,Pharmaceuticals,,,1950-02-16,M,73.0,True,,,,Tegernsee
+Thomas Struengmann & family,Thomas Struengmann & family,,11500.0,Germany,Germany,Healthcare,Pharmaceuticals,,,1950-02-16,M,73.0,True,,,,Tegernsee
+Liu Hanyuan,Liu Hanyuan,,11400.0,China,China,Food & Beverage,Agribusiness,,,1964-01-01,M,59.0,True,,,,Chengdu
+Michael Rubin,Michael Rubin,,11400.0,United States,United States,Fashion & Retail,Online retail,Kynetic,CEO,1972-07-21,M,50.0,True,1.0,,Pennsylvania,Bryn Mawr
+Israel Englander,Israel Englander,,11300.0,United States,United States,Finance & Investments,Hedge funds,"Millennium Management, L.L.C.",Founder,1948-09-30,M,74.0,True,1.0,,New York,New York
+Viatcheslav Kantor,Viatcheslav Kantor,Q4212677,11300.0,Israel,Russia,Manufacturing,"Fertilizer, real estate",,,1953-09-08,M,69.0,True,,,,Herzliya
+Anthony Pratt,Anthony Pratt,Q115558766,11300.0,Australia,Australia,Manufacturing,Manufacturing,,,1960-04-11,M,62.0,False,,,,Melbourne
+Mikhail Prokhorov,Mikhail Prokhorov,Q233581,11300.0,Switzerland,Russia,Finance & Investments,Investments,,,1965-05-03,M,57.0,True,,,,Frauenfeld
+Johann Rupert & family,Johann Rupert & family,Q6216224,11100.0,South Africa,South Africa,Fashion & Retail,Luxury goods,,,1950-06-01,M,72.0,False,,,,Cape Town
+Giorgio Armani,Giorgio Armani,Q157054,11100.0,Italy,Italy,Fashion & Retail,Luxury goods,,,1934-07-11,M,88.0,True,,,,Milan
+Gong Hongjia & family,Gong Hongjia & family,Q18811132,11000.0,Hong Kong,Hong Kong,Finance & Investments,Video surveillance,,,1965-01-01,M,58.0,True,,,,Hong Kong
+Zhang Zhidong,Zhang Zhidong,Q197344,11000.0,China,China,Technology,Internet media,,,1972-01-01,M,51.0,True,,,,Shenzhen
+Philip Anschutz,Philip Anschutz,Q1133456,10900.0,United States,United States,Finance & Investments,"Energy, sports, entertainment",,,1939-12-28,M,83.0,False,3.0,,Colorado,Denver
+Judy Love & family,Judy Love & family,Q64520830,10900.0,United States,United States,Fashion & Retail,Gas stations,Love's Travel Stops and Country Stores,Chairman and CEO,1937-06-17,F,85.0,True,1.0,,Oklahoma,Oklahoma City
+Ricardo Salinas Pliego & family,Ricardo Salinas Pliego & family,Q664097,10900.0,Mexico,Mexico,Fashion & Retail,"Retail, media",,,1955-10-19,M,67.0,False,,,,Mexico City
+Donald Newhouse,Donald Newhouse,Q3036070,10700.0,United States,United States,Media & Entertainment,Media,,,1929-08-05,M,93.0,False,2.0,,New York,New York
+Robert Kraft,Robert Kraft,Q104254,10600.0,United States,United States,Sports,"Manufacturing, New England Patriots",The Kraft Group,Chairman & CEO,1941-06-05,M,81.0,True,3.0,,Massachusetts,Brookline
+Marcel Herrmann Telles & family,Marcel Herrmann Telles & family,Q1893048,10600.0,Brazil,Brazil,Food & Beverage,Beer,,,1950-01-01,M,73.0,True,,,,Sao Paulo
+Sky Xu,Sky Xu,,10500.0,China,China,Fashion & Retail,E-commerce,,,1984-01-01,M,39.0,True,,,,Guangzhou
+Changpeng Zhao,Changpeng Zhao,,10500.0,United Arab Emirates,Canada,Finance & Investments,Cryptocurrency exchange,,,1977-09-10,M,45.0,True,,,,Dubai
+Suleiman Kerimov & family,Suleiman Kerimov & family,,10500.0,Russia,Russia,Finance & Investments,Gold,,,1966-03-12,M,57.0,True,,,,Moscow
+Andrew Beal,Andrew Beal,,10300.0,United States,United States,Finance & Investments,"Banks, real estate",,,1952-11-29,M,70.0,True,1.0,,Texas,Dallas
+Christy Walton,Christy Walton,,10200.0,United States,United States,Fashion & Retail,Walmart,,,1949-02-08,F,74.0,False,1.0,,Wyoming,Jackson
+Eduardo Saverin,Eduardo Saverin,,10200.0,Singapore,Brazil,Technology,Facebook,Meta Platforms,Investor,1982-03-19,M,41.0,True,,,,Singapore
+Viktor Rashnikov,Viktor Rashnikov,,10200.0,Russia,Russia,Manufacturing,Steel,,,1948-10-13,M,74.0,True,,,,Magnitogorsk
+Georg Schaeffler,Georg Schaeffler,,10200.0,Germany,Germany,Automotive,Auto parts,,,1964-10-19,M,58.0,False,,,,Herzogenaurach
+David Duffield,David Duffield,,10200.0,United States,United States,Technology,Business software,Workday,Chairman and Cofounder,1940-09-21,M,82.0,True,3.0,,Nevada,Incline Village
+Carl Cook,Carl Cook,Q112576626,10200.0,United States,United States,Healthcare,Medical devices,,,1962-08-19,M,60.0,False,,,Indiana,Bloomington
+Mike Cannon-Brookes,Mike Cannon-Brookes,Q23939846,10200.0,Australia,Australia,Technology,Software,,,1979-11-17,M,43.0,True,,,,Sydney
+Jeffery Hildebrand,Jeffery Hildebrand,Q6176049,10200.0,United States,United States,Energy,Oil,,,1959-03-05,M,64.0,True,2.0,,Texas,Houston
+Scott Farquhar,Scott Farquhar,Q23939847,10100.0,Australia,Australia,Technology,Software,,,1979-12-17,M,43.0,True,,,,Sydney
+Quek Leng Chan,Quek Leng Chan,Q2122664,10100.0,Malaysia,Malaysia,Diversified,"Banking, property",,,1941-08-12,M,81.0,False,,,,Kuala Lumpur
+Wu Yajun,Wu Yajun,Q2594678,10100.0,China,China,Real Estate,Real estate,,,1964-01-01,F,59.0,True,,,,Beijing
+Autry Stephens,Autry Stephens,Q124537944,10000.0,United States,United States,Energy,Oil,,,1938-03-08,M,85.0,True,,,Texas,Midland
+Liu Yongxing,Liu Yongxing,Q1719548,9900.0,China,China,Service,Diversified,East Hope Group,Chairman,1948-06-01,M,74.0,True,,,,Shanghai
+Tanya Saadé Zeenny,Tanya Saadé Zeenny,Q126720250,9800.0,France,France,Logistics,Shipping,,,1968-02-01,F,55.0,False,,,,Marseille
+Rodolphe Saadé,Rodolphe Saadé,Q3438372,9800.0,France,France,Logistics,Shipping,CMA CGM,Chairman and CEO,1970-03-03,M,53.0,False,,,,Marseille
+Melker Schorling & family,Melker Schorling & family,Q1919467,9800.0,Sweden,Sweden,Finance & Investments,Investments,,,1947-05-15,M,75.0,True,,,,Stockholm
+Nicolas Puech,Nicolas Puech,Q18745021,9800.0,Switzerland,France,Fashion & Retail,Hermes,,,1943-01-29,M,80.0,False,,,,Martigny
+Vinod Adani,Vinod Adani,Q103991895,9800.0,United Arab Emirates,Cyprus,Diversified,"Infrastructure, commodities",,,1949-01-10,M,74.0,True,,,,Dubai
+"Jacques Saadé, Jr.","Jacques Saadé, Jr.",,9800.0,France,France,Logistics,Shipping,,,1971-08-10,M,51.0,False,,,,Marseille
+Andrei Guryev & family,Andrei Guryev & family,,9700.0,Russia,Russia,Manufacturing,Fertilizers,,,1960-03-24,M,63.0,True,,,,Moscow
+Michael Kim,Michael Kim,Q57418688,9700.0,South Korea,United States,Finance & Investments,Private equity,MBK Partners,,1963-10-01,M,59.0,True,1.0,,,Seoul
+Lei Jun,Lei Jun,,9700.0,China,China,Technology,Smartphones,Xiaomi,Founder and CEO,1969-12-16,M,53.0,True,,,,Beijing
+Friedhelm Loh,Friedhelm Loh,,9700.0,Germany,Germany,Manufacturing,Manufacturing,,,1946-08-15,M,76.0,False,,,,Haiger
+Sun Piaoyang,Sun Piaoyang,,9700.0,China,China,Healthcare,Pharmaceuticals,,,1958-09-01,M,64.0,True,,,,Lianyungang
+Victoria Mars,Victoria Mars,,9600.0,United States,United States,Food & Beverage,"Candy, pet food",,,1956-12-15,F,66.0,False,,,Pennsylvania,Philadelphia
+Valerie Mars,Valerie Mars,,9600.0,United States,United States,Food & Beverage,"Candy, pet food",,,1959-01-26,F,64.0,False,,,New York,New York
+Pamela Mars,Pamela Mars,,9600.0,United States,United States,Food & Beverage,"Candy, pet food",,,1960-08-01,F,62.0,False,,,Virginia,Alexandria
+Marijke Mars,Marijke Mars,,9600.0,United States,United States,Food & Beverage,"Candy, pet food",,,1964-07-28,F,58.0,False,,,California,Los Angeles
+Jin Baofang,Jin Baofang,,9600.0,China,China,Energy,Solar panels,,,1952-09-01,M,70.0,True,,,,Xingtai
+Rick Cohen & family,Rick Cohen & family,,9600.0,United States,United States,Technology,Warehouse automation,C&S Wholesale Grocers,Entrepreneur,1952-07-25,M,70.0,False,,,New Hampshire,Keene
+Q62009054,Alexandre Arnault,Q62009054,,,,,,,,,,,,,,,
+Q105037450,Jean Arnault,Q105037450,,,,,,,,,,,,,,,
+Q2853612,Antoine Arnault,Q2853612,,,,,,,,,,,,,,,
+Q105037484,Marie Josephe Arnault,Q105037484,,,,,,,,,,,,,,,
+Q3021804,Delphine Arnault,Q3021804,,,,,,,,,,,,,,,
+Q105037449,Frédéric Arnault,Q105037449,,,,,,,,,,,,,,,
+Q18046005,Anne Dewavrin,Q18046005,,,,,,,,,,,,,,,
+Q3144816,Hélène Mercier-Arnault,Q3144816,,,,,,,,,,,,,,,
+Q105037483,Q105037483,Q105037483,,,,,,,,,,,,,,,
+Q101674980,Vivian Wilson,Q101674980,,,,,,,,,,,,,,,
+Q101675036,Saxon Musk,Q101675036,,,,,,,,,,,,,,,
+Q101675234,Damian Musk,Q101675234,,,,,,,,,,,,,,,
+Q6409751,Kimbal Musk,Q6409751,,,,,,,,,,,,,,,
+Q269309,Talulah Riley,Q269309,,,,,,,,,,,,,,,
+Q6318376,Justine Musk,Q6318376,,,,,,,,,,,,,,,
+Q7827568,Tosca Musk,Q7827568,,,,,,,,,,,,,,,
+Q35723119,Errol Musk,Q35723119,,,,,,,,,,,,,,,
+Q93418989,X Æ A-Ⅻ Musk,Q93418989,,,,,,,,,,,,,,,
+Q104721244,Elliot Rush Musk,Q104721244,,,,,,,,,,,,,,,
+Q24007468,Maye Musk,Q24007468,,,,,,,,,,,,,,,
+Q97572429,Kai Musk,Q97572429,,,,,,,,,,,,,,,
+Q95724881,Griffin Musk,Q95724881,,,,,,,,,,,,,,,
+Q111204042,Exa Musk,Q111204042,,,,,,,,,,,,,,,
+Q139766849,Q139766849,Q139766849,,,,,,,,,,,,,,,
+Q133206081,Seldon Musk,Q133206081,,,,,,,,,,,,,,,
+Q111363577,Asha Rose Musk,Q111363577,,,,,,,,,,,,,,,
+Q105538968,Alexandra Musk,Q105538968,,,,,,,,,,,,,,,
+Q109731214,Nevada Musk,Q109731214,,,,,,,,,,,,,,,
+Q122374054,Tau Musk,Q122374054,,,,,,,,,,,,,,,
+Q133456202,Arcadia Musk,Q133456202,,,,,,,,,,,,,,,
+Q122374852,Azure Musk,Q122374852,,,,,,,,,,,,,,,
+Q122374820,Strider Musk,Q122374820,,,,,,,,,,,,,,,
+Q10322797,MacKenzie Scott,Q10322797,,,,,,,,,,,,,,,
+Q97749941,Ted Jorgensen,Q97749941,,,,,,,,,,,,,,,
+Q4407963,Lauren Sánchez,Q4407963,,,,,,,,,,,,,,,
+Q23784752,Mark Bezos,Q23784752,,,,,,,,,,,,,,,
+Q92464290,Jackie Bezos,Q92464290,,,,,,,,,,,,,,,
+Q102433534,Preston Bezos,Q102433534,,,,,,,,,,,,,,,
+Q102433548,second son of Jeff Bezos,Q102433548,,,,,,,,,,,,,,,
+Q102433555,third son of Jeff Bezos,Q102433555,,,,,,,,,,,,,,,
+Q1840340,Megan Ellison,Q1840340,,,,,,,,,,,,,,,
+Q30302765,Florence Spellman,Q30302765,,,,,,,,,,,,,,,
+Q22244566,Adda Quinn,Q22244566,,,,,,,,,,,,,,,
+Q22244572,Barbara Boothe,Q22244572,,,,,,,,,,,,,,,
+Q22244570,Nancy Wheeler Jenkins,Q22244570,,,,,,,,,,,,,,,
+Q5233363,David Ellison,Q5233363,,,,,,,,,,,,,,,
+Q4239903,Melanie Craft,Q4239903,,,,,,,,,,,,,,,
+Q56222319,Doris Buffett,Q56222319,,,,,,,,,,,,,,,
+Q96756817,Astrid Menks,Q96756817,,,,,,,,,,,,,,,
+Q102197117,Roberta Buffett Elliott,Q102197117,,,,,,,,,,,,,,,
+Q7647630,Susan Buffett,Q7647630,,,,,,,,,,,,,,,
+Q4079744,Howard Graham Buffett,Q4079744,,,,,,,,,,,,,,,
+Q7173047,Peter Buffett,Q7173047,,,,,,,,,,,,,,,
+Q7647504,Susan Alice Buffett,Q7647504,,,,,,,,,,,,,,,
+Q55979202,Leila Stahl Buffett,Q55979202,,,,,,,,,,,,,,,
+Q23011254,Jennifer Katherine Gates,Q23011254,,,,,,,,,,,,,,,
+Q23011256,Phoebe Adele Gates,Q23011256,,,,,,,,,,,,,,,
+Q23011257,Rory John Gates,Q23011257,,,,,,,,,,,,,,,
+Q463877,Melinda Gates,Q463877,,,,,,,,,,,,,,,
+Q454928,Mary Maxwell Gates,Q454928,,,,,,,,,,,,,,,
+Q92466067,Kristianne Gates,Q92466067,,,,,,,,,,,,,,,
+Q92466304,Libby Gates MacPhee,Q92466304,,,,,,,,,,,,,,,
+Q684014,Bill Gates Sr.,Q684014,,,,,,,,,,,,,,,
+Q22339203,Charlotte Bloomberg,Q22339203,,,,,,,,,,,,,,,
+Q22339200,William Henry Bloomberg,Q22339200,,,,,,,,,,,,,,,
+Q980958,Georgina Bloomberg,Q980958,,,,,,,,,,,,,,,
+Q17978424,Emma Bloomberg,Q17978424,,,,,,,,,,,,,,,
+Q22290413,Susan Brown,Q22290413,,,,,,,,,,,,,,,
+Q22339052,Marjorie Tiven,Q22339052,,,,,,,,,,,,,,,
+Q5042663,Carlos Slim Domit,Q5042663,,,,,,,,,,,,,,,
+Q101482501,Soumaya Domit Gemayel,Q101482501,,,,,,,,,,,,,,,
+Q105855215,Linda Helú Atta,Q105855215,,,,,,,,,,,,,,,
+Q105853973,Marco Antonio Slim Domit,Q105853973,,,,,,,,,,,,,,,
+Q105855206,Julián Slim Haddad,Q105855206,,,,,,,,,,,,,,,
+Q381748,Anil Ambani,Q381748,,,,,,,,,,,,,,,
+Q94524844,Anant Ambani,Q94524844,,,,,,,,,,,,,,,
+Q468364,Dhirubhai Ambani,Q468364,,,,,,,,,,,,,,,
+Q23772157,Akash Ambani,Q23772157,,,,,,,,,,,,,,,
+Q7041178,Nita Ambani,Q7041178,,,,,,,,,,,,,,,
+Q124435495,Kokilaben Ambani,Q124435495,,,,,,,,,,,,,,,
+Q23799828,Isha Ambani,Q23799828,,,,,,,,,,,,,,,
+Q3169570,Jean-Pierre Meyers,Q3169570,,,,,,,,,,,,,,,
+Q297804,Liliane Bettencourt,Q297804,,,,,,,,,,,,,,,
+Q3170071,Jean-Victor Meyers,Q3170071,,,,,,,,,,,,,,,
+Q517072,André Bettencourt,Q517072,,,,,,,,,,,,,,,
+Q105100607,"Carl Victor Page, Jr.",Q105100607,,,,,,,,,,,,,,,
+Q15791098,Carl Victor Page,Q15791098,,,,,,,,,,,,,,,
+Q14251045,Lucinda Southworth,Q14251045,,,,,,,,,,,,,,,
+Q136761400,Antonio Ortega Rodríguez,Q136761400,,,,,,,,,,,,,,,
+Q103911950,Flora Pérez,Q103911950,,,,,,,,,,,,,,,
+Q103256812,Marcos Ortega Mer,Q103256812,,,,,,,,,,,,,,,
+Q1086680,Rosalía Mera,Q1086680,,,,,,,,,,,,,,,
+Q20532802,Marta Ortega,Q20532802,,,,,,,,,,,,,,,
+Q136762276,Q136762276,Q136762276,,,,,,,,,,,,,,,
+Q136762344,Q136762344,Q136762344,,,,,,,,,,,,,,,
+Q136762145,Antonio Ortega Gaona,Q136762145,,,,,,,,,,,,,,,
+Q136761549,Josefina Gaona Hernández,Q136761549,,,,,,,,,,,,,,,
+Q18536851,Sandra Ortega Mera,Q18536851,,,,,,,,,,,,,,,
+Q105100797,Sam Brin,Q105100797,,,,,,,,,,,,,,,
+Q22442744,Benji Wojin,Q22442744,,,,,,,,,,,,,,,
+Q22442746,Chloe Wojin,Q22442746,,,,,,,,,,,,,,,
+Q15455589,Michael Brin,Q15455589,,,,,,,,,,,,,,,
+Q2069573,Anne Wojcicki,Q2069573,,,,,,,,,,,,,,,
+Q13377792,Eugenia Brin,Q13377792,,,,,,,,,,,,,,,
+Q123336416,Aurelia Chan Zuckerberg,Q123336416,,,,,,,,,,,,,,,
+Q102400157,August Chan Zuckerberg,Q102400157,,,,,,,,,,,,,,,
+Q20900226,Karen Kempner,Q20900226,,,,,,,,,,,,,,,
+Q20900225,Edwardes Zuckerberg,Q20900225,,,,,,,,,,,,,,,
+Q20900227,Priscilla Chan,Q20900227,,,,,,,,,,,,,,,
+Q22302383,Maxima Chan Zuckerberg,Q22302383,,,,,,,,,,,,,,,
+Q292708,Randi Zuckerberg,Q292708,,,,,,,,,,,,,,,
+Q22276668,Arielle Zuckerberg,Q22276668,,,,,,,,,,,,,,,
+Q22276670,Donna Zuckerberg,Q22276670,,,,,,,,,,,,,,,
+Q4909771,Bill Koch,Q4909771,,,,,,,,,,,,,,,
+Q1174641,David Koch,Q1174641,,,,,,,,,,,,,,,
+Q25189417,Elizabeth Koch,Q25189417,,,,,,,,,,,,,,,
+Q104450812,Mary Clementine Koch,Q104450812,,,,,,,,,,,,,,,
+Q5498590,Frederick R. Koch,Q5498590,,,,,,,,,,,,,,,
+Q338986,Fred Chase Koch,Q338986,,,,,,,,,,,,,,,
+Q101567015,Melani Lowman-Walton,Q101567015,,,,,,,,,,,,,,,
+Q289571,Alice Walton,Q289571,,,,,,,,,,,,,,,
+Q497827,Sam Walton,Q497827,,,,,,,,,,,,,,,
+Q256075,Helen Walton,Q256075,,,,,,,,,,,,,,,
+Q484669,John T. Walton,Q484669,,,,,,,,,,,,,,,
+Q741784,Jim Walton,Q741784,,,,,,,,,,,,,,,
+Q736477,S. Robson Walton,Q736477,,,,,,,,,,,,,,,
+Q8019802,William W. Knight,Q8019802,,,,,,,,,,,,,,,
+Q107539681,Lota Cloy Hatfield,Q107539681,,,,,,,,,,,,,,,
+Q107539165,Matthew Knight,Q107539165,,,,,,,,,,,,,,,
+wiki_2_daughters,2 daughters,wiki_2_daughters,,,,,,,,,,,,,,,
+Q106578009,Dominique Pinault,Q106578009,,,,,,,,,,,,,,,
+Q106577957,François Pinault,Q106577957,,,,,,,,,,,,,,,
+Q1371822,François-Henri Pinault,Q1371822,,,,,,,,,,,,,,,
+Q106577955,Eugénie Pinault,Q106577955,,,,,,,,,,,,,,,
+Q106578098,Louise Gautier,Q106578098,,,,,,,,,,,,,,,
+Q22001178,Alfred Kühne,Q22001178,,,,,,,,,,,,,,,
+Q251751,Michele Ferrero,Q251751,,,,,,,,,,,,,,,
+Q515349,Pietro Ferrero Jr.,Q515349,,,,,,,,,,,,,,,
+Q22277798,Maria Franca Fissolo,Q22277798,,,,,,,,,,,,,,,
+Q6775988,Martin Lee,Q6775988,,,,,,,,,,,,,,,
+Q7175408,Peter Lee Ka-kit,Q7175408,,,,,,,,,,,,,,,
+wiki_janine_coslett,Janine Coslett,wiki_janine_coslett,,,,,,,,,,,,,,,
+Q14250,Barbara Simons,Q14250,,,,,,,,,,,,,,,
+Q30122788,Nat Simons,Q30122788,,,,,,,,,,,,,,,
+Q19309867,Teddy Schwarzman,Q19309867,,,,,,,,,,,,,,,
+Q97446528,Zibby Owens,Q97446528,,,,,,,,,,,,,,,
+Q2561068,Werner E. Klatten,Q2561068,,,,,,,,,,,,,,,
+Q75900,Stefan Quandt,Q75900,,,,,,,,,,,,,,,
+Q72524,Herbert Quandt,Q72524,,,,,,,,,,,,,,,
+Q75882,Johanna Quandt,Q75882,,,,,,,,,,,,,,,
+Q125493364,Bianca Rinehart,Q125493364,,,,,,,,,,,,,,,
+Q20684250,John Hancock,Q20684250,,,,,,,,,,,,,,,
+Q1804844,Lang Hancock,Q1804844,,,,,,,,,,,,,,,
+Q52431402,Sara Mota de Larrea,Q52431402,,,,,,,,,,,,,,,
+Q17460795,S N Balakrishnan,Q17460795,,,,,,,,,,,,,,,
+Q105771399,Vamasundari Devi,Q105771399,,,,,,,,,,,,,,,
+Q7368846,Roshni Nadar,Q7368846,,,,,,,,,,,,,,,
+Q6414815,Kiran Nadar,Q6414815,,,,,,,,,,,,,,,
+Q105771416,Sivasubramaniya Nadar,Q105771416,,,,,,,,,,,,,,,
+Q118630449,Low Yi Ngo,Q118630449,,,,,,,,,,,,,,,
+Q118631177,Elaine Low,Q118631177,,,,,,,,,,,,,,,
+wiki_dale_mcdonald,Dale McDonald,wiki_dale_mcdonald,,,,,,,,,,,,,,,
+Q15137788,Aleksandra Melnichenko,Q15137788,,,,,,,,,,,,,,,
+Q289590,Susanne Klatten,Q289590,,,,,,,,,,,,,,,
+Q312556,Jeff Bezos,Q312556,,,,,,,,,,,,,,,
+Q5213754,Dan Jewett,Q5213754,,,,,,,,,,,,,,,
+Q102433590,adoptive daughter of Jeff Bezos,Q102433590,,,,,,,,,,,,,,,
+Q100900659,Widowati Hartono,Q100900659,,,,,,,,,,,,,,,
+Q7078539,Oei Wie Gwan,Q7078539,,,,,,,,,,,,,,,
+Q93085636,Martin Hartono,Q93085636,,,,,,,,,,,,,,,
+Q102369983,Goei Tjoe Nio,Q102369983,,,,,,,,,,,,,,,
+Q6828395,Michael Bambang Hartono,Q6828395,,,,,,,,,,,,,,,
+Q47453423,Anastasia Potanina,Q47453423,,,,,,,,,,,,,,,
+Q115727797,Ivan Potanin,Q115727797,,,,,,,,,,,,,,,
+Q105037371,Ma Yuanbao,Q105037371,,,,,,,,,,,,,,,
+Q105037369,Ma Yuankun,Q105037369,,,,,,,,,,,,,,,
+Q105037384,Cui Wencai,Q105037384,,,,,,,,,,,,,,,
+Q105037391,Ma Laifa,Q105037391,,,,,,,,,,,,,,,
+Q23011253,Zhang Ying,Q23011253,,,,,,,,,,,,,,,
+wiki_married,Married,wiki_married,,,,,,,,,,,,,,,
+Q525025,Andrónico Lukšić,Q525025,,,,,,,,,,,,,,,
+Q5928591,Jean-Paul Luksic Fontbona,Q5928591,,,,,,,,,,,,,,,
+wiki_andr_nico_luksic_abaroa,Andrónico Luksic Abaroa,wiki_andr_nico_luksic_abaroa,,,,,,,,,,,,,,,
+wiki_including_jean_paul_luksic_fontbona,including Jean-Paul Luksic Fontbona,wiki_including_jean_paul_luksic_fontbona,,,,,,,,,,,,,,,
+Q100604499,Ksenia Frank,Q100604499,,,,,,,,,,,,,,,
+Q7914953,Vanisha Mittal,Q7914953,,,,,,,,,,,,,,,
+Q106481567,Mohan Lal Mittal,Q106481567,,,,,,,,,,,,,,,
+Q357616,Aditya Mittal,Q357616,,,,,,,,,,,,,,,
+Q19561601,Pramod Mittal,Q19561601,,,,,,,,,,,,,,,
+Q106481568,Geeta Mittal,Q106481568,,,,,,,,,,,,,,,
+Q106481572,Usha Mittal,Q106481572,,,,,,,,,,,,,,,
+Q104541091,Seema Mittal,Q104541091,,,,,,,,,,,,,,,
+Q7295449,Ratan Jindal,Q7295449,,,,,,,,,,,,,,,
+Q260004,O. P. Jindal,Q260004,,,,,,,,,,,,,,,
+Q7402688,Sajjan Jindal,Q7402688,,,,,,,,,,,,,,,
+Q7077154,Naveen Jindal,Q7077154,,,,,,,,,,,,,,,
+Q16730305,Prithviraj Jindal,Q16730305,,,,,,,,,,,,,,,
+Q16202347,Brett Icahn,Q16202347,,,,,,,,,,,,,,,
+Q6861118,Milton H. Bren,Q6861118,,,,,,,,,,,,,,,
+Q6765256,Marion Jorgensen,Q6765256,,,,,,,,,,,,,,,
+Q2879369,Paul Menard,Q2879369,,,,,,,,,,,,,,,
+Q76040517,Anne Kantor,Q76040517,,,,,,,,,,,,,,,
+Q471851,James Murdoch,Q471851,,,,,,,,,,,,,,,
+Q76040516,Janet Calvert-Jones,Q76040516,,,,,,,,,,,,,,,
+Q23005272,Grace Helen Murdoch,Q23005272,,,,,,,,,,,,,,,
+Q3215817,Lachlan Murdoch,Q3215817,,,,,,,,,,,,,,,
+Q126360949,Elena Zhukova,Q126360949,,,,,,,,,,,,,,,
+Q713195,Elisabeth Murdoch,Q713195,,,,,,,,,,,,,,,
+Q23005288,Chloe Murdoch,Q23005288,,,,,,,,,,,,,,,
+Q23002984,Patricia Booker,Q23002984,,,,,,,,,,,,,,,
+Q2213516,Wendi Murdoch,Q2213516,,,,,,,,,,,,,,,
+Q26924403,Prudence Murdoch,Q26924403,,,,,,,,,,,,,,,
+Q3051101,Elisabeth Murdoch,Q3051101,,,,,,,,,,,,,,,
+Q3132687,Keith Murdoch,Q3132687,,,,,,,,,,,,,,,
+Q76061867,Helen Handbury,Q76061867,,,,,,,,,,,,,,,
+Q239476,Jerry Hall,Q239476,,,,,,,,,,,,,,,
+Q15522089,Anna Murdoch Mann,Q15522089,,,,,,,,,,,,,,,
+Q731621,Joseph Safra,Q731621,,,,,,,,,,,,,,,
+wiki_including_alberto_j_safra,including Alberto J. Safra,wiki_including_alberto_j_safra,,,,,,,,,,,,,,,
+Q1395375,Petr Kellner,Q1395375,,,,,,,,,,,,,,,
+Q116054063,Lara Kellnerová,Q116054063,,,,,,,,,,,,,,,
+Q116054091,Marie Isabella Kellnerová,Q116054091,,,,,,,,,,,,,,,
+Q23072395,Anna Kellnerová,Q23072395,,,,,,,,,,,,,,,
+Q655637,Berthold Albrecht,Q655637,,,,,,,,,,,,,,,
+Q57771,Theo Albrecht,Q57771,,,,,,,,,,,,,,,
+Q59245705,Cäcilie Albrecht,Q59245705,,,,,,,,,,,,,,,
+Q71579443,Sophie Schmidt,Q71579443,,,,,,,,,,,,,,,
+Q16186882,Wendy Schmidt,Q16186882,,,,,,,,,,,,,,,
+Q4982435,Lottie Tham,Q4982435,,,,,,,,,,,,,,,
+Q19060216,Tom Persson,Q19060216,,,,,,,,,,,,,,,
+Q3544628,Erling Persson,Q3544628,,,,,,,,,,,,,,,
+Q16596556,Charlotte Söderström,Q16596556,,,,,,,,,,,,,,,
+Q18934583,Sian Persson,Q18934583,,,,,,,,,,,,,,,
+Q1719952,Karl-Johan Persson,Q1719952,,,,,,,,,,,,,,,
+Q106680338,Chia Ek Chor,Q106680338,,,,,,,,,,,,,,,
+Q7644370,Suphachai Chearavanont,Q7644370,,,,,,,,,,,,,,,
+Q105763245,Soopakij Chearavanont,Q105763245,,,,,,,,,,,,,,,
+Q85522629,Varnnee Chearavanont Ross,Q85522629,,,,,,,,,,,,,,,
+Q105763253,Narong Chearavanont,Q105763253,,,,,,,,,,,,,,,
+Q105763290,Tipaporn Chearavanont,Q105763290,,,,,,,,,,,,,,,
+wiki_khunying_wanna_sirivadhanabhakdi,Khunying Wanna Sirivadhanabhakdi,wiki_khunying_wanna_sirivadhanabhakdi,,,,,,,,,,,,,,,
+wiki_including_thapana_sirivadhanabhakdi_and_wallapa_traisorat,including Thapana Sirivadhanabhakdi and Wallapa Traisorat,wiki_including_thapana_sirivadhanabhakdi_and_wallapa_traisorat,,,,,,,,,,,,,,,
+Q4766736,Ann Walton Kroenke,Q4766736,,,,,,,,,,,,,,,
+Q16731064,Whitney Ann Kroenke,Q16731064,,,,,,,,,,,,,,,
+Q16221008,Josh Kroenke,Q16221008,,,,,,,,,,,,,,,
+Q137798063,Nalinee Ratanavadi,Q137798063,,,,,,,,,,,,,,,
+Q2983236,Lisa Brennan-Jobs,Q2983236,,,,,,,,,,,,,,,
+Q20895866,Erin Sienna,Q20895866,,,,,,,,,,,,,,,
+Q20895867,Eve Jobs,Q20895867,,,,,,,,,,,,,,,
+Q20895861,Reed Paul,Q20895861,,,,,,,,,,,,,,,
+Q19837,Steve Jobs,Q19837,,,,,,,,,,,,,,,
+Q106623003,Jill Friedman,Q106623003,,,,,,,,,,,,,,,
+Q106623033,Ruth Kuok,Q106623033,,,,,,,,,,,,,,,
+Q106622976,Yen Kuok,Q106622976,,,,,,,,,,,,,,,
+Q105758584,Phillip Kuok Hock Khee,Q105758584,,,,,,,,,,,,,,,
+Q15304503,Kuok Khoon Ean,Q15304503,,,,,,,,,,,,,,,
+Q105758590,Tang Kak Ji,Q105758590,,,,,,,,,,,,,,,
+Q8979616,Beau Kuok,Q8979616,,,,,,,,,,,,,,,
+Q105758631,Kuok Hui Kwong,Q105758631,,,,,,,,,,,,,,,
+Q105758656,Kuok Khoon Hua,Q105758656,,,,,,,,,,,,,,,
+Q105758650,Sue Kuok Suon Kwong,Q105758650,,,,,,,,,,,,,,,
+Q106622993,Joyce Kuok,Q106622993,,,,,,,,,,,,,,,
+Q106622981,Pauline Ho,Q106622981,,,,,,,,,,,,,,,
+Q105758579,Kuok Keng Kang,Q105758579,,,,,,,,,,,,,,,
+Q4171104,Valery Durov,Q4171104,,,,,,,,,,,,,,,
+Q7035781,Nikolai Durov,Q7035781,,,,,,,,,,,,,,,
+Q7794253,Thomas Strüngmann,Q7794253,,,,,,,,,,,,,,,
+Q4382195,Irina Prokhorova,Q4382195,,,,,,,,,,,,,,,
+Q593618,Anton Edward Rupert,Q593618,,,,,,,,,,,,,,,
+Q75471872,Rosanna Armani,Q75471872,,,,,,,,,,,,,,,
+Q63258146,Wang Yixian,Q63258146,,,,,,,,,,,,,,,
+Q8463075,Zhang Renli,Q8463075,,,,,,,,,,,,,,,
+Q63254320,Q63254320,Q63254320,,,,,,,,,,,,,,,
+Q134726960,Q134726960,Q134726960,,,,,,,,,,,,,,,
+Q98068287,Zhang Zhiyuan,Q98068287,,,,,,,,,,,,,,,
+Q11068639,Zhang Quan,Q11068639,,,,,,,,,,,,,,,
+Q133824545,Q133824545,Q133824545,,,,,,,,,,,,,,,
+Q63258121,Q63258121,Q63258121,,,,,,,,,,,,,,,
+Q5970037,Zhang Yanqing,Q5970037,,,,,,,,,,,,,,,
+Q26634979,Sue Anschutz-Rodgers,Q26634979,,,,,,,,,,,,,,,
+Q19667891,Tom Love,Q19667891,,,,,,,,,,,,,,,
+Q6043164,Ninfa Salinas Sada,Q6043164,,,,,,,,,,,,,,,
+Q16095872,Hugo Salinas Price,Q16095872,,,,,,,,,,,,,,,
+Q55440077,Steven O. Newhouse,Q55440077,,,,,,,,,,,,,,,
+Q7411781,"Samuel Irving Newhouse, Sr.",Q7411781,,,,,,,,,,,,,,,
+Q2204566,S. I. Newhouse,Q2204566,,,,,,,,,,,,,,,
+Q56668895,Mitzi E. Newhouse,Q56668895,,,,,,,,,,,,,,,
+wiki_melinda_hildebrand,Melinda Hildebrand,wiki_melinda_hildebrand,,,,,,,,,,,,,,,
+Q106707818,Quek Sue Yian,Q106707818,,,,,,,,,,,,,,,
+Q106707852,Quek Kon Sean,Q106707852,,,,,,,,,,,,,,,
+Q106707866,Quek Kon Ghee,Q106707866,,,,,,,,,,,,,,,
+Q104668516,Kwek Hong Lye,Q104668516,,,,,,,,,,,,,,,
+Q106707882,Yap Suan Leng,Q106707882,,,,,,,,,,,,,,,
+wiki_linda_stephens,Linda Stephens,wiki_linda_stephens,,,,,,,,,,,,,,,
+wiki_liu_shawn,Liu Shawn,wiki_liu_shawn,,,,,,,,,,,,,,,
+Q126720293,Jacques Junior Saadé,Q126720293,,,,,,,,,,,,,,,
+Q129555919,Naila Saadé,Q129555919,,,,,,,,,,,,,,,
+Q3438372,Q3438372,Q3438372,,,,,,,,,,,,,,,
+Q3159949,Jacques Saadé,Q3159949,,,,,,,,,,,,,,,
+Q129561189,Véronique Saadé,Q129561189,,,,,,,,,,,,,,,
+Q126720250,Tania Saadé,Q126720250,,,,,,,,,,,,,,,
+Q2899655,Bertrand Puech,Q2899655,,,,,,,,,,,,,,,
+Q121618365,Yvonne Hermès,Q121618365,,,,,,,,,,,,,,,
+Q105069748,Shantaben Adani,Q105069748,,,,,,,,,,,,,,,
+Q105069722,Krupa Adani,Q105069722,,,,,,,,,,,,,,,
+Q59268431,Pranav Adani,Q59268431,,,,,,,,,,,,,,,
+Q5527865,Gautam Adani,Q5527865,,,,,,,,,,,,,,,

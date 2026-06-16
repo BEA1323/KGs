@@ -1,0 +1,881 @@
+id,node_type,label,qid,description,country,industry,founded_date,founder,headquarters,location,employee_count,stock_exchange,parent_company,data_source
+Q62009054,person,Alexandre Arnault,Q62009054,,,,,,,,,,,wikidata
+Q3268666,entity,Lycée Faidherbe,Q3268666,"school in Lille, France",France,,1965-05-01,,,Lille,,,,wikidata
+Q105037450,person,Jean Arnault,Q105037450,Bernard Arnault's son,,,,,,,,,,wikidata
+Q2853612,person,Antoine Arnault,Q2853612,French businessman,,,,,,,,,,wikidata
+Q273626,entity,École polytechnique,Q273626,French engineering grande école (selective higher education institution),France,higher education,1794-09-28,Gaspard Monge,Palaiseau,,,,,wikidata
+Q105037484,person,Marie Josephe Arnault,Q105037484,,,,,,,,,,,wikidata
+Q3021804,person,Delphine Arnault,Q3021804,French businesswoman,,,,,,,,,,wikidata
+Q140686,entity,chairperson,Q140686,leading or presiding officer of an organized group,,,,,,,,,,wikidata
+Q105037449,person,Frédéric Arnault,Q105037449,French businessman,,,,,,,,,,wikidata
+Q18046005,person,Anne Dewavrin,Q18046005,,,,,,,,,,,wikidata
+Q3144816,person,Hélène Mercier-Arnault,Q3144816,Canadian-born classical pianist (born 1960),,,,,,,,,,wikidata
+Q705996,entity,director,Q705996,person deciding on the business management of the company,,,,,,,,,,wikidata
+Q105037483,person,Q105037483,Q105037483,,,,,,,,,,,wikidata
+Q428322,entity,président-directeur général,Q428322,CEO position in France,,,,,,,,,,wikidata
+Q3020072,company,De Beers LV,Q3020072,Firm,France,,2001-01-01,,London,,,,De Beers,wikidata
+Q504998,company,LVMH,Q504998,French multinational luxury goods conglomerate,France,retail,1987-06-03,Alain Chevalier,Headquarters of LVMH,,215000,Euronext Paris,Christian Dior,wikidata
+Q542767,company,Christian Dior,Q542767,French multinational luxury fashion house,France,holding company activities,1958-01-01,Christian Dior,Paris,,,Euronext Paris,Agache,wikidata
+Q478214,org,Tesla,Q478214,"American automotive, energy storage and solar power company",United States,solar industry,2003-07-01,Marc Tarpenning,Austin,,140473,London Stock Exchange,Elon Musk,wikidata
+Q1329269,university,The Wharton School,Q1329269,business school of the University of Pennsylvania,United States,,1881-01-01,Joseph Wharton,Philadelphia,Philadelphia,,,,wikidata
+Q918,entity,X,Q918,American social networking service founded in 2006,United States,Internet,2006-03-21,Biz Stone,Bastrop,,,,X Corp.,wikidata
+Q101674980,person,Vivian Wilson,Q101674980,American social media personality and daughter of Elon Musk (born 2004),,,,,,,,,,wikidata
+Q101675036,person,Saxon Musk,Q101675036,son of Elon Musk,,,,,,,,,,wikidata
+Q101675234,person,Damian Musk,Q101675234,son of Elon Musk,,,,,,,,,,wikidata
+Q49117,university,University of Pennsylvania,Q49117,"private research university in Philadelphia, Pennsylvania, United States",United States,higher education,1740-11-14,William Shippen,Philadelphia,Philadelphia,19456,,,wikidata
+Q7242167,entity,Pretoria Boys High School,Q7242167,school in South Africa,South Africa,,1901-06-03,,,Gauteng,,,,wikidata
+Q48817614,entity,Bryanston High School,Q48817614,"public school in Sandton, South Africa",South Africa,,1968-01-01,,,Gauteng,,,,wikidata
+Q484876,entity,chief executive officer,Q484876,highest-ranking corporate officer,,,,,,,,,,wikidata
+Q46845259,entity,Elon Musk's Tesla Roadster,Q46845259,sports car launched into space in 2018,,,,,,,,,Elon Musk,wikidata
+Q6409751,person,Kimbal Musk,Q6409751,South African-Canadian-American entrepreneur and restaurateur (born 1972),,,,,,,,,,wikidata
+Q1420038,entity,Queen's University,Q1420038,"university in Kingston, Ontario, Canada",Canada,,1841-10-16,,,Kingston,14133,,,wikidata
+Q193701,company,SpaceX,Q193701,American private aerospace company,United States,space industry,2002-03-14,Elon Musk,Starbase,,22000,,Elon Musk,wikidata
+Q7974160,school,Waterkloof House Preparatory School,Q7974160,"school in Pretoria, Gauteng, South Africa",South Africa,,,,,,,,,wikidata
+Q269309,person,Talulah Riley,Q269309,British actress,,,,,,,,,,wikidata
+Q21708200,company,OpenAI,Q21708200,American artificial intelligence research organization,United States,artificial intelligence,2015-12-08,Diederik P. Kingma,San Francisco,,4500,,,wikidata
+Q123885,org,Royal Society,Q123885,English learned society for science,United Kingdom,higher education,1660-11-01,,London,,291,,,wikidata
+Q6318376,person,Justine Musk,Q6318376,Canadian author (born 1972),,,,,,,,,,wikidata
+Q671782,nonprofit,The Planetary Society,Q671782,American non-profit research society,United States,,1980-01-01,Carl Sagan,Pasadena,Pasadena,,,,wikidata
+Q483959,entity,PayPal,Q483959,American worldwide online payments system,United States,,1998-01-01,Max Levchin,,,,,,wikidata
+Q604444,university,University of Pretoria,Q604444,university in South Africa,South Africa,,1908-03-04,,,Pretoria,3600,,,wikidata
+Q41506,university,Stanford University,Q41506,"private research university in Stanford, California, USA",United States,higher education,1885-01-01,Jane Stanford,Stanford,Santa Clara County,16673,,,wikidata
+Q7827568,person,Tosca Musk,Q7827568,South African filmmaker (born 1974),,,,,,,,,,wikidata
+Q28874479,company,The Boring Company,Q28874479,infrastructure and tunneling company,United States,transport infrastructure,2016-12-17,Elon Musk,Hawthorne,,,,SpaceX,wikidata
+Q29043471,company,Neuralink,Q29043471,American brain-computer interface company,United States,neurotechnology,2016-06-01,Elon Musk,California,,300,,,wikidata
+Q7555824,company,SolarCity,Q7555824,American provider of energy services,United States,solar industry,2006-01-01,Lyndon Rive,California,,15000,Nasdaq,Tesla,wikidata
+Q105424537,entity,Smith School of Business,Q105424537,"academic institute in Kingston, Ontario, Canada",Canada,,1919-01-01,,,Ontario,,,,wikidata
+Q30686532,entity,X.com,Q30686532,defunct online bank,,,1999-03-01,Elon Musk,Palo Alto,,,,Elon Musk,wikidata
+Q35723119,person,Errol Musk,Q35723119,South African businessman (born 1946) of Dutch-British descent,,,,,,,,,,wikidata
+Q17521923,entity,Ice Bucket Challenge,Q17521923,fictional meme,,,,,,,,,,wikidata
+Q93418989,person,X Æ A-Ⅻ Musk,Q93418989,child of Grimes and Elon Musk,,,,,,,,,,wikidata
+Q104721244,person,Elliot Rush Musk,Q104721244,half-brother and step-nephew of Elon Musk,,,,,,,,,,wikidata
+Q24007468,person,Maye Musk,Q24007468,Canadian-South African model and dietitian,,,,,,,,,,wikidata
+Q7156556,entity,PayPal Mafia,Q7156556,term used to indicate a group of former PayPal employees and founders who have since founded and developed additional technology companies,,,,,,,,,,wikidata
+Q97572429,person,Kai Musk,Q97572429,son of Elon Musk,,,,,,,,,,wikidata
+Q7450652,entity,Senior Advisor to the President of the United States,Q7450652,title of political advisor to the US president,United States,,2001-01-21,,,,,,,wikidata
+Q95724881,person,Griffin Musk,Q95724881,son of Elon Musk,,,,,,,,,,wikidata
+Q111204042,person,Exa Musk,Q111204042,daughter of Elon Musk and Grimes,,,,,,,,,,wikidata
+Q112626243,company,"X Holdings I, Inc.",Q112626243,holding company owned by Elon Musk,United States,,2022-04-19,,,,,,Elon Musk,wikidata
+Q112626244,company,"X Holdings II, Inc.",Q112626244,holding company owned by Elon Musk,United States,,2022-04-19,,,,,,Elon Musk,wikidata
+Q112626245,company,"X Holdings III, LLC",Q112626245,holding company owned by Elon Musk,United States,,2022-04-19,,,,,,Elon Musk,wikidata
+Q139766849,person,Q139766849,Q139766849,son of Ashley St. Clair and Elon Musk,,,,,,,,,,wikidata
+Q114714069,entity,B20 Bali 2022,Q114714069,,,,,,,,,,,wikidata
+Q133206081,person,Seldon Musk,Q133206081,14th child of Elon Musk,,,,,,,,,,wikidata
+Q111363577,person,Asha Rose Musk,Q111363577,half-sister of Elon Musk,,,,,,,,,,wikidata
+Q105538968,person,Alexandra Musk,Q105538968,half-sister of Elon Musk,,,,,,,,,,wikidata
+Q105490190,entity,co-president,Q105490190,leader of an organization,,,,,,,,,,wikidata
+Q131158869,entity,Department of Government Efficiency,Q131158869,US government organization and initiative,United States,,2025-01-20,Donald Trump,Eisenhower Executive Office Building,,,,,wikidata
+Q109731214,person,Nevada Musk,Q109731214,first son of Elon Musk,,,,,,,,,,wikidata
+Q134513950,entity,Network of the Department of Government Efficiency,Q134513950,Individuals leading Elon Musk's DOGE across various federal government agencies,,,,,,,,,,wikidata
+Q122374054,person,Tau Musk,Q122374054,son of Elon Musk and Grimes,,,,,,,,,,wikidata
+Q133456202,person,Arcadia Musk,Q133456202,daughter of Elon Musk and Shivon Zilis,,,,,,,,,,wikidata
+Q122374852,person,Azure Musk,Q122374852,daughter of Elon Musk and Shivon Zilis,,,,,,,,,,wikidata
+Q122374820,person,Strider Musk,Q122374820,son of Elon Musk and Shivon Zilis,,,,,,,,,,wikidata
+Q135219011,political_party,America Party,Q135219011,proposed political party in the United States,United States,,,Elon Musk,,,,,,wikidata
+Q117617480,company,X Corp.,Q117617480,American technology company,United States,social media,2023-03-09,Elon Musk,Bastrop,,1300,,SpaceXAI,wikidata
+Q109332244,entity,Texas Institute of Technology & Science,Q109332244,,United States,,,Elon Musk,,,,,,wikidata
+Q127790371,entity,America PAC,Q127790371,conservative political action committee linked to Elon Musk,United States,,,Elon Musk,,,,,,wikidata
+Q138921124,company,Xale AI,Q138921124,,,,2026-01-01,,,,,,,wikidata
+Q117705742,company,X Holdings Corp,Q117705742,Holding company,United States,holding industry,2023-03-09,Elon Musk,San Francisco,,,,Kingdom Holding Company,wikidata
+Q123376376,school,Astra Nova School,Q123376376,private online school,United States,,2014-01-01,Elon Musk,,Bastrop,,,,wikidata
+Q28222602,company,Zip2,Q28222602,American software company,,Monty,1995-01-01,Elon Musk,Palo Alto,,,,,wikidata
+Q115815194,company,Thud,Q115815194,American media company (2017–2019),,,,,,,,,,wikidata
+Q120599684,company,SpaceXAI,Q120599684,American artificial intelligence and social media division of SpaceX,United States,artificial intelligence,2023-03-09,Elon Musk,San Francisco Bay Area,,,,SpaceX,wikidata
+Q1390577,company,Twitter,Q1390577,defunct American social media company,United States,Internet industry,2007-04-19,Evan Williams,San Francisco,,7500,New York Stock Exchange,"X Holdings I, Inc.",wikidata
+Q3884,company,Amazon,Q3884,American multinational technology company,United States,web hosting service,1994-07-05,Jeff Bezos,Seattle,,1500000,Nasdaq,The Vanguard Group,wikidata
+Q1938003,org,Phi Beta Kappa Society,Q1938003,honor society for the liberal arts and sciences in the United States,United States,higher education,1776-12-05,John Heath,"Washington, D.C.",,,,,wikidata
+Q1493021,entity,National Academy of Engineering,Q1493021,engineering branch of the United States National Academies,United States,,1964-12-01,,"Washington, D.C.","Washington, D.C.",,,,wikidata
+Q7337668,school,River Oaks Elementary School,Q7337668,"public elementary school in Houston, Texas, United States",United States,,1929-01-01,,,Texas,,,,wikidata
+Q166032,company,The Washington Post,Q166032,"daily broadsheet newspaper in Washington, D.C.",United States,,,,,,,,,wikidata
+Q463303,nonprofit,American Academy of Arts and Sciences,Q463303,United States honorary society and policy research center,United States,higher education,1780-05-04,James Bowdoin,Cambridge,,,,,wikidata
+Q2534525,entity,chairman of the executive board,Q2534525,person in charge of an organization or business,,,,,,,,,,wikidata
+Q1151402,exchange,D.E. Shaw,Q1151402,company,United States,hedge fund,1988-01-01,David E. Shaw,New York City,,1300,,,wikidata
+Q10322797,person,MacKenzie Scott,Q10322797,American philanthropist and novelist,,,,,,,,,,wikidata
+Q97749941,person,Ted Jorgensen,Q97749941,American unicycle hockey player & biological father of Jeff Bezos (1944-2015),,,,,,,,,,wikidata
+Q4407963,person,Lauren Sánchez,Q4407963,American media personality,,,,,,,,,,wikidata
+Q21578,university,Princeton University,Q21578,"private Ivy League research university in Princeton, New Jersey, United States",United States,higher education,1746-01-01,John Witherspoon,Princeton,Princeton,1140,,,wikidata
+Q23784752,person,Mark Bezos,Q23784752,American space tourist,,,,,,,,,,wikidata
+Q92464290,person,Jackie Bezos,Q92464290,American billionaire (1946–2025),,,,,,,,,,wikidata
+Q102433534,person,Preston Bezos,Q102433534,first son of Jeff Bezos,,,,,,,,,,wikidata
+Q102433548,person,second son of Jeff Bezos,Q102433548,son of Jeff Bezos,,,,,,,,,,wikidata
+Q102433555,person,third son of Jeff Bezos,Q102433555,son of Jeff Bezos,,,,,,,,,,wikidata
+Q5453113,company,First International Telecom,Q5453113,former Taiwanes telecommunications company,Taiwan,telecommunications,1997-04-01,,,,,,,wikidata
+Q6827378,entity,Miami Palmetto High School,Q6827378,"high school in Miami-Dade County, Florida, United States",United States,,1958-09-01,,,Miami-Dade County,,,,wikidata
+Q806739,company,Bankers Trust,Q806739,banking organization,United States,financial services,1903-01-01,J. P. Morgan,New York City,,,,Deutsche Bank,wikidata
+Q21680767,company,Nash Holdings,Q21680767,American company founded by Jeff Bezos,United States,,2013-08-02,Jeff Bezos,Seattle,,,,Jeff Bezos,wikidata
+Q885836,company,Blue Origin,Q885836,American aerospace developer and manufacturer,United States,aerospace industry,2000-09-01,Jeff Bezos,Washington,,3501,,,wikidata
+Q85746831,entity,Bezos Earth Fund,Q85746831,climate change organization established in 2020,,,2020-01-01,Jeff Bezos,,,,,,wikidata
+Q457281,entity,University of Illinois Urbana-Champaign,Q457281,"public research university in Urbana and Champaign, Illinois, United States",United States,,1867-01-01,,,Champaign County,8085,,,wikidata
+Q19900,company,Oracle Corporation,Q19900,American multinational computer corporation,United States,software development,1977-06-16,Ed Oates,Austin,,162000,New York Stock Exchange,Larry Ellison,wikidata
+Q1840340,person,Megan Ellison,Q1840340,American film producer from California,,,,,,,,,,wikidata
+Q974505,entity,Indian Wells Open,Q974505,combined WTA/ATP tournament,United States,,1974-01-01,,,,,,,wikidata
+Q30302765,person,Florence Spellman,Q30302765,,,,,,,,,,,wikidata
+Q22244566,person,Adda Quinn,Q22244566,,,,,,,,,,,wikidata
+Q22244572,person,Barbara Boothe,Q22244572,,,,,,,,,,,wikidata
+Q22244570,person,Nancy Wheeler Jenkins,Q22244570,,,,,,,,,,,wikidata
+Q5233363,person,David Ellison,Q5233363,American film producer (born 1983),,,,,,,,,,wikidata
+Q187063,entity,Lanai,Q187063,"island in Hawaii, USA",United States,,,,,Maui County,,,Larry Ellison,wikidata
+Q261952,company,Ampex,Q261952,American audio and video recorder and storage media company,United States,electronics industry,1944-01-01,Alexander M. Poniatoff,Redwood City,,,,,wikidata
+Q5287861,entity,chief technology officer,Q5287861,"executive-level position overseeing technical, technological or scientific areas",,,,,,,,,,wikidata
+Q131252,university,University of Chicago,Q131252,"private university in Chicago, Illinois",United States,higher education,1890-01-01,American Baptist Education Society,Chicago,Chicago,2350,,,wikidata
+Q4239903,person,Melanie Craft,Q4239903,Fourth wife of American billionaire Larry Ellison,,,,,,,,,,wikidata
+Q1810787,entity,Q1810787,Q1810787,motor yacht built by Lürssen,,,,,,,,,Larry Ellison,wikidata
+Q203807,entity,The Giving Pledge,Q203807,charitable campaign for rich people to donate at least 50% of their wealth,United States,,,,,,,,,wikidata
+Q4879682,entity,Beechwood,Q4879682,"mansion in Newport, Rhode Island, United States",United States,,1741-01-01,,,Newport,,,,wikidata
+Q2824523,entity,board member,Q2824523,position in an organization,,,,,,,,,,wikidata
+Q56275621,entity,Musashi,Q56275621,yacht built in 2011,,,,,,,,,,wikidata
+Q7568443,entity,South Shore High School,Q7568443,high school in Chicago,United States,,1940-01-01,,,Chicago,,,,wikidata
+Q2842504,company,Amdahl Corporation,Q2842504,American mainframe computer manufacturer,United States,,1970-10-19,Gene Amdahl,Sunnyvale,,,,,wikidata
+Q1427761,entity,Indian Wells Tennis Garden,Q1427761,"tennis venue in Indian Wells, California, USA",United States,,2014-03-03,,,Indian Wells,,,Larry Ellison,wikidata
+Q16242963,entity,Annapurna Pictures,Q16242963,American independent film company,United States,television,2011-01-01,Megan Ellison,Los Angeles,,,,,wikidata
+Q43401211,entity,Oracle Cloud,Q43401211,cloud computing platform,,,2016-10-20,Larry Ellison,Austin,,,,,wikidata
+Q5366056,org,Ellison Medical Foundation,Q5366056,organization,United States,,1997-01-01,Larry Ellison,Bethesda,Montgomery County,,,,wikidata
+Q45135220,entity,Lawrence Ellison Foundation,Q45135220,foundation in United States of America,United States,,,Larry Ellison,,,,,,wikidata
+Q74108059,entity,SailGP,Q74108059,international sailing competition,,,2019-01-01,Larry Ellison,,,,,,wikidata
+Q1288534,company,VistaDB,Q1288534,,,,,,,,,,,wikidata
+Q48977048,entity,Oracle Cloud Platform,Q48977048,Platform as a Service,,cloud computing,,Larry Ellison,,,,,,wikidata
+Q111425252,company,F50 League LLC,Q111425252,organization that organizes SailGP,,,2018-01-01,Larry Ellison,,,,,,wikidata
+Q217583,company,Berkshire Hathaway,Q217583,American multinational conglomerate holding company,United States,aircraft industry,1955-01-01,Oliver Chace,Omaha,,360000,New York Stock Exchange,David Gottesman,wikidata
+Q8033204,entity,Jackson-Reed High School,Q8033204,"high school in Washington, D.C.",United States,,1935-01-01,,"Washington, D.C.","Washington, D.C.",,,,wikidata
+Q907481,entity,Columbia Business School,Q907481,business school,United States,,1916-01-01,,,Manhattan,,,,wikidata
+Q1353679,university,University of Nebraska–Lincoln,Q1353679,"public university in Lincoln, Nebraska, United States",United States,,1869-01-01,,,Lincoln,6432,,,wikidata
+Q56222319,person,Doris Buffett,Q56222319,American philanthropist,,,,,,,,,,wikidata
+Q96756817,person,Astrid Menks,Q96756817,second wife of Warren Buffett,,,,,,,,,,wikidata
+Q723488,person,Howard Homan Buffett,Q723488,United States Representative from Nebraska (1903-1964),,,,,,,,,,wikidata
+Q102197117,person,Roberta Buffett Elliott,Q102197117,American philanthropist,,,,,,,,,,wikidata
+Q7647630,person,Susan Buffett,Q7647630,American activist (1932-2004),,,,,,,,,,wikidata
+Q4079744,person,Howard Graham Buffett,Q4079744,American photographer and philanthropist,,,,,,,,,,wikidata
+Q7173047,person,Peter Buffett,Q7173047,American musician and writer,,,,,,,,,,wikidata
+Q7647504,person,Susan Alice Buffett,Q7647504,American philanthropist,,,,,,,,,,wikidata
+Q16254414,entity,New York Institute of Finance,Q16254414,educational enviroment,United States,,1922-01-01,,,New York City,,,,wikidata
+Q55979202,person,Leila Stahl Buffett,Q55979202,Warren Buffet's mother,,,,,,,,,,wikidata
+Q56284740,company,biBERK Business Insurance,Q56284740,Business insurance company for small businesses,United States,,,Warren Buffett,Omaha,,,,,wikidata
+Q371973,entity,Bill Gates's house,Q371973,building,United States,,,,,Medina,,,Bill Gates,wikidata
+Q7879362,school,Lakeside School,Q7879362,"school in Haller Lake, Seattle",United States,,1919-01-01,,,Washington,,,,wikidata
+Q23011254,person,Jennifer Katherine Gates,Q23011254,"show jumper, Melinda and Bill Gates' eldest child",,,,,,,,,,wikidata
+Q23011256,person,Phoebe Adele Gates,Q23011256,daughter of Bill and Melinda Gates,,,,,,,,,,wikidata
+Q23011257,person,Rory John Gates,Q23011257,son of Bill and Melinda Gates,,,,,,,,,,wikidata
+Q655286,nonprofit,Gates Foundation,Q655286,private foundation founded by Bill and Melinda Gates,United States,research,2000-01-01,Melinda Gates,Seattle,,1603,,,wikidata
+Q114717230,entity,World Economic Forum Annual Meeting 2014,Q114717230,,,,,,,,,,,wikidata
+Q114717231,entity,World Economic Forum Annual Meeting 2015,Q114717231,,,,,,,,,,,wikidata
+Q114717229,entity,World Economic Forum Annual Meeting 2013,Q114717229,,,,,,,,,,,wikidata
+Q114717235,entity,World Economic Forum Annual Meeting 2019,Q114717235,,,,,,,,,,,wikidata
+Q114717232,entity,World Economic Forum Annual Meeting 2016,Q114717232,,,,,,,,,,,wikidata
+Q114717233,entity,World Economic Forum Annual Meeting 2017,Q114717233,,,,,,,,,,,wikidata
+Q114717238,entity,World Economic Forum Annual Meeting 2022,Q114717238,,,,,,,,,,,wikidata
+Q463877,person,Melinda Gates,Q463877,American philanthropist,,,,,,,,,,wikidata
+Q390285,entity,Branded Entertainment Network,Q390285,stock photo licensing company.,United States,advertising agency,1989-01-01,Bill Gates,Los Angeles,,,,Visual China Group,wikidata
+Q454928,person,Mary Maxwell Gates,Q454928,American businesswoman (1929–1994),,,,,,,,,,wikidata
+Q49123,entity,Harvard College,Q49123,"undergraduate college of Harvard University in Cambridge, Massachusetts",United States,,1636-01-01,,,Cambridge,,,,wikidata
+Q689633,entity,Chinese Academy of Engineering,Q689633,academy of sciences,People's Republic of China,,1994-01-01,,,Desheng Subdistrict,,,,wikidata
+Q92466067,person,Kristianne Gates,Q92466067,sister of Bill Gates,,,,,,,,,,wikidata
+Q92466304,person,Libby Gates MacPhee,Q92466304,sister of Bill Gates,,,,,,,,,,wikidata
+Q683814,entity,Codex Leicester,Q683814,scientific manuscript by Leonardo da Vinci,,,,,,,,,,wikidata
+Q2283,company,Microsoft,Q2283,American multinational technology corporation,United States,International Standard Industrial Classification,1975-04-04,Paul Allen,Redmond,,228000,Hong Kong Stock Exchange,BlackRock,wikidata
+Q16972891,entity,commencement at the Harvard University,Q16972891,,,,,,,,,,,wikidata
+Q684014,person,Bill Gates Sr.,Q684014,American attorney and philanthropist (1925–2020),,,,,,,,,,wikidata
+Q99999126,entity,commencement at the Stanford University,Q99999126,,,,,,,,,,,wikidata
+Q2632842,entity,Traf-O-Data,Q2632842,early predecessor company to Microsoft,United States,transportation engineering,1972-01-01,Paul Allen,,,,,,wikidata
+Q65062758,org,Goalkeepers (Gates Foundation),Q65062758,global initiative by the Gates Foundation,United States,,2017-01-01,Melinda Gates,,,,,,wikidata
+Q4050859,company,TerraPower,Q4050859,nuclear reactor design company,United States,energy industry,2008-01-01,Bill Gates,Bellevue,,,,,wikidata
+Q73801,entity,Xbox Game Studios,Q73801,American video game company,United States,video game industry,2000-03-01,Bill Gates,Redmond,,,,Microsoft,wikidata
+Q15064314,entity,FWD.us,Q15064314,lobbying group for immigration and education reform in the US,,immigration policy,2013-04-11,Drew Houston,,,,,,wikidata
+Q1144725,entity,Microsoft Research,Q1144725,research division of Microsoft Corporation,United States,,,,,,,,,wikidata
+Q4206709,entity,Cascade Investment,Q4206709,American holding and investment company,United States,investment,1995-01-01,Bill Gates,Kirkland,,,,Bill Gates,wikidata
+Q22317498,entity,Breakthrough Energy Coalition,Q22317498,"umbrella name of several organizations, founded by Bill Gates in 2015, that aim to accelerate innovation in sustainable energy and other technologies to reduce greenhouse gas emissions",,,2015-01-01,Bill Gates,,,,,,wikidata
+Q1181663,org,DATA,Q1181663,organization,,,2002-01-01,Edward W. Scott,,,,,,wikidata
+Q1050976,company,bgC3,Q1050976,company,United States,,2008-01-01,Bill Gates,Kirkland,,,,,wikidata
+Q49126,org,Harvard Business School,Q49126,"business school in Boston, Massachusetts, USA",United States,,1908-01-01,Harvard University,Boston,Massachusetts,,,,wikidata
+Q22339203,person,Charlotte Bloomberg,Q22339203,,,,,,,,,,,wikidata
+Q2822445,nonprofit,New York Academy of Medicine,Q2822445,US nonprofit health policy and advocacy organization founded in 1847,United States,,1847-01-01,,New York City,New York City,,,,wikidata
+Q785304,entity,Mayor of New York City,Q785304,head of the executive branch of New York City's government,United States,,1665-06-15,,New York City Hall,,,,,wikidata
+Q2034767,company,Salomon Brothers,Q2034767,former American investment bank,,financial services,1910-01-01,,New York,,,,,wikidata
+Q6367005,org,Kappa Beta Phi,Q6367005,secret society,United States,,1893-01-01,,New York City,,,,,wikidata
+Q22339200,person,William Henry Bloomberg,Q22339200,,,,,,,,,,,wikidata
+Q193727,university,Johns Hopkins University,Q193727,"private university in Baltimore, Maryland, USA",United States,research,1876-01-01,Daniel Coit Gilman,Baltimore,Baltimore,19469,,,wikidata
+Q980958,person,Georgina Bloomberg,Q980958,"American equestrian, daughter of Michael Bloomberg",,,,,,,,,,wikidata
+Q17978424,person,Emma Bloomberg,Q17978424,,,,,,,,,,,wikidata
+Q22290413,person,Susan Brown,Q22290413,Michael Bloomberg's ex-wife,,,,,,,,,,wikidata
+Q45132200,entity,Bloomberg Family Foundation,Q45132200,foundation in United States of America,United States,,2006-09-22,,,,,,,wikidata
+Q16147904,school,Hebrew school,Q16147904,Jewish schools for Hebrew studies (Mainly outside of Israel),,,,,,,,,,wikidata
+Q6805312,entity,Medford High School,Q6805312,"Public high school in Medford, Massachusetts, U.S.",United States,,,,,Medford,,,,wikidata
+Q22339052,person,Marjorie Tiven,Q22339052,,,,,,,,,,,wikidata
+Q13977,company,Bloomberg L.P.,Q13977,American multinational mass media corporation,United States,media industry,1981-10-01,Michael Bloomberg,New York City,,20000,,Michael Bloomberg,wikidata
+Q18152059,org,Perelman Performing Arts Center,Q18152059,performing arts center at the World Trade Center in New York City,United States,,,,,Manhattan,,,Port Authority of New York and New Jersey,wikidata
+Q42393368,company,Willett Advisors,Q42393368,Investment arm for the personal and philanthropic assets of former New York Mayor Michael R. Bloomberg,,financial services,2010-01-01,Michael Bloomberg,New York City,,,,,wikidata
+Q31122925,entity,Bloomberg IP Holdings LLC,Q31122925,operator of Internet domain .bloomberg,,,,Michael Bloomberg,,,,,,wikidata
+Q16987920,entity,Bloomberg Philanthropies,Q16987920,charitable organization,United States,,2010-09-02,Michael Bloomberg,New York City,,,,,wikidata
+Q2529982,company,The New York Times Company,Q2529982,American mass media company,United States,journalism,1851-09-18,Henry Jarvis Raymond,New York Times Building,,,New York Stock Exchange,,wikidata
+Q5042663,person,Carlos Slim Domit,Q5042663,"Mexican businessman, son of Carlos Slim Helú",,,,,,,,,,wikidata
+Q482267,company,América Móvil,Q482267,Mexican multinational telecommunications company,Mexico,mobile phone industry,,,,,,,,wikidata
+Q101482501,person,Soumaya Domit Gemayel,Q101482501,,,,,,,,,,,wikidata
+Q1420164,company,Telmex,Q1420164,Mexican telephone company,,telecommunications,1947-01-01,,Mexico City,,0,,América Móvil,wikidata
+Q1770208,company,Claro,Q1770208,Latin American communications services brand owned by the Mexican company América Móvil,,wireless communication,2003-01-01,,,,,,Carlos Slim,wikidata
+Q947870,entity,Torre Latinoamericana,Q947870,tower in Mexico City,Mexico,,1956-01-01,,,Cuauhtémoc,,,Carlos Slim,wikidata
+Q105855215,person,Linda Helú Atta,Q105855215,,,,,,,,,,,wikidata
+Q1396455,company,Grupo Carso,Q1396455,company,,,1990-01-01,Carlos Slim,Mexico City,,78904,,,wikidata
+Q222738,university,National Autonomous University of Mexico,Q222738,public research university in Mexico,Mexico,,1910-09-22,,Coyoacán,Mexico City,,,,wikidata
+Q105853973,person,Marco Antonio Slim Domit,Q105853973,,,,,,,,,,,wikidata
+Q105855206,person,Julián Slim Haddad,Q105855206,,,,,,,,,,,wikidata
+Q3517255,company,Telcel,Q3517255,Mobile telephony operator in Mexico,Mexico,telecommunications,1984-01-01,Carlos Slim,Mexico City,,,,,wikidata
+Q2919781,company,Claro TV,Q2919781,Latin American operator of Pay television,Mexico,telecommunications,,Carlos Slim,Rio de Janeiro,,,,América Móvil,wikidata
+Q2097646,entity,Museo Soumaya,Q2097646,"art museum in Mexico City, Mexico, with two venues: Plaza Carso and Plaza Loreto.",Mexico,,,,,,,,,wikidata
+Q18712205,entity,EPIC TV,Q18712205,Indian Infotainment Channel,India,,,,,,,,,wikidata
+Q1413558,org,Stanford Graduate School of Business,Q1413558,"professional school of Stanford University, in Stanford, California",United States,,1925-01-01,,,Stanford,,,,wikidata
+Q1195237,entity,Mumbai Indians,Q1195237,IPL franchise,India,,2008-01-01,,,,,,Reliance Industries Limited,wikidata
+Q18643672,entity,Jio,Q18643672,telecommunications network in India,India,mobile phone industry,2007-02-15,Mukesh Ambani,Navi Mumbai,,,,Reliance Industries Limited,wikidata
+Q908931,company,Reliance Industries Limited,Q908931,Indian company,India,petroleum industry,1958-01-01,Dhirubhai Ambani,Mumbai,,389414,London Stock Exchange,Mukesh Ambani,wikidata
+Q114717220,entity,World Economic Forum Annual Meeting 2004,Q114717220,,,,,,,,,,,wikidata
+Q114717234,entity,World Economic Forum Annual Meeting 2018,Q114717234,,,,,,,,,,,wikidata
+Q381748,person,Anil Ambani,Q381748,Indian businessman (1959-present),,,,,,,,,,wikidata
+Q94524844,person,Anant Ambani,Q94524844,youngest son of Indian billionaire Mukesh Ambani,,,,,,,,,,wikidata
+Q649632,entity,Dharavi,Q649632,large slum and administrative ward in Mumbai,India,,,,,Mumbai,,,,wikidata
+Q6040089,entity,Institute of Chemical Technology,Q6040089,"chemical technology research university in Mumbai, India",India,,1933-10-01,,,Matunga,,,,wikidata
+Q406402,university,University of Mumbai,Q406402,"state public university in Mumbai, Maharashtra, India",India,,1857-07-18,John Wilson,Mumbai,Mumbai City district,,,,wikidata
+Q468364,person,Dhirubhai Ambani,Q468364,Indian business tycoon (1932–2002),,,,,,,,,,wikidata
+Q23772157,person,Akash Ambani,Q23772157,Chairman of Reliance Jio,,,,,,,,,,wikidata
+Q7041178,person,Nita Ambani,Q7041178,Indian philanthropist and businesswoman,,,,,,,,,,wikidata
+Q114867875,entity,FII 6th Edition in Riyadh,Q114867875,,Saudi Arabia,,,,,Riyadh,,,,wikidata
+Q114874094,entity,FII 3rd Edition in Riyadh,Q114874094,,Saudi Arabia,,,,,,,,,wikidata
+Q114874095,entity,FII 4th Edition in Riyadh,Q114874095,,Saudi Arabia,,,,,Riyadh,,,,wikidata
+Q5762136,entity,Hill Grange High School,Q5762136,private school in India,India,,1939-01-01,,,,,,,wikidata
+Q124435495,person,Kokilaben Ambani,Q124435495,wife of Dhirubhai Ambani,,,,,,,,,,wikidata
+Q65681317,person,Deepti Salgaocar,Q65681317,"Indian businesswoman, vice-chairperson and member of the advisory board of Sunaparanta, Goa Centre of arts",,,,,,,,,,wikidata
+Q65681343,person,Nina Kothari,Q65681343,"Indian businesswoman, chairperson of Kothari Sugars and Chemicals Limited",,,,,,,,,,wikidata
+Q23799828,person,Isha Ambani,Q23799828,Indian heiress,,,,,,,,,,wikidata
+Q122189669,company,Jio Financial,Q122189669,Indian Financial Company,India,financial services,,Mukesh Ambani,Mumbai,,,National Stock Exchange of India,,wikidata
+Q7311028,company,Reliance Retail,Q7311028,Indian retail company,India,retail,,Mukesh Ambani,Mumbai,,,,,wikidata
+Q51752119,entity,Jio Payments Bank Limited,Q51752119,Indian payments bank,,financial services,2018-04-03,Mukesh Ambani,,,,,Reliance Industries Limited,wikidata
+Q18393981,entity,Reliance Foundation,Q18393981,private non-profit organization by Reliance Industries Ltd,India,nonprofit organization,2010-01-01,Mukesh Ambani,,,,,Reliance Industries Limited,wikidata
+Q96418672,company,Jio Platforms,Q96418672,Indian telecommunications and technology company,India,technology,2019-11-15,Mukesh Ambani,Mumbai,,,,Mukesh Ambani,wikidata
+Q24589909,company,LYF,Q24589909,"mobile handset company in India, subsidiary of Jio",India,consumer electronics industry,2015-01-01,Mukesh Ambani,Mumbai,,,,,wikidata
+Q13371,university,Harvard University,Q13371,"private university in Cambridge, Massachusetts",United States,higher education,1636-09-08,Massachusetts General Court,Cambridge,Suffolk County,,,,wikidata
+Q6504630,university,Lawrence Technological University,Q6504630,"private university in Southfield, Michigan, United States",United States,higher education,1932-01-01,,Southfield,,620,,,wikidata
+Q976396,entity,Los Angeles Clippers,Q976396,American professional basketball team,United States,,1970-01-01,,Los Angeles,,,,Steve Ballmer,wikidata
+Q5265893,entity,Detroit Country Day School,Q5265893,"private school in Beverly Hills, Michigan, U.S",United States,,1914-01-01,,Beverly Hills,Michigan,,,,wikidata
+Q116813846,entity,Global Conference 2022,Q116813846,conference,,,,,,,,,,wikidata
+Q30636266,nonprofit,USAFacts,Q30636266,American nonprofit organization,United States,,2017-04-18,Steve Ballmer,Seattle,,,,,wikidata
+Q1127270,entity,deputy chairperson,Q1127270,high-ranking organizational officer who acts as a proxy or assistant to a chairperson,,,,,,,,,,wikidata
+Q3169570,person,Jean-Pierre Meyers,Q3169570,grandson of Robert Meyers and husband of Françoise Bettencourt,,,,,,,,,,wikidata
+Q297804,person,Liliane Bettencourt,Q297804,"French heiress, socialite and businesswoman",,,,,,,,,,wikidata
+Q3170071,person,Jean-Victor Meyers,Q3170071,businessman,,,,,,,,,,wikidata
+Q517072,person,André Bettencourt,Q517072,French politician (1919-2007),,,,,,,,,,wikidata
+Q22131867,nonprofit,Fondation Bettencourt-Schueller,Q22131867,,France,other voluntary membership organizations (France),1987-01-01,Liliane Bettencourt,,Neuilly-sur-Seine,,,,wikidata
+Q60171166,entity,Fondation Pour l’Audition,Q60171166,French foundation,France,,2015-01-01,Jean-Pierre Meyers,Paris,,,,,wikidata
+Q95,company,Google,Q95,"American multinational technology company, a subsidiary of Alphabet Inc.",United States,Internet,1998-09-04,Larry Page,Mountain View,,187000,Nasdaq,,wikidata
+Q230492,entity,University of Michigan,Q230492,"public research university in Ann Arbor, Michigan",United States,,1817-08-26,Gabriel Richard,Ann Arbor,Ann Arbor,24605,,,wikidata
+Q105100607,person,"Carl Victor Page, Jr.",Q105100607,,,,,,,,,,,wikidata
+Q20800404,company,Alphabet Inc.,Q20800404,American multinational technology conglomerate,United States,information technology,2015-10-02,Sergey Brin,Mountain View,,190234,Nasdaq,The Vanguard Group,wikidata
+Q6047120,nonprofit,Interlochen Center for the Arts,Q6047120,non-profit organization in the USA,United States,,1928-01-01,Joseph E. Maddy,,Michigan,,,,wikidata
+Q15791098,person,Carl Victor Page,Q15791098,American university teacher (1938-1996),,,,,,,,,,wikidata
+Q14251045,person,Lucinda Southworth,Q14251045,,,,,,,,,,,wikidata
+Q55168644,entity,board of directors member,Q55168644,position held; member of the Board of Directors of an organization,,,,,,,,,,wikidata
+Q5328806,entity,East Lansing High School,Q5328806,"building in Michigan, United States",United States,,,,,East Lansing,,,,wikidata
+Q125499816,entity,Google Photos,Q125499816,mobile app,,,,Larry Page,,,,,Google,wikidata
+Q1324301,entity,Google Summer of Code,Q1324301,annual program that offers open-source software projects to post-secondary student developers,,,2005-01-01,Larry Page,,,,,,wikidata
+Q694178,entity,Googleplex,Q694178,"building complex in California, United States",United States,,,Larry Page,,Mountain View,,,,wikidata
+Q9366,entity,Google Search,Q9366,search engine by Google LLC,United States,online advertising,1997-09-15,Sergey Brin,,,,,Google,wikidata
+Q20007086,entity,Google Photos,Q20007086,photo storage service developed by Google,,,2015-05-28,Larry Page,,,,,Google,wikidata
+Q90921713,entity,"H211, LLC",Q90921713,,United States,,,Larry Page,,,,,,wikidata
+Q136761400,person,Antonio Ortega Rodríguez,Q136761400,,,,,,,,,,,wikidata
+Q103911950,person,Flora Pérez,Q103911950,Spanish businesswoman,,,,,,,,,,wikidata
+Q103256812,person,Marcos Ortega Mer,Q103256812,son of Amancio Ortega and Rosalía Mera,,,,,,,,,,wikidata
+Q147662,company,Zara,Q147662,"retailer for clothing, headquartered in Spain",Spain,fast fashion,1975-01-01,Amancio Ortega,Arteixo,,,,,wikidata
+Q1086680,person,Rosalía Mera,Q1086680,"Spanish businesswoman; co-founder of Inditex, Zara (1944-2013)",,,,,,,,,,wikidata
+Q44504,company,Inditex,Q44504,Spanish multinational clothing company,Spain,fast fashion,1985-06-12,Amancio Ortega,Arteixo,,161281,Madrid Stock Exchange,Amancio Ortega,wikidata
+Q20548134,entity,Pazo de Anceis,Q20548134,,Spain,,,,,"Anceis, Cambre",,,Amancio Ortega,wikidata
+Q20532802,person,Marta Ortega,Q20532802,Spanish businesswoman,,,,,,,,,,wikidata
+Q136762276,person,Q136762276,Q136762276,,,,,,,,,,,wikidata
+Q136762344,person,Q136762344,Q136762344,,,,,,,,,,,wikidata
+Q136762145,person,Antonio Ortega Gaona,Q136762145,,,,,,,,,,,wikidata
+Q136761549,person,Josefina Gaona Hernández,Q136761549,,,,,,,,,,,wikidata
+Q18536851,person,Sandra Ortega Mera,Q18536851,"Spanish billionaire, daughter of the founders of the clothing giant Inditex",,,,,,,,,,wikidata
+Q60969048,entity,Valoria B,Q60969048,ship built in 2018,,,,,,,,,Amancio Ortega,wikidata
+Q827258,company,Bershka,Q827258,"clothing retailer, part of the Spanish Inditex group",Spain,retail,1998-04-01,Amancio Ortega,Tordera,,,,,wikidata
+Q61388253,company,Q61388253,Q61388253,,Spain,construction industry,1987-01-01,Amancio Ortega,,Arteixo,132,,,wikidata
+Q3328552,company,Uterqüe,Q3328552,clothing and accessories brand of Massimo Dutti,Spain,retail,2008-01-01,Amancio Ortega,Tordera,,,,,wikidata
+Q61390081,company,Pontegadea,Q61390081,,Spain,,2002-01-01,Amancio Ortega,Torre Picasso,,,,,wikidata
+Q31282845,nonprofit,Fundación Amancio Ortega,Q31282845,Spanish non-profit organization,Spain,,2001-07-10,Amancio Ortega,Arteixo,A Coruña,,,,wikidata
+Q105100797,person,Sam Brin,Q105100797,Sergey Brin's brother,,,,,,,,,,wikidata
+Q137710657,entity,Dragonfly,Q137710657,2024 superyacht by Lürssen,,,,,,,,,,wikidata
+Q14691919,entity,Eleanor Roosevelt High School,Q14691919,"public high school in Greenbelt, Maryland, United States",United States,,1976-01-01,,,Greenbelt,,,,wikidata
+Q503415,entity,University of Maryland,Q503415,"public research university in the city of College Park in Prince George's County, Maryland, USA",United States,,1856-01-01,,College Park,College Park,10000,,,wikidata
+Q22442744,person,Benji Wojin,Q22442744,,,,,,,,,,,wikidata
+Q22442746,person,Chloe Wojin,Q22442746,,,,,,,,,,,wikidata
+Q105100778,person,Nicole Shanahan,Q105100778,"American entrepreneur, attorney, and 2024 vice-presidential nominee of Robert F. Kennedy Jr. (born 1985)",,,,,,,,,,wikidata
+Q15455589,person,Michael Brin,Q15455589,Russian mathematician,,,,,,,,,,wikidata
+Q2069573,person,Anne Wojcicki,Q2069573,"American biotech analyst, biologist, businesswoman, and co-founder of 23andMe",,,,,,,,,,wikidata
+Q5059890,entity,Johns Hopkins Center for Talented Youth,Q5059890,gifted education program,United States,,1979-01-01,Julian Stanley,,,,,,wikidata
+Q13377792,person,Eugenia Brin,Q13377792,researcher at Goddard Space Flight Center,,,,,,,,,,wikidata
+Q17278380,entity,Breakthrough Prize in Mathematics,Q17278380,mathematics award,Russia,,2013-01-01,Sergey Brin,,,,,,wikidata
+Q45310290,entity,New Horizons in Mathematics Prize,Q45310290,Mathematics award for early-career researchers,,,,Sergey Brin,,,,,,wikidata
+Q112958228,company,Lighter Than Air Research,Q112958228,aerospace research and development company,United States,,2015-01-01,Sergey Brin,Mountain View,,,,,wikidata
+Q1540301,university,Hong Kong Metropolitan University,Q1540301,university in Hong Kong,British Hong Kong,,1989-05-23,,,Hong Kong,,,,wikidata
+Q10895089,company,Nongfu Spring,Q10895089,Chinese company,,,1996-09-26,Zhong Shanshan,Xihu District,,,Hong Kong Stock Exchange,,wikidata
+Q4788298,entity,Ardsley High School,Q4788298,"public high school in Ardsley, New York, U.S.",United States,,1922-01-01,,,New York,,,,wikidata
+Q1426464,university,Phillips Exeter Academy,Q1426464,"private college preparatory school in Exeter, New Hampshire",United States,,1781-01-01,John Phillips,,Exeter,,,,wikidata
+Q123336416,person,Aurelia Chan Zuckerberg,Q123336416,daughter of Mark Zuckerberg and Priscilla Chan,,,,,,,,,,wikidata
+Q102400157,person,August Chan Zuckerberg,Q102400157,daughter of Mark Zuckerberg and Priscilla Chan,,,,,,,,,,wikidata
+Q16951582,university,Mercy University,Q16951582,"university in Dobbs Ferry, USA",United States,higher education,1950-01-01,,Dobbs Ferry,New York,1492,,,wikidata
+Q20900226,person,Karen Kempner,Q20900226,mother of Mark Zuckerberg,,,,,,,,,,wikidata
+Q16955,university,Tsinghua University,Q16955,"public university in Beijing, China",People's Republic of China,,1911-03-30,,Beijing,Beijing,,,,wikidata
+Q380,company,Meta,Q380,American technology company,United States,information technology,2004-07-29,Dustin Moskovitz,Menlo Park,,58604,Nasdaq,Mark Zuckerberg,wikidata
+Q20900225,person,Edwardes Zuckerberg,Q20900225,father of Mark Zuckerberg,,,,,,,,,,wikidata
+Q20900227,person,Priscilla Chan,Q20900227,American pediatrician and philanthropist,,,,,,,,,,wikidata
+Q22302383,person,Maxima Chan Zuckerberg,Q22302383,daughter of Mark Zuckerberg and Priscilla Chan,,,,,,,,,,wikidata
+Q4115972,entity,New York Medical College,Q4115972,"private medical school in Valhalla, New York",United States,higher education,1860-01-01,,,Valhalla,989,,,wikidata
+Q292708,person,Randi Zuckerberg,Q292708,American businesswoman,,,,,,,,,,wikidata
+Q22276668,person,Arielle Zuckerberg,Q22276668,,,,,,,,,,,wikidata
+Q22276670,person,Donna Zuckerberg,Q22276670,"American classicist, editor-in-chief of Eidolon",,,,,,,,,,wikidata
+Q21623039,org,Chan Zuckerberg Initiative,Q21623039,company founded by Marc Zuckerberg and Priscilla Chan,United States,philanthropy,2015-01-01,Mark Zuckerberg,Redwood City,,,,,wikidata
+Q355,entity,Q355,Q355,American online social media and social networking service,,,2004-02-04,Eduardo Saverin,,,0,,Meta,wikidata
+Q4909771,person,Bill Koch,Q4909771,American businessman and sailor,,,,,,,,,,wikidata
+Q1174641,person,David Koch,Q1174641,American billionaire heir and businessman (1940–2019),,,,,,,,,,wikidata
+Q49108,university,Massachusetts Institute of Technology,Q49108,"private university in Cambridge, Massachusetts, USA, founded 1861",United States,higher education,1861-04-10,William Barton Rogers,Cambridge,Massachusetts,14032,,,wikidata
+Q1496384,company,"Koch, Inc.",Q1496384,second largest privately held company in the United States,United States,petroleum industry,1940-01-01,Fred Chase Koch,Wichita,,,,David Koch,wikidata
+Q25189417,person,Elizabeth Koch,Q25189417,American publisher and writer,,,,,,,,,,wikidata
+Q104450812,person,Mary Clementine Koch,Q104450812,(1907-1990),,,,,,,,,,wikidata
+Q26234446,org,Charles Koch Institute,Q26234446,libertarian-oriented public policy research organization,United States,,2011-01-01,Charles Koch,Arlington County,,,,,wikidata
+Q709066,entity,Arthur D. Little,Q709066,company,United States,management consulting industry,1886-01-01,Arthur Dehon Little,Brussels metropolitan area,,,,,wikidata
+Q5498590,person,Frederick R. Koch,Q5498590,American philanthropist (1933–2020),,,,,,,,,,wikidata
+Q23771630,person,Chase Koch,Q23771630,"American businessman, venture capitalist, and President of Koch Disruptive Technologies",,,,,,,,,,wikidata
+Q4897282,entity,Beta Theta Pi,Q4897282,college social fraternity,United States,,,,,,,,,wikidata
+Q30271264,nonprofit,Charles Koch Foundation,Q30271264,"nonprofit organization in Arlington, United States",United States,,,,,,,,,wikidata
+Q338986,person,Fred Chase Koch,Q338986,American chemical engineer and entrepreneur (1900–1967),,,,,,,,,,wikidata
+Q688638,entity,Mont Pelerin Society,Q688638,international neoliberal organization,United States,,1947-04-10,Friedrich Hayek,,,,,,wikidata
+Q86754305,nonprofit,Stand Together,Q86754305,American nonprofit of Charles Koch,United States,,2003-01-01,Charles Koch,,,,,,wikidata
+Q1051256,nonprofit,Cato Institute,Q1051256,American libertarian think tank,United States,,1974-01-01,Ed Crane,"Washington, D.C.","Washington, D.C.",,,,wikidata
+Q86754306,org,The Seminar Network,Q86754306,,,,,Charles Koch,,,,,,wikidata
+Q4911506,nonprofit,Bill of Rights Institute,Q4911506,Nonprofit organization in the U.S.,United States,,,Charles Koch,Arlington County,Arlington County,,,,wikidata
+Q6039320,nonprofit,Institute for Energy Research,Q6039320,organization,United States,,1989-01-01,Charles Koch,"Washington, D.C.","Washington, D.C.",,,,wikidata
+Q6770643,entity,Market-Based Management Institute,Q6770643,American non-profit organisation,United States,,,Charles Koch,Wichita,Wichita,,,,wikidata
+wiki_university_of_central_arkansas,university,University of Central Arkansas,wiki_university_of_central_arkansas,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q20685109,person,Carrie Walton Penner,Q20685109,member of Walton family,,,,,,,,,,wikidata
+Q1070333,entity,University of Arkansas,Q1070333,"public research university in Fayetteville, Arkansas, USA",United States,,1871-01-01,,Fayetteville,,5242,,,wikidata
+Q101567015,person,Melani Lowman-Walton,Q101567015,,,,,,,,,,,wikidata
+Q289571,person,Alice Walton,Q289571,"American heiress to the fortune of Wal-Mart Stores, Inc.",,,,,,,,,,wikidata
+Q497827,person,Sam Walton,Q497827,American businessman (1918–1992),,,,,,,,,,wikidata
+Q1149089,entity,Columbia Law School,Q1149089,law school of Columbia University,United States,,1858-01-01,,New York City,,,,,wikidata
+Q17343056,company,Walton Enterprises,Q17343056,Family office of the Waltons,,,,,Bentonville,,,,S. Robson Walton,wikidata
+Q256075,person,Helen Walton,Q256075,co-owner and cofounder of Walmart Inc.,,,,,,,,,,wikidata
+Q484669,person,John T. Walton,Q484669,American war veteran; son of Walmart founder Sam Walton (1946–2005),,,,,,,,,,wikidata
+Q741784,person,Jim Walton,Q741784,American businessman,,,,,,,,,,wikidata
+Q1311379,university,Trinity University,Q1311379,"university in San Antonio, Texas",United States,higher education,1869-01-01,Cumberland Presbyterian Church,,San Antonio,904,,,wikidata
+Q2855146,entity,Portrait of Professor Benjamin H. Rand,Q2855146,painting by Thomas Eakins,United States,,1874-01-01,,,,,,Thomas Jefferson University,wikidata
+Q736477,person,S. Robson Walton,Q736477,American billionaire and heir,,,,,,,,,,wikidata
+Q1142334,entity,Crystal Bridges Museum of American Art,Q1142334,"art museum in Bentonville, Arkansas",United States,,2011-01-01,Alice Walton,,Bentonville,,,,wikidata
+Q23777930,company,Llama Company,Q23777930,former American investment bank founded by Alice Walton,,investment bank,1988-01-01,Alice Walton,Fayetteville,,,,,wikidata
+Q861888,university,Oregon State University,Q861888,"public research university in Corvallis, Oregon, United States",United States,,1856-01-01,,,Corvallis,5475,,,wikidata
+Q766145,university,University of Oregon,Q766145,"public research university in Eugene, Oregon, USA",United States,,1876-01-01,Joshua Jones Walton,Eugene,Eugene,4929,,,wikidata
+Q8019802,person,William W. Knight,Q8019802,American lawyer and politician (1909-1981),,,,,,,,,,wikidata
+Q107539681,person,Lota Cloy Hatfield,Q107539681,,,,,,,,,,,wikidata
+Q5132154,entity,Cleveland High School,Q5132154,"high school in Oregon, United States",United States,,1929-01-01,,,Oregon,,,,wikidata
+Q327247,company,ASICS,Q327247,Japanese athletic equipment company,United States,textile industry,1949-01-01,,Kobe,,9039,Tokyo Stock Exchange,,wikidata
+Q107539165,person,Matthew Knight,Q107539165,,,,,,,,,,,wikidata
+Q7836302,person,Travis Knight,Q7836302,"American animator, producer, director, and former rapper",,,,,,,,,,wikidata
+Q19866455,entity,Charles H. Lundquist College of Business,Q19866455,"college within University of Oregon, in Eugene, Oregon",United States,,1884-01-01,,,Eugene,,,,wikidata
+Q483915,company,Nike,Q483915,American athletic equipment company,United States,clothing industry,1964-01-25,Phil Knight,Beaverton,,76700,New York Stock Exchange,,wikidata
+Q1314323,entity,Laika,Q1314323,American stop-motion animation studio,United States,film industry,2005-07-20,Will Vinton,Hillsboro,,,,,wikidata
+wiki_nankai_university,university,Nankai University,wiki_nankai_university,(from Wikipedia infobox),,,,,,,,,,wikipedia
+wiki_2_daughters,person,2 daughters,wiki_2_daughters,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q2968952,entity,Q2968952,Q2968952,,France,,,,,Vérin,,,,wikidata
+Q106578009,person,Dominique Pinault,Q106578009,,,,,,,,,,,wikidata
+Q106577957,person,François Pinault,Q106577957,4 Dec 1896 - 4 Sep 1959,,,,,,,,,,wikidata
+Q2867737,nonprofit,association of large french companies,Q2867737,French organisation,France,"business and professional associations, unions",1982-01-01,Ambroise Roux,Paris,,,,,wikidata
+Q106577999,person,Laurence Pinault,Q106577999,President of the Board of Directors of the Marigny theater,,,,,,,,,,wikidata
+Q1090583,entity,Château Latour,Q1090583,winery,France,,,,,Pauillac,,,André de la Bonninière de Beaumont,wikidata
+Q2971305,entity,Château de la Mormaire,Q2971305,,France,,,,,Grosrouvre,,,,wikidata
+Q2980182,entity,Club des Trente,Q2980182,,France,,,,,,,,,wikidata
+Q1371822,person,François-Henri Pinault,Q1371822,French businessman (born 1962),,,,,,,,,,wikidata
+Q106577955,person,Eugénie Pinault,Q106577955,,,,,,,,,,,wikidata
+Q106578098,person,Louise Gautier,Q106578098,,,,,,,,,,,wikidata
+Q3268928,entity,Lycée Saint-Martin,Q3268928,"French school in Rennes, France",France,,1669-01-01,,Rennes,Rennes,,,,wikidata
+Q931207,company,Kering,Q931207,French business (1962-),France,activities of head offices,1955-06-02,François Pinault,Paris,,44000,Euronext Paris,Groupe Artémis,wikidata
+Q2866000,company,Groupe Artémis,Q2866000,French holding company,France,holding company activities,1990-07-10,François Pinault,Paris,,,,Financière Pinault,wikidata
+Q2278052,entity,Pinault Collection,Q2278052,Art company of the Pinault family.,,,1999-01-01,François Pinault,,,,,,wikidata
+Q671267,company,Kuehne + Nagel,Q671267,global logistics company based in Switzerland,Switzerland,freight transport,1890-07-01,Friedrich Nagel,Feusisberg,,76000,Swiss Stock Exchange,,wikidata
+Q18625342,school,Heinrich-Hertz-Schule,Q18625342,"secondary school in Hamburg, Germany",Germany,,1907-01-01,,,Hamburg-Nord,,,,wikidata
+Q42419453,entity,HSV Fußball AG,Q42419453,"stock corporation, whose shares are owned by Hamburger SV e. V., Kühne Holding AG and various minority shareholders. It runs the professional football department and the youth departments from the U16 onwards at HSV",,,1991-06-27,,,,220,,Hamburger SV,wikidata
+Q22001178,person,Alfred Kühne,Q22001178,German businessman,,,,,,,,,,wikidata
+Q6511142,school,Lebanon Valley College,Q6511142,"private college in Pennsylvania, USA",United States,higher education,1866-01-01,,,Pennsylvania,,,,wikidata
+Q251751,person,Michele Ferrero,Q251751,Italian entrepreneur (1925-2015),,,,,,,,,,wikidata
+Q515349,person,Pietro Ferrero Jr.,Q515349,Italian businessman,,,,,,,,,,wikidata
+Q22277798,person,Maria Franca Fissolo,Q22277798,Italian businesswoman,,,,,,,,,,wikidata
+Q269792,company,Ferrero SpA,Q269792,Italian manufacturer of chocolate and confectionery products,Italy,food industry,1946-01-01,Pietro Ferrero,Alba,,48697,,,wikidata
+Q1604969,company,KOLOUR,Q1604969,Citistore,Hong Kong,real estate industry,1981-01-01,Lee Shau-kee,International Finance Centre,,,Hong Kong Stock Exchange,Q7227153,wikidata
+Q6775988,person,Martin Lee,Q6775988,Hong Kong businessman (1971-),,,,,,,,,,wikidata
+Q7175408,person,Peter Lee Ka-kit,Q7175408,Hong Kong businessman,,,,,,,,,,wikidata
+Q7638341,company,Sun Hung Kai & Co.,Q7638341,listed non-bank financial corporation in Hong Kong,People's Republic of China,financial services,1969-01-01,Lee Shau-kee,Hong Kong,,,Hong Kong Stock Exchange,,wikidata
+Q1789188,company,Sun Hung Kai Properties,Q1789188,Hong Kong real estate developer,Hong Kong,real estate industry,1969-01-01,Kwok Tak-Seng,Hong Kong,,,OTC Pink Current,Raymond Kwok,wikidata
+Q5713273,company,Henderson China Holdings Ltd.,Q5713273,Chinese real estate developer,People's Republic of China,,,Lee Shau-kee,,,,,,wikidata
+Q7649307,company,Susquehanna International Group,Q7649307,Trading firm,,investment,1987-01-01,Arthur Dantchik,Bala Cynwyd,,,,,wikidata
+wiki_binghamton_university,university,Binghamton University,wiki_binghamton_university,(from Wikipedia infobox),,,,,,,,,,wikipedia
+wiki_new_york_university,university,New York University,wiki_new_york_university,(from Wikipedia infobox),,,,,,,,,,wikipedia
+wiki_janine_coslett,person,Janine Coslett,wiki_janine_coslett,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q168756,entity,"University of California, Berkeley",Q168756,"public university in Berkeley, California, USA",United States,,1868-03-23,,Berkeley,Berkeley,12122,,,wikidata
+Q270794,entity,National Academy of Sciences,Q270794,science branch of the United States National Academies,United States,,1863-03-03,,National Academy of Sciences building,"Washington, D.C.",,,,wikidata
+Q262854,university,University of Lancaster,Q262854,"research university in Lancaster, United Kingdom",United Kingdom,,1964-01-01,,Lancaster,Lancaster,2250,,,wikidata
+Q14250,person,Barbara Simons,Q14250,American computer scientist,,,,,,,,,,wikidata
+Q117249182,person,Marilyn Simons,Q117249182,"President, Simons Foundation",,,,,,,,,,wikidata
+Q30122788,person,Nat Simons,Q30122788,American businessman,,,,,,,,,,wikidata
+Q6786774,nonprofit,Math for America,Q6786774,"organization in New York, United States",United States,,2004-01-01,Jim Simons,,New York City,,,,wikidata
+Q3424738,company,Renaissance Technologies,Q3424738,American hedge fund firm,United States,hedge fund,1982-01-01,Jim Simons,Setauket-East Setauket,,,,,wikidata
+Q28148561,entity,Simons Foundation,Q28148561,"nonprofit organization in New York, United States",United States,,1994-01-01,Jim Simons,New York City,New York City,,,,wikidata
+Q49112,university,Yale University,Q49112,"private university in New Haven, Connecticut",United States,higher education,1701-01-01,,New Haven,New Haven,3619,,,wikidata
+Q4667874,entity,Abington Senior High School,Q4667874,"public school in Abington, Montgomery County, Pennsylvania, United States",United States,,1983-01-01,,,Abington Township,,,,wikidata
+Q114717236,entity,World Economic Forum Annual Meeting 2020,Q114717236,,,,,,,,,,,wikidata
+Q2599077,entity,Yale College,Q2599077,Yale University's undergraduate liberal arts college,United States,,1701-01-01,,,New Haven,,,,wikidata
+Q19309867,person,Teddy Schwarzman,Q19309867,American film producer and former lawyer,,,,,,,,,,wikidata
+Q116813843,entity,Global Conference 2019,Q116813843,conference,,,,,,,,,,wikidata
+Q114874096,entity,FII 5th Edition in Riyadh,Q114874096,,Saudi Arabia,,,,,,,,,wikidata
+Q5230230,entity,Davenport College,Q5230230,residential college at Yale University,United States,,,,,Connecticut,,,,wikidata
+Q1255921,entity,president,Q1255921,leader of an organization,,,,,,,,,,wikidata
+Q97446528,person,Zibby Owens,Q97446528,American writer and podcaster,,,,,,,,,,wikidata
+Q880942,company,Blackstone Inc.,Q880942,American alternative investment company,United States,financial services,1985-01-01,Peter George Peterson,New York City,,4735,New York Stock Exchange,,wikidata
+Q1631981,nonprofit,John F. Kennedy Center for the Performing Arts,Q1631981,"performing arts center in Washington, D.C., United States",United States,,1971-01-01,,"Washington, D.C.","Washington, D.C.",,,Federal Government of the United States,wikidata
+Q30693303,entity,Strategic and Policy Forum,Q30693303,U.S. presidential business forum,United States,,2017-02-01,,,United States,,,,wikidata
+Q2561068,person,Werner E. Klatten,Q2561068,,,,,,,,,,,wikidata
+Q75900,person,Stefan Quandt,Q75900,German businessman,,,,,,,,,,wikidata
+Q869975,school,Kaiserin-Friedrich-Gymnasium,Q869975,"school in Bad Homburg vor der Höhe, Hesse, Germany",Germany,,1550-01-01,,,Bad Homburg vor der Höhe,,,,wikidata
+Q72524,person,Herbert Quandt,Q72524,German businessman (1910–1982),,,,,,,,,,wikidata
+Q2010561,university,University of Buckingham,Q2010561,"private university in Buckinghamshire, UK",United Kingdom,,1976-08-01,,Buckingham,Buckinghamshire,380,,,wikidata
+Q667972,university,International Institute for Management Development,Q667972,"business school in Lausanne, Switzerland",Switzerland,,1990-01-01,,Zurich,Lausanne,,,,wikidata
+Q75882,person,Johanna Quandt,Q75882,German businesswoman (1926-2015),,,,,,,,,,wikidata
+Q320207,company,SGL Carbon SE,Q320207,German maufacturing company,Germany,specialty chemicals,1992-01-01,,Wiesbaden,,4193,,,wikidata
+Q136786373,nonprofit,Q136786373,Q136786373,,Germany,,,Susanne Klatten,,,,,,wikidata
+Q125493364,person,Bianca Rinehart,Q125493364,,,,,,,,,,,wikidata
+Q20684250,person,John Hancock,Q20684250,West Australian mining magnate,,,,,,,,,,wikidata
+Q7593374,entity,St Hilda's Anglican School for Girls,Q7593374,"independent primary and secondary school in Mosman Park, WA, Australia",Australia,,1896-01-01,,,Town of Mosman Park,,,,wikidata
+Q5647056,company,Hancock Prospecting,Q5647056,Australian mining and agriculture company,Australia,mining,1955-01-01,Lang Hancock,Perth,,,,Gina Rinehart,wikidata
+Q1804844,person,Lang Hancock,Q1804844,Australian businessman (1909–1992),,,,,,,,,,wikidata
+Q51078983,entity,member of the National Committee of the Chinese People's Political Consultative Conference,Q51078983,,People's Republic of China,,,,,,,,,wikidata
+Q5971900,university,University of Electronic Science and Technology of China,Q5971900,a key multidisciplinary research-oriented university,People's Republic of China,,1956-09-27,,,Chengdu,,,,wikidata
+Q196259,company,NetEase,Q196259,Chinese Internet technology company,Cayman Islands,technology industry,1997-06-01,Ding Lei,Hangzhou,,10004,Nasdaq,,wikidata
+Q7894232,entity,Universidad Anáhuac,Q7894232,Private university in Mexico,Mexico,,1964-01-01,,,Huixquilucan de Degollado,,,,wikidata
+Q135991992,company,Q135991992,Q135991992,,Mexico,,,,,,,,Germán Larrea Mota-Velasco,wikidata
+Q52431402,person,Sara Mota de Larrea,Q52431402,"Mexican billionaire, major owner of Grupo México",,,,,,,,,,wikidata
+Q623591,company,Grupo México,Q623591,company,Mexico,mining,1978-01-01,,Mexico City,,,OTC Markets Group,Sara Mota de Larrea,wikidata
+Q977145,entity,Ferromex,Q977145,Mexican railway company,Mexico,,1998-01-01,Grupo México,Mexico City,Mexico,,,Union Pacific Railroad,wikidata
+Q17460795,person,S N Balakrishnan,Q17460795,Indian academic,,,,,,,,,,wikidata
+Q7120651,entity,PSG College of Technology,Q7120651,"Engineering college in Coimbatore, India",India,,1951-01-01,,,Coimbatore,,,,wikidata
+Q7829974,entity,Town Higher Secondary School,Q7829974,"school in Kumbakonam, Tamil Nadu, India",India,,,,,Tamil Nadu,,,,wikidata
+Q4743438,entity,"American College, Madurai",Q4743438,co-educational college in India,India,,1881-01-01,,,Madurai,,,,wikidata
+Q105771399,person,Vamasundari Devi,Q105771399,,,,,,,,,,,wikidata
+Q7368846,person,Roshni Nadar,Q7368846,Indian businesswoman,,,,,,,,,,wikidata
+Q6414815,person,Kiran Nadar,Q6414815,Indian art collector and philanthropist,,,,,,,,,,wikidata
+Q105771416,person,Sivasubramaniya Nadar,Q105771416,,,,,,,,,,,wikidata
+Q3276104,entity,Madurai Kamaraj University,Q3276104,"state public university in Madurai, Tamil Nadu, India",India,,1965-01-01,,,Madurai,,,,wikidata
+Q5629103,company,HCL Technologies,Q5629103,"information technology consulting, outsourcing services and software development company",India,software development,,,,,,,,wikidata
+Q5629100,company,HCL Infosystems,Q5629100,,,,,Shiv Nadar,,,,,,wikidata
+Q1418936,company,HCL Enterprise,Q1418936,,,,1991-11-12,Shiv Nadar,Paris,,,,,wikidata
+Q117864911,entity,Indonesian Chinese Entrepreneur Association,Q117864911,,Indonesia,,,,,,,,,wikidata
+Q118630449,person,Low Yi Ngo,Q118630449,,,,,,,,,,,wikidata
+Q118631177,person,Elaine Low,Q118631177,,,,,,,,,,,wikidata
+Q118630569,entity,PT Bara Tabang,Q118630569,,Indonesia,,,,,,,,Bayan Resources,wikidata
+Q20011294,company,Interactive Brokers,Q20011294,American multinational brokerage firm,United States,financial services,1994-01-01,Thomas Peterffy,Greenwich,,,IEX Market,,wikidata
+wiki_dale_mcdonald,person,Dale McDonald,wiki_dale_mcdonald,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q15137788,person,Aleksandra Melnichenko,Q15137788,Serbian model,,,,,,,,,,wikidata
+Q4418250,company,Siberian Coal Energy Company,Q4418250,Russian business,Russia,coal industry,2001-01-01,Andrey Melnichenko,Moscow,,33500,,Andrey Melnichenko,wikidata
+Q2004114,university,Plekhanov Russian Economic University,Q2004114,university in Russia,Russia,,1907-01-01,Aleksey Vishnyakov,Moscow,Moscow,,,,wikidata
+Q13164,university,Lomonosov Moscow State University,Q13164,"public research university in Moscow, Russia",Russia,,,,,,,,,wikidata
+Q21064707,entity,White Pearl,Q21064707,sail-assisted motor yacht built in Kiel by Nobiskrug,Bermuda,,,,,,,,Andrey Melnichenko,wikidata
+Q905159,company,EuroChem,Q905159,company,,chemical industry,2014-01-01,Andrey Melnichenko,Zug,,21800,,Andrey Melnichenko,wikidata
+Q300311,entity,A,Q300311,motor yacht built in 2008,,,,,,Madrid,,,Andrey Melnichenko,wikidata
+Q309988,org,Karlsruhe Institute of Technology,Q309988,"technical university and research center in Karlsruhe, Germany",Germany,research,2009-10-01,,Karlsruhe,Karlsruhe,,,,wikidata
+Q26678,company,BMW,Q26678,"German automobile manufacturer, and conglomerate",Germany,automotive industry,1916-03-07,Franz Josef Popp,Munich,,149475,Frankfurt Stock Exchange,Stefan Quandt,wikidata
+Q289590,person,Susanne Klatten,Q289590,German businesswoman,,,,,,,,,,wikidata
+Q312556,person,Jeff Bezos,Q312556,American business magnate (born 1964),,,,,,,,,,wikidata
+Q1630782,entity,Hotchkiss School,Q1630782,"school in Lakeville, Connecticut",United States,,1891-01-01,Maria Bissell Hotchkiss,Lakeville,Lakeville,,,,wikidata
+Q5213754,person,Dan Jewett,Q5213754,American journalist,,,,,,,,,,wikidata
+Q102433590,person,adoptive daughter of Jeff Bezos,Q102433590,adopted daughter of Jeff Bezos,,,,,,,,,,wikidata
+Q130426051,org,Yield Giving,Q130426051,American philanthropy founded by MacKenzie Scott,United States,,,MacKenzie Scott,,,,,,wikidata
+Q19865877,org,Bystander Revolution,Q19865877,organization,United States,,,,,,,,,wikidata
+Q100900659,person,Widowati Hartono,Q100900659,,,,,,,,,,,wikidata
+Q4200627,university,Diponegoro University,Q4200627,"national university in Central Java, Indonesia",Indonesia,,1957-10-15,,,Tembalang,2815,,,wikidata
+Q7078539,person,Oei Wie Gwan,Q7078539,Chinese-Indonesian businessman and founder of Djarum,,,,,,,,,,wikidata
+Q93085730,person,Victor Hartono,Q93085730,president director of Djarum Foundation,,,,,,,,,,wikidata
+Q93085636,person,Martin Hartono,Q93085636,Indonesian businessman,,,,,,,,,,wikidata
+Q55264501,company,Djarum Group,Q55264501,,,,,,,,,,Michael Bambang Hartono,wikidata
+Q102369983,person,Goei Tjoe Nio,Q102369983,,,,,,,,,,,wikidata
+Q6828395,person,Michael Bambang Hartono,Q6828395,Indonesian businessman,,,,,,,,,,wikidata
+Q93085224,person,Armand Wahyudi Hartono,Q93085224,"Director, PT Bank Central Asia Tbk.",,,,,,,,,,wikidata
+Q322964,university,Moscow State Institute of International Relations,Q322964,diplomatic school of the Ministry of Foreign Affairs of Russia,Russia,,1944-10-14,,Moscow,Prospekt Vernadskogo District,,,,wikidata
+Q4330221,entity,fourth Civic Chamber of the Russian Federation,Q4330221,2012–2015,,,,,,,,,,wikidata
+Q1534233,company,Interros,Q1534233,company,Russia,financial services,1990-01-01,Vladimir Potanin,Moscow,,,,Vladimir Potanin,wikidata
+Q4330218,entity,first Civic Chamber of the Russian Federation,Q4330218,,Russia,,,,,,,,,wikidata
+Q4330219,entity,third Civic Chamber of the Russian Federation,Q4330219,2010–2012,,,,,,,,,,wikidata
+Q47453423,person,Anastasia Potanina,Q47453423,,,,,,,,,,,wikidata
+Q1965788,entity,First Deputy Chairman of the Government of the Russian Federation,Q1965788,member of the Russian Government,Russia,,1991-12-26,,,,,,,wikidata
+Q4330217,entity,second Civic Chamber of the Russian Federation,Q4330217,2008–2010,Russia,,,,,,,,,wikidata
+Q115727797,person,Ivan Potanin,Q115727797,Russian sportperson,,,,,,,,,,wikidata
+Q4087915,nonprofit,Vladimir Potanin Foundation,Q4087915,private foundation,Russia,charity,1999-01-10,Vladimir Potanin,Moscow,,13,,,wikidata
+Q37226,entity,teacher,Q37226,"person who helps others to acquire knowledge, competences or values",,,,,,,,,,wikidata
+Q105037371,person,Ma Yuanbao,Q105037371,daughter of businessman Jack Ma,,,,,,,,,,wikidata
+Q105037369,person,Ma Yuankun,Q105037369,son of businessman Jack Ma,,,,,,,,,,wikidata
+Q673841,entity,Cheung Kong Graduate School of Business,Q673841,"Private graduate school of business in Beijing, China",People's Republic of China,,2002-01-01,,,Beijing,,,,wikidata
+Q105037384,person,Cui Wencai,Q105037384,,,,,,,,,,,wikidata
+Q5648125,university,Hangzhou Normal University,Q5648125,university in China,People's Republic of China,,2007-01-01,,,Hangzhou,,,,wikidata
+Q105037391,person,Ma Laifa,Q105037391,,,,,,,,,,,wikidata
+Q116672235,entity,IMF 2018 Annual Meetings,Q116672235,,,,,,,,,,,wikidata
+Q23011253,person,Zhang Ying,Q23011253,Jack Ma's wife,,,,,,,,,,wikidata
+Q16947973,company,Cainiao,Q16947973,package delivery service in China,,logistics,2013-01-01,Jack Ma,Shenzhen,,,,,wikidata
+Q513307,company,alibaba.com,Q513307,B2B website owned by Alibaba Group,,e-commerce,1999-01-01,Jack Ma,Hangzhou,,,Hong Kong Stock Exchange,Alibaba Group,wikidata
+Q493556,entity,Alipay,Q493556,third-party online payment platform in China,,financial services,2004-01-01,Jack Ma,,,,,Ant Group,wikidata
+Q1359568,company,Alibaba Group,Q1359568,Chinese multinational technology company,People's Republic of China,e-commerce,1999-06-28,Joseph Tsai,Binjiang District,,251462,New York Stock Exchange,Altaba,wikidata
+Q21979415,company,Ant Group,Q21979415,Chinese company,People's Republic of China,financial services,2000-10-19,Jack Ma,Xihu District,,,,,wikidata
+Q2609533,company,Midea,Q2609533,Chinese electrical appliance manufacturer,People's Republic of China,industrial manufacturing,1968-01-01,He Xiangjian,Beijiao Town,,190000,Shenzhen Stock Exchange,,wikidata
+wiki_married,person,Married,wiki_married,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q525025,person,Andrónico Lukšić,Q525025,Chilean businessman (1926–2005),,,,,,,,,,wikidata
+Q5928591,person,Jean-Paul Luksic Fontbona,Q5928591,Chilean heir and businessman,,,,,,,,,,wikidata
+wiki_andr_nico_luksic_abaroa,person,Andrónico Luksic Abaroa,wiki_andr_nico_luksic_abaroa,(from Wikipedia infobox),,,,,,,,,,wikipedia
+wiki_including_jean_paul_luksic_fontbona,person,including Jean-Paul Luksic Fontbona,wiki_including_jean_paul_luksic_fontbona,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q100900833,person,Shannon Margaret Hartono,Q100900833,Vice President at Time International,,,,,,,,,,wikidata
+Q223429,entity,University of Birmingham,Q223429,"university in Birmingham, England, United Kingdom",United Kingdom,,1900-01-01,Joseph Chamberlain,Birmingham,Birmingham,,,,wikidata
+Q4899415,entity,Beverley Grammar School,Q4899415,"school in East Riding of Yorkshire, UK",United Kingdom,,0700-01-01,,,East Riding of Yorkshire,,,,wikidata
+Q1481050,university,London Business School,Q1481050,business school affiliated to the University of London,United Kingdom,,1964-01-01,,,City of Westminster,,,,wikidata
+Q673231,company,Ineos,Q673231,privately owned multinational chemicals company,United Kingdom,petroleum industry,1998-01-01,Jim Ratcliffe,Luxembourg,,7517,,,wikidata
+Q379801,company,Advent International,Q379801,American global private equity firm,United States,,1984-01-01,Peter Brooke,Boston,,,,Worldpay,wikidata
+Q2608329,company,Q2608329,Q2608329,Chinese battery and electric vehicles manufacturer,People's Republic of China,battery industry,1995-02-10,Lu Xiang-yang,Shenzhen,,703500,Shenzhen Stock Exchange,Wang Chuanfu,wikidata
+Q5061828,university,Central South University,Q5061828,national university of China,People's Republic of China,,,,,,,,,wikidata
+Q27423,company,BYD Auto,Q27423,Chinese automobile manufacturer,People's Republic of China,automotive industry,2003-01-22,Wang Chuanfu,Xi'an,,,,,wikidata
+Q5378873,entity,Enid High School,Q5378873,"American public secondary school in Enid, Oklahoma USA",United States,,1884-01-01,,,Enid,,,,wikidata
+Q7185942,university,Phillips University,Q7185942,"American a private liberal arts institution in Enid, Oklahoma USA",United States,,1906-01-01,,,Oklahoma,,,,wikidata
+Q5165314,company,Continental Resources,Q5165314,American oil and natural gas company,United States,extraction of crude petroleum and natural gas,1967-01-01,Harold Hamm,Oklahoma City,,,New York Stock Exchange,,wikidata
+Q193326,company,Goldman Sachs,Q193326,American investment bank,United States,"financial service activities, except insurance and pension funding",1869-01-01,Marcus Goldman,New York City,New York City,34400,New York Stock Exchange,The Vanguard Group,wikidata
+Q235034,university,University of Pittsburgh,Q235034,"state-related research university located in Pittsburgh, Pennsylvania, United States",United States,,1787-01-01,Hugh Henry Brackenridge,Pittsburgh,Pittsburgh,13264,,,wikidata
+Q7701381,entity,Tepper School of Business,Q7701381,business school of Carnegie Mellon University,United States,,1949-01-01,"William Larimer Mellon, Sr.",,Pennsylvania,,,,wikidata
+Q330120,entity,Carolina Panthers,Q330120,"National Football League franchise in Charlotte, North Carolina",United States,,1993-10-26,,,,,,David Tepper,wikidata
+Q15265769,entity,Peabody High School,Q15265769,"high school in Pennsylvania, United States",United States,,1911-01-01,,,Pennsylvania,,,,wikidata
+Q4780897,company,Appaloosa Management,Q4780897,American hedge fund,United States,hedge fund,1993-01-01,David Tepper,Short Hills,,,,David Tepper,wikidata
+Q15910944,company,Volga Group,Q15910944,private investment vehicle managing assets on behalf of Gennady Timchenko,,,2007-01-01,,Luxembourg,,,,Gennady Timchenko,wikidata
+Q1628544,university,Baltic State Technical University,Q1628544,university,Russia,,1932-01-01,,Saint Petersburg,Saint Petersburg,,,,wikidata
+Q100604499,person,Ksenia Frank,Q100604499,Russian businesswoman,,,,,,,,,,wikidata
+Q110700815,entity,Navalny 35,Q110700815,sanction list of human right abusers,,,,,,,,,,wikidata
+Q665870,company,Gunvor,Q665870,commodity trading company,Netherlands,energy sector,1997-01-01,Torbjörn Törnqvist,Geneva,,,,,wikidata
+Q1634522,entity,Université du Québec à Montréal,Q1634522,"university based in Montreal, Quebec, Canada",Canada,,1969-04-09,,Montreal,Quebec,7786,,,wikidata
+Q829449,university,Marie and Louis Pasteur University,Q829449,French university based in Besançon,France,higher education,1423-01-01,,Besançon,,,,,wikidata
+Q27893,company,ArcelorMittal,Q27893,multinational steel manufacturing corporation,Luxembourg,mining industry,2006-01-01,Lakshmi Mittal,Luxembourg,,125416,Madrid Stock Exchange,Société Générale,wikidata
+Q7914953,person,Vanisha Mittal,Q7914953,Indian businesswoman,,,,,,,,,,wikidata
+Q7592175,org,"St. Xavier's College, Kolkata",Q7592175,"College located in Kolkata, India",India,,1860-01-01,,,"Ward No. 63, Kolkata Municipal Corporation",,,,wikidata
+Q1145306,university,University of Calcutta,Q1145306,"state public university in Kolkata, West Bengal, India",India,,1857-01-01,Alexander Duff,Kolkata,Kolkata,5500,,,wikidata
+Q4745956,entity,Amevi,Q4745956,motor yacht built in 2007,Marshall Islands,,,,,,,,Lakshmi Mittal,wikidata
+Q106481567,person,Mohan Lal Mittal,Q106481567,,,,,,,,,,,wikidata
+Q115725302,entity,ABLF alumni network,Q115725302,,United Arab Emirates,,2005-01-01,Malini N. Menon,,,,,,wikidata
+Q357616,person,Aditya Mittal,Q357616,Indian businessman,,,,,,,,,,wikidata
+Q2500495,entity,co-ownership,Q2500495,system whereby two football clubs own the contract of a player jointly,Italy,,,,,,,,,wikidata
+Q6020723,entity,Indian Institute of Social Welfare and Business Management,Q6020723,Management Institution in West Bengal,India,,1953-01-01,,,Kolkata,,,,wikidata
+Q19561601,person,Pramod Mittal,Q19561601,Indian Businessman,,,,,,,,,,wikidata
+Q106481568,person,Geeta Mittal,Q106481568,,,,,,,,,,,wikidata
+Q50810093,company,Value Holdings II,Q50810093,Luxembourgish holding company,Luxembourg,,,,Luxembourg,,,,Lakshmi Mittal,wikidata
+Q106481572,person,Usha Mittal,Q106481572,,,,,,,,,,,wikidata
+Q104541091,person,Seema Mittal,Q104541091,,,,,,,,,,,wikidata
+Q27879,company,Mittal Steel Company,Q27879,steel producer from India till 2006,Netherlands,iron and steel industry,1989-01-01,Lakshmi Mittal,Rotterdam,,,,,wikidata
+Q132402972,company,ArcelorMittal Temirtau,Q132402972,,Kazakhstan,mining,1995-11-17,Lakshmi Mittal,Temirtau,,,,,wikidata
+Q7295449,person,Ratan Jindal,Q7295449,Indian businessman,,,,,,,,,,wikidata
+Q260004,person,O. P. Jindal,Q260004,Indian politician (1930-2005),,,,,,,,,,wikidata
+Q7402688,person,Sajjan Jindal,Q7402688,Indian businessman,,,,,,,,,,wikidata
+Q7077154,person,Naveen Jindal,Q7077154,Indian politician,,,,,,,,,,wikidata
+Q24497178,entity,Member of the Haryana Legislative Assembly,Q24497178,political position in India,India,,,,,,,,,wikidata
+Q16730305,person,Prithviraj Jindal,Q16730305,businessperson,,,,,,,,,,wikidata
+Q1509905,company,Jindal Steel,Q1509905,Indian multi-national corporation,,iron and steel industry,1952-01-01,O. P. Jindal,New Delhi,,,,,wikidata
+Q7227035,entity,Polytechnic School,Q7227035,"private K–12 school in Pasadena, California, United States",United States,,1907-01-01,Amos G. Throop,,Pasadena,,,,wikidata
+Q42178,entity,vice president,Q42178,"officer in government, business or educational institutions",,,,,,,,,,wikidata
+Q994779,entity,delegate,Q994779,individual who speaks or acts on behalf of an organization,,,,,,,,,,wikidata
+Q5055985,entity,Cecil C. Humphreys School of Law,Q5055985,American law school in Memphis (1962-),United States,,1962-01-01,,,Tennessee,,,,wikidata
+Q28154497,entity,U.S.-Japan Caucus,Q28154497,political party in United States,Japan,,2014-01-03,,,,,,,wikidata
+Q13218630,entity,United States representative,Q13218630,elected member of the U.S. House of Representatives,United States,,,,,,,,,wikidata
+Q18534307,entity,member of the State Senate of Tennessee,Q18534307,position,United States,,,,,Tennessee,,,,wikidata
+Q29052,university,Vanderbilt University,Q29052,"private university in Nashville, Tennessee, US",United States,higher education,1873-01-01,Holland Nimmons McTyeire,Nashville,,3358,,,wikidata
+Q5169462,entity,Coral Gables Senior High School,Q5169462,"public secondary school in Coral Gables, Florida, USA",United States,,1951-01-01,,,Miami-Dade County,,,,wikidata
+Q2094177,entity,University of Memphis,Q2094177,"public research university in Memphis, Tennessee, USA",United States,,1912-01-01,,,Memphis,3262,,,wikidata
+Q524778,entity,commissioner,Q524778,title given to a member of a commission or to an individual who has been given a commission,,,,,,,,,,wikidata
+Q1125994,entity,Congressional Progressive Caucus,Q1125994,caucus within the Democratic congressional caucus in the United States Congress,United States,,1991-01-01,,,,,,,wikidata
+Q3100195,org,Grossman School of Medicine,Q3100195,medical school of New York University,United States,,1841-01-01,,New York City,New York City,,,,wikidata
+Q5434604,entity,Far Rockaway High School,Q5434604,"public high school in Far Rockaway, Queens, New York City, which operated from 1897 to 2011",United States,,1897-01-01,,,Far Rockaway,,,,wikidata
+Q16202347,person,Brett Icahn,Q16202347,American businessman and investor,,,,,,,,,,wikidata
+Q219563,university,University of Washington,Q219563,"public research university in Seattle, Washington, United States",United States,,1861-11-04,,,Seattle,16174,,,wikidata
+Q6861118,person,Milton H. Bren,Q6861118,American film producer and businessman,,,,,,,,,,wikidata
+Q6765256,person,Marion Jorgensen,Q6765256,American philanthropist,,,,,,,,,,wikidata
+Q5473751,entity,University of Washington Michael G. Foster School of Business,Q5473751,business school,United States,,1918-01-01,,,Seattle,,,,wikidata
+Q14714594,entity,Regis High School,Q14714594,"Catholic high school in Eau Claire, Wisconsin",United States,,1951-01-01,,,Eau Claire,,,,wikidata
+Q3551771,university,University of Wisconsin–Eau Claire,Q3551771,"public university in Eau Claire, Wisconsin",United States,,1916-01-01,,,Eau Claire,1283,,,wikidata
+Q2879369,person,Paul Menard,Q2879369,American racing driver,,,,,,,,,,wikidata
+Q1639897,company,Menards,Q1639897,American home improvement store chain,United States,retail,,,,,,,,wikidata
+Q76040517,person,Anne Kantor,Q76040517,Australian psychotherapist and philanthropist,,,,,,,,,,wikidata
+Q34433,university,University of Oxford,Q34433,"collegiate research university in Oxford, England",United Kingdom,,1096-01-01,,Oxford,Oxford,,,,wikidata
+Q471851,person,James Murdoch,Q471851,British media executive (born 1972),,,,,,,,,,wikidata
+Q76040516,person,Janet Calvert-Jones,Q76040516,Australian businesswoman and philanthropist,,,,,,,,,,wikidata
+Q23005272,person,Grace Helen Murdoch,Q23005272,(born 2001),,,,,,,,,,wikidata
+Q3215817,person,Lachlan Murdoch,Q3215817,British-American-Australian businessman (born 1971),,,,,,,,,,wikidata
+Q633448,nonprofit,Geelong Grammar School,Q633448,"boarding school in Victoria, Australia",Australia,,1855-01-01,,,Victoria,494,,,wikidata
+Q126360949,person,Elena Zhukova,Q126360949,wife of Rupert Murdoch,,,,,,,,,,wikidata
+Q780745,entity,Worcester College,Q780745,college of the University of Oxford,United Kingdom,,1714-01-01,,Oxford,Oxford,402,,,wikidata
+Q713195,person,Elisabeth Murdoch,Q713195,Australian philanthropist and mother of international media proprietor Rupert Murdoch (1909-2012),,,,,,,,,,wikidata
+Q23005288,person,Chloe Murdoch,Q23005288,(born 2003),,,,,,,,,,wikidata
+Q23002984,person,Patricia Booker,Q23002984,former flight attendant,,,,,,,,,,wikidata
+Q2213516,person,Wendi Murdoch,Q2213516,Chinese-American businesswoman (1968-),,,,,,,,,,wikidata
+Q26924403,person,Prudence Murdoch,Q26924403,daughter of Rupert Murdoch,,,,,,,,,,wikidata
+Q3051101,person,Elisabeth Murdoch,Q3051101,Australian television industry and international media executive (born 1968),,,,,,,,,,wikidata
+Q3132687,person,Keith Murdoch,Q3132687,Australian journalist (1885–1952),,,,,,,,,,wikidata
+Q76061867,person,Helen Handbury,Q76061867,Australian philanthropist (1929–2004),,,,,,,,,,wikidata
+Q239476,person,Jerry Hall,Q239476,American model,,,,,,,,,,wikidata
+Q15522089,person,Anna Murdoch Mann,Q15522089,Scottish journalist and author (1944–2026),,,,,,,,,,wikidata
+Q3496935,entity,Star,Q3496935,American celebrity tabloid magazine,,,1974-01-01,Rupert Murdoch,,,,,,wikidata
+Q386442,company,Fox Networks Group,Q386442,a subsidiary of Walt Disney Direct-to-Consumer & International,United States,television,1993-01-01,Rupert Murdoch,Los Angeles,,,,The Walt Disney Company,wikidata
+Q925249,company,Fox Entertainment Group,Q925249,American entertainment company,United States,film industry,1990-01-23,Rupert Murdoch,Fox Plaza,,12100,New York Stock Exchange,21st Century Fox,wikidata
+Q23012801,entity,Fox Networks Group Latin America,Q23012801,,,,2004-01-01,Rupert Murdoch,Los Angeles,,,,,wikidata
+Q185278,company,News Corporation,Q185278,multinational media corporation (1980–2013),United States,entertainment industry,1980-01-01,Rupert Murdoch,New York City,,51000,Nasdaq,,wikidata
+Q60238941,company,Fox Corporation,Q60238941,"American mass media company, successor to 21st Century Fox",United States,media industry,2019-01-01,Rupert Murdoch,New York City,,9000,Nasdaq,Rupert Murdoch,wikidata
+Q918390,company,Sky Group,Q918390,British media and telecommunications conglomerate,United Kingdom,media industry,1990-11-02,Rupert Murdoch,Isleworth,,,,Comcast,wikidata
+Q166419,entity,Fox Broadcasting Company,Q166419,American commercial broadcast television network,United States,,1986-10-09,Barry Diller,1211 Avenue of the Americas,,,,,wikidata
+Q16606776,company,Sky Italia (company),Q16606776,Italian company,Italy,telecommunications,2003-07-31,Rupert Murdoch,Milan,,,,Sky Group,wikidata
+Q14289857,company,News Corp,Q14289857,American multinational mass media company (2013-),United States,journalism,2013-06-28,Rupert Murdoch,New York City,,,Nasdaq,,wikidata
+Q51381461,entity,Sky España,Q51381461,Spanish pay-TV provider owned by Sky,Spain,,,Rupert Murdoch,,,,,Comcast,wikidata
+Q5476713,company,21st Century Fox,Q5476713,American multinational mass media corporation (2013–2019),United States,journalism,2013-06-28,Rupert Murdoch,New York City,,25000,Nasdaq,Rupert Murdoch,wikidata
+Q5476982,company,Fox Television Stations,Q5476982,television station division of Fox,United States,terrestrial television,1986-01-01,Barry Diller,New York City,,,,Fox Corporation,wikidata
+Q796719,company,Sky Italia,Q796719,Italian television platform,Italy,media industry,2003-07-31,Rupert Murdoch,Rome,,,,Sky Italia (company),wikidata
+Q110565573,company,FX Networks,Q110565573,American mass media company owned by Disney,,entertainment,,Rupert Murdoch,,,,,The Walt Disney Company,wikidata
+Q961065,company,NDS Group,Q961065,technology company,,,1989-01-01,Rupert Murdoch,Staines-upon-Thames,,,,,wikidata
+Q731621,person,Joseph Safra,Q731621,Brazilian banker (1938–2020),,,,,,,,,,wikidata
+wiki_including_alberto_j_safra,person,including Alberto J. Safra,wiki_including_alberto_j_safra,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q1395375,person,Petr Kellner,Q1395375,Czech businessman (1964-2021),,,,,,,,,,wikidata
+Q116054063,person,Lara Kellnerová,Q116054063,child of Petr Kellner,,,,,,,,,,wikidata
+Q116054091,person,Marie Isabella Kellnerová,Q116054091,child of Petr Kellner,,,,,,,,,,wikidata
+Q60712251,company,PPF Holdings,Q60712251,Netherlandese holding company,Netherlands,,,,Amsterdam,,,,Amalar Holding,wikidata
+Q23072395,person,Anna Kellnerová,Q23072395,Czech equestrian,,,,,,,,,,wikidata
+Q1979720,company,PPF Group,Q1979720,Czech financial group,Czech Republic,,1994-12-29,Petr Kellner,Prague,,45000,,PPF Holdings,wikidata
+Q12040282,org,Nadace Educa,Q12040282,,Czech Republic,,2002-12-30,Petr Kellner,Babice,,,,,wikidata
+Q7744076,org,The Kellner Family Foundation,Q7744076,Czech charitable organization,Czech Republic,,2009-01-01,Renáta Kellnerová,Prague,,,,,wikidata
+Q125054,entity,Aldi,Q125054,brand name of two global discount supermarket chains,United States,discount store,1946-01-01,Karl Hans Albrecht,Mülheim an der Ruhr,,,,Karl Albrecht Jr.,wikidata
+Q655637,person,Berthold Albrecht,Q655637,German businessman (1954–2012),,,,,,,,,,wikidata
+Q57771,person,Theo Albrecht,Q57771,German entrepreneur (1922-2010),,,,,,,,,,wikidata
+Q59245705,person,Cäcilie Albrecht,Q59245705,,,,,,,,,,,wikidata
+Q1144278,entity,diocesan bishop,Q1144278,"bishop in pastoral charge of a diocese, as opposed to a titular bishop",,,,,,,,,,wikidata
+wiki_university_of_science_and_technology_of_china,university,University of Science and Technology of China,wiki_university_of_science_and_technology_of_china,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q312,company,Apple Inc.,Q312,"American multinational technology company based in Cupertino, California",United States,digital distribution,1976-04-01,Steve Wozniak,Cupertino,,164000,Nasdaq,The Vanguard Group,wikidata
+Q7891195,org,United States President's Council of Advisors on Science and Technology,Q7891195,White House advisory board,United States,,2001-09-30,,New Executive Office Building,"Washington, D.C.",,,,wikidata
+Q71579443,person,Sophie Schmidt,Q71579443,American tech entrepreneur,,,,,,,,,,wikidata
+Q66087960,entity,National Security Commission on Artificial Intelligence,Q66087960,United States Commission tasked with advising the federal government on artificial intelligence,United States,,2019-01-01,,,,,,,wikidata
+Q16186882,person,Wendy Schmidt,Q16186882,philanthropist,,,,,,,,,,wikidata
+Q63344709,entity,Steering Committee of the Bilderberg Meetings,Q63344709,organisation which plans and organises annual Bilderberg Group conferences,,,,,,,,,,wikidata
+Q8055805,entity,Yorktown High School,Q8055805,"public high school in Arlington County, Virginia",United States,,1960-01-01,,,Virginia,,,,wikidata
+Q17092916,nonprofit,Schmidt Ocean Institute,Q17092916,oceanographic research foundation,United States,,2009-01-01,Eric Schmidt,Palo Alto,,,,,wikidata
+Q5583845,org,Jigsaw,Q5583845,technology incubator operated by Alphabet,United States,,2010-01-01,Eric Schmidt,New York City,,,,,wikidata
+Q111146691,entity,Schmidt Futures,Q111146691,American philanthropy,United States,,2017-01-01,Eric Schmidt,Chelsea,,,,,wikidata
+Q45761111,nonprofit,The Eric and Wendy Schmidt Fund for Strategic Innovation,Q45761111,"private foundation in Palo Alto, California, United States",United States,,,Wendy Schmidt,,,,,,wikidata
+Q54263821,entity,Relativity Space,Q54263821,American aerospace manufacturer,United States,space industry,2015-01-01,Jordan Noone,Los Angeles,,60,,,wikidata
+Q133190183,entity,Schmidt Sciences,Q133190183,philanthropic organization established in 2024,United States,,2024-01-01,Wendy Schmidt,,,,,,wikidata
+Q4982435,person,Lottie Tham,Q4982435,"Swedish businesswoman, heiress (H&M), billionaire",,,,,,,,,,wikidata
+Q221645,university,Stockholm University,Q221645,"state university of Stockholm, Sweden",Sweden,,1878-01-01,,Stockholm,Stockholm,,,,wikidata
+Q188326,company,H&M,Q188326,Swedish multinational clothing-retail company,Sweden,retail,1947-10-04,Erling Persson,Stockholm,,177000,Nasdaq Stockholm AB,Ramsbury Invest,wikidata
+Q3394637,entity,Royal Swedish Academy of Engineering Sciences,Q3394637,Swedish learned society,Sweden,,1919-10-24,Gustaf V of Sweden,Stockholm,Stockholm,,,,wikidata
+Q19060216,person,Tom Persson,Q19060216,Swedish businessman,,,,,,,,,,wikidata
+Q3499600,entity,Stockholm Business School,Q3499600,department at the University of Stockholm,Sweden,,1876-01-01,,,Stockholm,,,,wikidata
+Q3544628,person,Erling Persson,Q3544628,Swedish businessman (1917–2002),,,,,,,,,,wikidata
+Q16596556,person,Charlotte Söderström,Q16596556,"Swedish 3rd generation H&M heiress, billionaire",,,,,,,,,,wikidata
+Q18934583,person,Sian Persson,Q18934583,"Swedish, daughter of H&M founder Erling Persson (1945-1992)",,,,,,,,,,wikidata
+Q1719952,person,Karl-Johan Persson,Q1719952,Swedish businessman,,,,,,,,,,wikidata
+Q1061504,entity,Stockholm School of Economics,Q1061504,Swedish business school,Sweden,,1909-01-01,Knut Agathon Wallenberg,Stockholm,Stockholm,300,,,wikidata
+Q18653563,company,Contemporary Amperex Technology Co. Limited,Q18653563,Chinese battery company,People's Republic of China,Manufacture of batteries and accumulators,2011-01-01,Robin Zeng,Ningde,Yokohama,83601,Shenzhen Stock Exchange,,wikidata
+Q5698213,university,Hefei University of Technology,Q5698213,university in China,People's Republic of China,,1945-01-01,,,Hefei,,,,wikidata
+Q106680338,person,Chia Ek Chor,Q106680338,,,,,,,,,,,wikidata
+Q7644370,person,Suphachai Chearavanont,Q7644370,businessperson,,,,,,,,,,wikidata
+Q105763245,person,Soopakij Chearavanont,Q105763245,Chairman - Charoen Pokphand Group Company Limited,,,,,,,,,,wikidata
+Q611064,company,Charoen Pokphand,Q611064,Thai multinational conglomerate,Thailand,food industry,1921-01-01,,Bangkok,,,Hong Kong Stock Exchange,Dhanin Chearavanont,wikidata
+Q85522629,person,Varnnee Chearavanont Ross,Q85522629,"Thai business woman and founder of concordian international school, Thailand.",,,,,,,,,,wikidata
+Q105763253,person,Narong Chearavanont,Q105763253,,,,,,,,,,,wikidata
+Q105763290,person,Tipaporn Chearavanont,Q105763290,,,,,,,,,,,wikidata
+Q3268422,company,True Corporation,Q3268422,Thai telecommunications company,Thailand,mobile phone industry,2023-03-01,Dhanin Chearavanont,Bangkok,,,Stock Exchange of Thailand,,wikidata
+Q1067634,company,Charoen Pokphand Foods,Q1067634,company,Thailand,industrial agriculture,1978-01-01,Dhanin Chearavanont,Bangkok,,,Stock Exchange of Thailand,,wikidata
+Q5338120,university,PennWest Edinboro,Q5338120,"public university in Pennsylvania, U.S.",United States,,1857-01-01,,,Pennsylvania,585,,,wikidata
+Q7330707,entity,Richlands High School,Q7330707,"high school in North Carolina, United States",United States,,,,,,,,,wikidata
+Q15304350,company,ThaiBev,Q15304350,Thai beverage company,Thailand,beverage industry,2003-10-29,Charoen Sirivadhanabhakdi,Bangkok,,,OTC Markets Group,,wikidata
+Q77761013,company,Frasers Property,Q77761013,multi-national real estate and property management company,Singapore,,,,,,,,,wikidata
+wiki_khunying_wanna_sirivadhanabhakdi,person,Khunying Wanna Sirivadhanabhakdi,wiki_khunying_wanna_sirivadhanabhakdi,(from Wikipedia infobox),,,,,,,,,,wikipedia
+wiki_including_thapana_sirivadhanabhakdi_and_wallapa_traisorat,person,including Thapana Sirivadhanabhakdi and Wallapa Traisorat,wiki_including_thapana_sirivadhanabhakdi_and_wallapa_traisorat,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q4766736,person,Ann Walton Kroenke,Q4766736,"American businesswoman, heiress to the Walmart fortune",,,,,,,,,,wikidata
+Q60197108,entity,Q60197108,Q60197108,,United Kingdom,,,,,,,,,wikidata
+Q579968,entity,University of Missouri,Q579968,"public research university in Columbia, Missouri, USA",United States,,1839-01-01,,,Columbia,13303,,,wikidata
+Q21175268,entity,Waggoner Ranch,Q21175268,historic ranch in northwest Texas,United States,,1889-01-01,Daniel Waggoner,,Wichita County,,,Stan Kroenke,wikidata
+Q16731064,person,Whitney Ann Kroenke,Q16731064,American heiress,,,,,,,,,,wikidata
+Q913611,entity,Trulaske College of Business,Q913611,business school,United States,,1914-01-01,,,Missouri,,,,wikidata
+Q29438842,company,Kroenke Sports & Entertainment,Q29438842,"an American sports and entertainment holding company based in Denver, Colorado",United States,professional sport,1999-01-01,Stan Kroenke,Denver,,,,Stan Kroenke,wikidata
+Q16221008,person,Josh Kroenke,Q16221008,"American heir, businessman",,,,,,,,,,wikidata
+Q137227294,company,Winecup Gamble Ranch,Q137227294,large ranch in Nevada,United States,,,,,Nevada,,,Stan Kroenke,wikidata
+Q4736735,entity,Altitude Sports and Entertainment,Q4736735,regional sports network in Colorado,United States,,2004-09-04,Stan Kroenke,Centennial,,,,Kroenke Sports & Entertainment,wikidata
+Q9617,entity,Arsenal F.C.,Q9617,"association football club in London, England",United Kingdom,,1886-01-01,David Danskin,London,,,,Kroenke Sports & Entertainment,wikidata
+Q20182134,company,LetterOne,Q20182134,Luxembourgish investment company,Luxembourg,investment,2013-01-01,Mikhail Fridman,Luxembourg,,,,Mikhail Fridman,wikidata
+Q1377835,company,Alfa-Bank,Q1377835,European private bank headquartered in Russia,Russia,,1990-01-01,,Moscow,,21036,,Mikhail Fridman,wikidata
+Q4315005,entity,National University of Science and Technology,Q4315005,"university in Moscow, Russia",Russia,,1918-01-01,,Moscow,Moscow,,,,wikidata
+Q4815607,entity,Athlone House,Q4815607,"Large Victorian house near Hampstead Heath, London",United Kingdom,,,,,London,,,Mikhail Fridman,wikidata
+Q2004123,company,Alfa Group,Q2004123,big industrial and financial group in Russia,,,1989-01-01,German Khan,Moscow,,,,,wikidata
+Q4614,university,University of Southern California,Q4614,"private university in Los Angeles, California, United States",United States,higher education,1880-10-06,Robert M. Widney,Los Angeles,Los Angeles,28873,,,wikidata
+Q855730,university,Chulalongkorn University,Q855730,"autonomous public research university in Bangkok, Thailand",Thailand,,1917-03-26,Vajiravudh,Bangkok,Pathum Wan,,,,wikidata
+Q137798063,person,Nalinee Ratanavadi,Q137798063,Wife of billionaire Sarath Ratanavadi,,,,,,,,,,wikidata
+Q16952,university,Peking University,Q16952,"university in Beijing, China",People's Republic of China,,1898-07-03,Empress Dowager Cixi,,Beijing,11337,,,wikidata
+Q105976216,company,"Ningxia Baofeng Energy Group Co., Ltd.",Q105976216,"Chinese company producing and selling coal chemicals which includes tar, thiamine, and benzol",People's Republic of China,coal industry,,,,,,,,wikidata
+Q35794,entity,University of Cambridge,Q35794,"collegiate public research university in Cambridge, England, United Kingdom",United Kingdom,,1209-01-01,,Cambridge,Cambridgeshire,,,,wikidata
+Q326044,entity,Francis Crick Institute,Q326044,biomedical research centre in London,United Kingdom,research,2007-01-01,,London,London Borough of Camden,1593,,,wikidata
+Q156598,university,Leiden University,Q156598,public university in the Netherlands,Netherlands,,1575-02-18,William the Silent,Leiden,Leiden,7860,,,wikidata
+Q1732774,entity,National Institute for Medical Research,Q1732774,"medical research institute in London, United Kingdom",United Kingdom,,1913-01-01,,,London,,,,wikidata
+Q1127365,nonprofit,Conservation International,Q1127365,nonprofit environmental organization,United States,environment,1987-01-01,Spencer Beebe,Arlington County,Arlington County,900,,,wikidata
+Q2983236,person,Lisa Brennan-Jobs,Q2983236,American writer,,,,,,,,,,wikidata
+Q594712,nonprofit,Council on Foreign Relations,Q594712,American think tank on foreign policy,United States,,1921-01-01,Walter Lippmann,Harold Pratt House,,,,,wikidata
+Q5474421,entity,Foundation for Excellence in Education,Q5474421,American education think tank,United States,,2007-01-01,,,Tallahassee,,,,wikidata
+Q766546,company,Udacity,Q766546,for-profit educational organization,United States,online education,2011-06-01,Sebastian Thrun,Mountain View,,,,,wikidata
+Q20895866,person,Erin Sienna,Q20895866,daughter of Steve Jobs and Laurene Powell Jobs,,,,,,,,,,wikidata
+Q20895867,person,Eve Jobs,Q20895867,daughter of Steve Jobs and Laurene Powell Jobs,,,,,,,,,,wikidata
+Q20895861,person,Reed Paul,Q20895861,son of Steve Jobs and Laurene Powell Jobs,,,,,,,,,,wikidata
+Q19837,person,Steve Jobs,Q19837,American entrepreneur; co-founder of Apple Inc. (1955–2011),,,,,,,,,,wikidata
+Q39086631,org,Emerson Collective,Q39086631,social change organization,United States,,2004-01-01,Laurene Powell Jobs,Palo Alto,,,,,wikidata
+Q111170551,org,XQ Institute,Q111170551,California non-profit offering improvements for high school education,United States,,2015-09-01,Russlynn Ali,Oakland,,,,,wikidata
+Q124618897,entity,Steve Jobs Archive,Q124618897,collection of artefacts related to American businessman Steve Jobs,,,,Laurene Powell Jobs,,,,,,wikidata
+Q106623003,person,Jill Friedman,Q106623003,,,,,,,,,,,wikidata
+Q106623033,person,Ruth Kuok,Q106623033,,,,,,,,,,,wikidata
+Q106622976,person,Yen Kuok,Q106622976,,,,,,,,,,,wikidata
+Q105758584,person,Phillip Kuok Hock Khee,Q105758584,"Malaysian Ambassador to Germany, Yugoslavia, Netherlands, Belgium, Luxembourg and Denmark",,,,,,,,,,wikidata
+Q15304503,person,Kuok Khoon Ean,Q15304503,,,,,,,,,,,wikidata
+Q3244528,entity,Raffles Institution,Q3244528,school in Singapore for pre-tertiary education,Singapore,,1823-01-01,Thomas Stamford Raffles,,Marymount,,,,wikidata
+Q105758590,person,Tang Kak Ji,Q105758590,,,,,,,,,,,wikidata
+Q8979616,person,Beau Kuok,Q8979616,Malaysian businessperson,,,,,,,,,,wikidata
+Q105758631,person,Kuok Hui Kwong,Q105758631,,,,,,,,,,,wikidata
+Q105758656,person,Kuok Khoon Hua,Q105758656,,,,,,,,,,,wikidata
+Q105758650,person,Sue Kuok Suon Kwong,Q105758650,,,,,,,,,,,wikidata
+Q106622993,person,Joyce Kuok,Q106622993,,,,,,,,,,,wikidata
+Q106622981,person,Pauline Ho,Q106622981,,,,,,,,,,,wikidata
+Q105758579,person,Kuok Keng Kang,Q105758579,,,,,,,,,,,wikidata
+Q837244,company,Shangri-La Hotels and Resorts,Q837244,hotel chain,People's Republic of China,hotel industry,1971-01-01,Robert Kuok,Hong Kong,,,Hong Kong Stock Exchange,,wikidata
+Q43386,company,Perlis Plantations Bhd,Q43386,company,Malaysia,agriculture,1968-01-01,Robert Kuok,Kuala Lumpur,,,Bursa Malaysia,,wikidata
+Q142740,entity,MIT Sloan School of Management,Q142740,business school of the Massachusetts Institute of Technology,United States,,,,,,,,,wikidata
+Q161562,university,California Institute of Technology,Q161562,"private research university located in Pasadena, California, USA",United States,higher education,1891-01-01,,California,Pasadena,979,,,wikidata
+Q1282089,entity,Econometric Society,Q1282089,academic society and publisher,United States,higher education,1930-12-29,Joseph Schumpeter,,Evanston,,,,wikidata
+Q32049814,nonprofit,Telegram FZ-LLC,Q32049814,non-profit organization; Telegram messaging service operator,United Arab Emirates,software industry,2013-01-01,,Dubai Media City,,15,,Q149067,wikidata
+Q184194,entity,Mensa International,Q184194,high IQ society,United Kingdom,,1946-10-01,Roland Berrill,Caythorpe,,,,,wikidata
+Q116933,entity,VK,Q116933,social networking service from Russia,Russia,,2006-10-10,Yitzchak Mirilashvili,Singer House,,,,VK,wikidata
+Q3064300,entity,Faculty of Philology of Saint Petersburg State University,Q3064300,,Russia,,1819-01-01,,,Vasileostrovsky District,,,,wikidata
+Q4171104,person,Valery Durov,Q4171104,Russian philologist and teacher,,,,,,,,,,wikidata
+Q7035781,person,Nikolai Durov,Q7035781,Russian programmer and mathematician,,,,,,,,,,wikidata
+Q16530750,company,Q16530750,Q16530750,,Russia,,2011-01-01,Yuri Milner,Nevsky Prospect,,,,,wikidata
+Q15616276,entity,Q15616276,Q15616276,instant messaging service,,,2013-08-14,Q149067,,,,,Telegram FZ-LLC,wikidata
+Q41137028,entity,Telegraph,Q41137028,web publishing platform,,,,Q149067,,,,,,wikidata
+Q53263815,entity,Gram,Q53263815,cryptocurrency project initiated by Telegram,,,2019-01-01,Q149067,,,,,Telegram FZ-LLC,wikidata
+Q14883323,company,Digital Fortress LLC,Q14883323,,United States,,2013-01-01,Q149067,Buffalo,,,,,wikidata
+Q7794253,person,Thomas Strüngmann,Q7794253,German entrepreneur,,,,,,,,,,wikidata
+Q1719898,entity,Moscow Aviation Institute,Q1719898,"public university in Moscow, Russia",Russia,,1930-08-29,,Moscow,Moscow,,,,wikidata
+Q4288338,entity,International Luxembourg Forum on Preventing Nuclear Catastrophe,Q4288338,organization,,,2007-01-01,Viatcheslav Moshe Kantor,,,,,,wikidata
+Q116813845,entity,Global Conference 2021,Q116813845,conference,,,,,,,,,,wikidata
+Q191582,org,COMECON,Q191582,former International Organization,,,1949-01-25,,Moscow,,,,,wikidata
+Q1416632,university,Finance University under the Government of the Russian Federation,Q1416632,university,Russia,,1919-03-01,,Moscow,Northern Administrative Okrug,,,,wikidata
+Q64812721,entity,Mikhail Prokhorov 2012 presidential campaign,Q64812721,Russian presidential campaign,Russia,,,,,,,,,wikidata
+Q572134,entity,Brooklyn Nets,Q572134,American professional basketball team,United States,,1967-01-01,,Brooklyn,,,,Joseph Tsai,wikidata
+Q1284261,company,Nornickel,Q1284261,Russian company,Russia,mining,1993-06-30,,Moscow,,73700,London Stock Exchange,Olderfrey Holdings,wikidata
+Q115657357,entity,New Jersey Nets,Q115657357,,United States,,,,East Rutherford,,,,,wikidata
+Q4382195,person,Irina Prokhorova,Q4382195,Russian historian & critic (born 1956),,,,,,,,,,wikidata
+Q807966,entity,Barclays Center,Q807966,"arena in New York, United States",United States,,2012-09-21,,,Brooklyn,,,Forest City Realty Trust,wikidata
+Q4491652,nonprofit,Mikhail Prokhorov Foundation,Q4491652,private charity,Russia,,2004-01-01,Mikhail Prokhorov,,,,,,wikidata
+Q1021381,political_party,Civic Platform,Q1021381,political party in Russia,Russia,,2012-06-04,Mikhail Prokhorov,Moscow,,,,,wikidata
+Q4328957,company,ONEXIM Group,Q4328957,private investment fund,Russia,,,,,,,,,wikidata
+Q7153315,entity,Paul Roos Gymnasium,Q7153315,school in Stellenbosch,South Africa,,1866-01-01,,,Stellenbosch Local Municipality,,,,wikidata
+Q593618,person,Anton Edward Rupert,Q593618,"Afrikaner South African billionaire entrepreneur, businessman and conservationist (1916–2006)",,,,,,,,,,wikidata
+Q1066492,university,Stellenbosch University,Q1066492,"public research university in Stellenbosch, Western Cape, South Africa",South Africa,,1866-01-01,,Stellenbosch,Stellenbosch Local Municipality,3467,,,wikidata
+Q689240,company,Richemont,Q689240,Swiss holding company,Switzerland,,1987-03-31,Johann Rupert,Bellevue,,19137,Johannesburg Stock Exchange,,wikidata
+Q635484,entity,Giorgio Armani,Q635484,Italy-based international luxury fashion house,Italy,perfumes industry,1975-01-01,Giorgio Armani,Milan,,,,,wikidata
+Q46210,entity,University of Milan,Q46210,"university in Milan, Italy",Italy,,1923-09-30,,Milan,Milan,,,,wikidata
+Q75471872,person,Rosanna Armani,Q75471872,Italian actress,,,,,,,,,,wikidata
+Q1711196,university,Huazhong University of Science and Technology,Q1711196,Chinese university,People's Republic of China,,,,,,,,,wikidata
+Q5760704,company,Hikvision,Q5760704,Chinese video surveillance equipment company,People's Republic of China,closed-circuit television,2001-11-30,Gong Hongjia,Hangzhou,,42.685,Shenzhen Stock Exchange,,wikidata
+wiki_hikvision,company,Hikvision,wiki_hikvision,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q63258146,person,Wang Yixian,Q63258146,,,,,,,,,,,wikidata
+Q8463075,person,Zhang Renli,Q8463075,,,,,,,,,,,wikidata
+Q11563236,entity,viceroy of Huguang,Q11563236,"Regional viceroy in Qing Empire, overseeing Hubei and Hunan together",Qing dynasty,,,,,Huguang,,,,wikidata
+Q63254320,person,Q63254320,Q63254320,,,,,,,,,,,wikidata
+Q134726960,person,Q134726960,Q134726960,,,,,,,,,,,wikidata
+Q10895045,entity,Junji dachen,Q10895045,cabinet official reporting directly to Qing emperor,Qing dynasty,,,,,,,,,wikidata
+Q98068287,person,Zhang Zhiyuan,Q98068287,,,,,,,,,,,wikidata
+Q24833635,entity,Grand Secretary of Tiren Cabinet,Q24833635,"first rank cabinet members of the Qing Dynasty (est. by Emperor Qianlong) for handling national affairs, commendations, constitutional code, discussion of big rites",Qing dynasty,,,,,,,,,wikidata
+Q11068639,person,Zhang Quan,Q11068639,Qing dynasty person CBDB = 346454,,,,,,,,,,wikidata
+Q133824545,person,Q133824545,Q133824545,,,,,,,,,,,wikidata
+Q47176277,entity,Q47176277,Q47176277,,Qing dynasty,,,,,,,,,wikidata
+Q838102,entity,Viceroy of Liangjiang,Q838102,position,,,,,,,,,,wikidata
+Q63258121,person,Q63258121,Q63258121,,,,,,,,,,,wikidata
+Q5970037,person,Zhang Yanqing,Q5970037,Chinese politician (1898–1951),,,,,,,,,,wikidata
+Q47178131,entity,Liangguang Governor,Q47178131,,,,,,,,,,,wikidata
+Q15904002,entity,Ziqiang Institute,Q15904002,,Qing dynasty,,1893-01-01,Zhang Zhidong,,,,,,wikidata
+Q1531286,entity,Guangdong Guangya High School,Q1531286,high school,People's Republic of China,,1888-06-01,Zhang Zhidong,,Guangzhou,,,,wikidata
+Q7489121,school,Shanxi Experimental Secondary School,Q7489121,"school in Taiyuan, Shanxi, People's Republic of China",People's Republic of China,,1882-01-01,Zhang Zhidong,,Xiaodian District,,,,wikidata
+Q52413,university,University of Kansas,Q52413,"public research university in Kansas, United States",United States,,1864-03-21,,,Lawrence,8941,,,wikidata
+Q20183163,company,Union Pacific Corporation,Q20183163,American railroad company,United States,transport,1969-01-30,,Omaha,,46445,New York Stock Exchange,,wikidata
+Q7998127,entity,Wichita East High School,Q7998127,"high school in Kansas, United States",United States,,1878-01-01,,,Wichita,,,,wikidata
+Q26634979,person,Sue Anschutz-Rodgers,Q26634979,"American rancher, conservationist and philanthropist",,,,,,,,,,wikidata
+Q113934140,org,The Anschutz Foundation,Q113934140,American private charitable foundation founded by Philip Anschutz,United States,,,Philip Anschutz,,,,,,wikidata
+Q255700,company,Washington Examiner,Q255700,American newspaper,United States,,,,,,,,,wikidata
+Q765680,company,Qwest,Q765680,former telecommunication company in the United States,,telecommunications,1995-01-01,Philip Anschutz,Denver,,,,Lumen Technologies,wikidata
+Q3275637,university,University of Central Oklahoma,Q3275637,"public university in Edmond, Oklahoma, USA",United States,,1890-01-01,,,Edmond,1838,,,wikidata
+Q4917649,entity,Bishop McGuinness High School,Q4917649,"high school in Oklahoma, United States",United States,,1950-01-01,,,Oklahoma,,,,wikidata
+Q19667891,person,Tom Love,Q19667891,American businessman,,,,,,,,,,wikidata
+Q1872496,entity,Love's Travel Stops & Country Stores,Q1872496,truck stop chain in the United States,United States,,1964-01-01,Judy Love,Oklahoma City,,,,,wikidata
+Q1343885,nonprofit,Monterrey Institute of Technology and Higher Education,Q1343885,private multi-campus university in Mexico,Mexico,higher education,1943-09-06,Eugenio Garza Sada,Monterrey,Monterrey,29405,,,wikidata
+Q1193547,university,Tulane University of Louisiana,Q1193547,"private research university in New Orleans, Louisiana, United States",United States,higher education,1834-01-01,,New Orleans,New Orleans,4000,,,wikidata
+Q14691627,entity,Freeman School of Business,Q14691627,Business school of Tulane University,United States,,1914-01-01,,New Orleans,Louisiana,,,,wikidata
+Q4854076,company,Banco Azteca,Q4854076,South American banking chain,Mexico,financial services,2002-10-26,,Mexico City,,,,Ricardo Salinas Pliego,wikidata
+Q493078,entity,The World's Billionaires,Q493078,annual ranking by net worth by Forbes magazine,,,,,,,,,,wikidata
+Q6043164,person,Ninfa Salinas Sada,Q6043164,Mexican politician,,,,,,,,,,wikidata
+Q5612254,company,Grupo Salinas,Q5612254,Mexican corporate conglomerate,Mexico,,1906-01-01,,Monterrey,,,,,wikidata
+Q16095872,person,Hugo Salinas Price,Q16095872,Mexican business magnate,,,,,,,,,,wikidata
+Q1281055,company,TV Azteca,Q1281055,Mexican multimedia group,Mexico,television,1993-01-01,Ricardo Salinas Pliego,Mexico City,,,Mexican Stock Exchange,,wikidata
+Q6093543,company,Italika,Q6093543,Mexican motorcycle brand,Mexico,industrial manufacturing,2004-01-01,Ricardo Salinas Pliego,Toluca de Lerdo,,,,,wikidata
+Q1142753,company,Grupo Elektra,Q1142753,"Mexican department store conglomerate, owned by Grupo Salinas",Mexico,retail,1950-01-01,Hugo Salinas Price,Mexico City,,,,,wikidata
+Q20013307,entity,TV Azteca Internacional TV de Paga,Q20013307,,Mexico,,2014-10-03,Ricardo Salinas Pliego,Mexico City,,,,,wikidata
+Q55440077,person,Steven O. Newhouse,Q55440077,American newspaper editor,,,,,,,,,,wikidata
+Q617433,university,Syracuse University,Q617433,"private university in Syracuse, New York, United States",United States,higher education,1870-03-24,John Fletcher Hurst,,Syracuse,5578,,,wikidata
+Q7387536,entity,S.I. Newhouse School of Public Communications,Q7387536,communications school at Syracuse University,United States,,1919-01-01,,Newhouse Communications Center III,Syracuse,,,,wikidata
+Q7411781,person,"Samuel Irving Newhouse, Sr.",Q7411781,"American broadcasting businessman, magazine and newspaper publisher (1895-1979)",,,,,,,,,,wikidata
+Q2204566,person,S. I. Newhouse,Q2204566,"American publisher, media owner, art collector, philanthropist (1927–2017)",,,,,,,,,,wikidata
+Q56668895,person,Mitzi E. Newhouse,Q56668895,American arts patron and philanthropist,,,,,,,,,,wikidata
+wiki_federal_university_of_rio_de_janeiro,university,Federal University of Rio de Janeiro,wiki_federal_university_of_rio_de_janeiro,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q432475,nonprofit,University of Canterbury,Q432475,"public research university in Christchurch, New Zealand",New Zealand,,1873-01-01,,,Christchurch City,2633,,,wikidata
+wiki_purdue_university,university,Purdue University,wiki_purdue_university,(from Wikipedia infobox),,,,,,,,,,wikipedia
+wiki_university_of_iowa,university,University of Iowa,wiki_university_of_iowa,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q734764,entity,University of New South Wales,Q734764,"public research university in Kensington, Sydney, Australia",Australia,,1949-01-01,,,Kensington,3251,,,wikidata
+Q757307,company,Atlassian,Q757307,Australian enterprise software company,Australia,software industry,2002-01-01,Scott Farquhar,"341 George Street, Sydney",,4907,Nasdaq,,wikidata
+Q5181957,nonprofit,Cranbrook School,Q5181957,"school in Sydney, New South Wales, Australia",Australia,,1918-01-01,,,New South Wales,107,,,wikidata
+Q117481197,org,Boundless Earth,Q117481197,,Australia,,2021-01-01,Mike Cannon-Brookes,,,,,,wikidata
+Q6815452,entity,Memorial High School,Q6815452,"high school in Hedwig Village, Harris County, Texas",United States,,1962-01-01,,,Hedwig Village,,,,wikidata
+wiki_university_of_texas_at_austin_bs,university,University of Texas at Austin (BS,wiki_university_of_texas_at_austin_bs,(from Wikipedia infobox),,,,,,,,,,wikipedia
+wiki_ms,university,MS,wiki_ms,(from Wikipedia infobox),,,,,,,,,,wikipedia
+wiki_melinda_hildebrand,person,Melinda Hildebrand,wiki_melinda_hildebrand,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q6142516,school,James Ruse Agricultural High School,Q6142516,"agricultural high school in Sydney, Australia",Australia,,1959-01-01,,,Field of Mars,,,,wikidata
+Q106707818,person,Quek Sue Yian,Q106707818,,,,,,,,,,,wikidata
+Q106707852,person,Quek Kon Sean,Q106707852,,,,,,,,,,,wikidata
+Q106707866,person,Quek Kon Ghee,Q106707866,,,,,,,,,,,wikidata
+Q104668516,person,Kwek Hong Lye,Q104668516,,,,,,,,,,,wikidata
+Q106707882,person,Yap Suan Leng,Q106707882,Indonesian-Chinese television presenter,,,,,,,,,,wikidata
+Q7927026,entity,Victoria School,Q7927026,state secondary school in Singapore,Singapore,,1876-01-01,,,Siglap,,,,wikidata
+Q832550,university,Northwestern Polytechnical University,Q832550,university in China,People's Republic of China,,1938-01-01,,,Xi'an,,,,wikidata
+Q11180568,company,Longfor Properties,Q11180568,investment holding company,,,1994-02-18,,Beijing,,,Hong Kong Stock Exchange,,wikidata
+Q10891456,entity,National People's Congress deputy,Q10891456,member of Chinese National People's Congress,People's Republic of China,,,,,,,,,wikidata
+wiki_linda_stephens,person,Linda Stephens,wiki_linda_stephens,(from Wikipedia infobox),,,,,,,,,,wikipedia
+wiki_xihua_university,university,Xihua University,wiki_xihua_university,(from Wikipedia infobox),,,,,,,,,,wikipedia
+wiki_liu_shawn,person,Liu Shawn,wiki_liu_shawn,(from Wikipedia infobox),,,,,,,,,,wikipedia
+Q126720148,org,Merit France SAS,Q126720148,holding,France,holding company activities,,,2nd arrondissement of Marseille,,,,,wikidata
+Q126720293,person,Jacques Junior Saadé,Q126720293,businessman,,,,,,,,,,wikidata
+Q129555919,person,Naila Saadé,Q129555919,,,,,,,,,,,wikidata
+Q1023867,org,CMA CGM,Q1023867,French shipping company,France,maritime and coastal freight transport,1999-01-01,Jacques Saadé,Marseille,,110000,,Q3438372,wikidata
+Q3438372,person,Q3438372,Q3438372,Franco-Lebanese businessman,,,,,,,,,,wikidata
+Q3159949,person,Jacques Saadé,Q3159949,Lebanese businessman (1937–2018),,,,,,,,,,wikidata
+Q136163074,entity,CMA CGM Foundation,Q136163074,"Corporate foundation created in 2005 by CMA CGM, committed to solidarity, education and inclusion, supporting social, humanitarian and educational initiatives in France and internationally.",France,,2005-01-01,Naila Saadé,Marseille,,,,,wikidata
+Q326342,entity,Concordia University,Q326342,"university in Montreal, Quebec, Canada",Canada,,1974-01-01,,Montreal,Quebec,10728,,,wikidata
+Q1799045,company,La Provence,Q1799045,French newspaper belonging to CMA CGM,France,,1997-01-01,,,,,,Bernard Tapie,wikidata
+Q129561189,person,Véronique Saadé,Q129561189,,,,,,,,,,,wikidata
+Q126720250,person,Tania Saadé,Q126720250,,,,,,,,,,,wikidata
+Q371522,university,University of Gothenburg,Q371522,"university in Gothenburg, Sweden",Sweden,,1954-07-01,,Gothenburg,Gothenburg Municipality,,,,wikidata
+Q1064735,entity,"School of Business, Economics and Law",Q1064735,"business school of Gothenburg University, Sweden",Sweden,,1923-01-01,,Gothenburg,,,,,wikidata
+Q1537811,company,Skanska,Q1537811,Swedish multinational construction and development company,Sweden,construction,1887-01-01,,Solna Municipality,,56000,Nasdaq Nordic,,wikidata
+Q662174,company,Securitas,Q662174,Swedish security services company,Sweden,private security company,1934-01-01,Erik Philip-Sörensen,Stockholm,,,Nasdaq Stockholm AB,,wikidata
+Q2899655,person,Bertrand Puech,Q2899655,French businessperson (1936–2024),,,,,,,,,,wikidata
+Q121618365,person,Yvonne Hermès,Q121618365,eldest daughter of Émile-Maurice Hermès,,,,,,,,,,wikidata
+Q105069748,person,Shantaben Adani,Q105069748,,,,,,,,,,,wikidata
+Q105069722,person,Krupa Adani,Q105069722,,,,,,,,,,,wikidata
+Q59268431,person,Pranav Adani,Q59268431,Indian businessman,,,,,,,,,,wikidata
+Q5527865,person,Gautam Adani,Q5527865,Indian businessman,,,,,,,,,,wikidata
+Q5184029,entity,Creighton University School of Medicine,Q5184029,American medical school,United States,,1892-01-01,,,Omaha,,,,wikidata

@@ -1,0 +1,184 @@
+id,name,qid,description,country,industry,founded_date,founder,headquarters,employee_count,stock_exchange,parent_company,data_source
+Q3020072,De Beers LV,Q3020072,Firm,France,,2001-01-01,,London,,,De Beers,wikidata
+Q504998,LVMH,Q504998,French multinational luxury goods conglomerate,France,retail,1987-06-03,Alain Chevalier,Headquarters of LVMH,215000,Euronext Paris,Christian Dior,wikidata
+Q542767,Christian Dior,Q542767,French multinational luxury fashion house,France,holding company activities,1958-01-01,Christian Dior,Paris,,Euronext Paris,Agache,wikidata
+Q193701,SpaceX,Q193701,American private aerospace company,United States,space industry,2002-03-14,Elon Musk,Starbase,22000,,Elon Musk,wikidata
+Q21708200,OpenAI,Q21708200,American artificial intelligence research organization,United States,artificial intelligence,2015-12-08,Diederik P. Kingma,San Francisco,4500,,,wikidata
+Q28874479,The Boring Company,Q28874479,infrastructure and tunneling company,United States,transport infrastructure,2016-12-17,Elon Musk,Hawthorne,,,SpaceX,wikidata
+Q29043471,Neuralink,Q29043471,American brain-computer interface company,United States,neurotechnology,2016-06-01,Elon Musk,California,300,,,wikidata
+Q7555824,SolarCity,Q7555824,American provider of energy services,United States,solar industry,2006-01-01,Lyndon Rive,California,15000,Nasdaq,Tesla,wikidata
+Q30686532,X.com,Q30686532,defunct online bank,,,1999-03-01,Elon Musk,Palo Alto,,,Elon Musk,wikidata
+Q7156556,PayPal Mafia,Q7156556,term used to indicate a group of former PayPal employees and founders who have since founded and developed additional technology companies,,,,,,,,,wikidata
+Q112626243,"X Holdings I, Inc.",Q112626243,holding company owned by Elon Musk,United States,,2022-04-19,,,,,Elon Musk,wikidata
+Q112626244,"X Holdings II, Inc.",Q112626244,holding company owned by Elon Musk,United States,,2022-04-19,,,,,Elon Musk,wikidata
+Q112626245,"X Holdings III, LLC",Q112626245,holding company owned by Elon Musk,United States,,2022-04-19,,,,,Elon Musk,wikidata
+Q117617480,X Corp.,Q117617480,American technology company,United States,social media,2023-03-09,Elon Musk,Bastrop,1300,,SpaceXAI,wikidata
+Q138921124,Xale AI,Q138921124,,,,2026-01-01,,,,,,wikidata
+Q117705742,X Holdings Corp,Q117705742,Holding company,United States,holding industry,2023-03-09,Elon Musk,San Francisco,,,Kingdom Holding Company,wikidata
+Q28222602,Zip2,Q28222602,American software company,,Monty,1995-01-01,Elon Musk,Palo Alto,,,,wikidata
+Q115815194,Thud,Q115815194,American media company (2017–2019),,,,,,,,,wikidata
+Q120599684,SpaceXAI,Q120599684,American artificial intelligence and social media division of SpaceX,United States,artificial intelligence,2023-03-09,Elon Musk,San Francisco Bay Area,,,SpaceX,wikidata
+Q1390577,Twitter,Q1390577,defunct American social media company,United States,Internet industry,2007-04-19,Evan Williams,San Francisco,7500,New York Stock Exchange,"X Holdings I, Inc.",wikidata
+Q3884,Amazon,Q3884,American multinational technology company,United States,web hosting service,1994-07-05,Jeff Bezos,Seattle,1500000,Nasdaq,The Vanguard Group,wikidata
+Q166032,The Washington Post,Q166032,"daily broadsheet newspaper in Washington, D.C.",United States,,,,,,,,wikidata
+Q5453113,First International Telecom,Q5453113,former Taiwanes telecommunications company,Taiwan,telecommunications,1997-04-01,,,,,,wikidata
+Q806739,Bankers Trust,Q806739,banking organization,United States,financial services,1903-01-01,J. P. Morgan,New York City,,,Deutsche Bank,wikidata
+Q21680767,Nash Holdings,Q21680767,American company founded by Jeff Bezos,United States,,2013-08-02,Jeff Bezos,Seattle,,,Jeff Bezos,wikidata
+Q885836,Blue Origin,Q885836,American aerospace developer and manufacturer,United States,aerospace industry,2000-09-01,Jeff Bezos,Washington,3501,,,wikidata
+Q85746831,Bezos Earth Fund,Q85746831,climate change organization established in 2020,,,2020-01-01,Jeff Bezos,,,,,wikidata
+Q19900,Oracle Corporation,Q19900,American multinational computer corporation,United States,software development,1977-06-16,Ed Oates,Austin,162000,New York Stock Exchange,Larry Ellison,wikidata
+Q261952,Ampex,Q261952,American audio and video recorder and storage media company,United States,electronics industry,1944-01-01,Alexander M. Poniatoff,Redwood City,,,,wikidata
+Q2842504,Amdahl Corporation,Q2842504,American mainframe computer manufacturer,United States,,1970-10-19,Gene Amdahl,Sunnyvale,,,,wikidata
+Q16242963,Annapurna Pictures,Q16242963,American independent film company,United States,television,2011-01-01,Megan Ellison,Los Angeles,,,,wikidata
+Q1288534,VistaDB,Q1288534,,,,,,,,,,wikidata
+Q111425252,F50 League LLC,Q111425252,organization that organizes SailGP,,,2018-01-01,Larry Ellison,,,,,wikidata
+Q217583,Berkshire Hathaway,Q217583,American multinational conglomerate holding company,United States,aircraft industry,1955-01-01,Oliver Chace,Omaha,360000,New York Stock Exchange,David Gottesman,wikidata
+Q56284740,biBERK Business Insurance,Q56284740,Business insurance company for small businesses,United States,,,Warren Buffett,Omaha,,,,wikidata
+Q390285,Branded Entertainment Network,Q390285,stock photo licensing company.,United States,advertising agency,1989-01-01,Bill Gates,Los Angeles,,,Visual China Group,wikidata
+Q2283,Microsoft,Q2283,American multinational technology corporation,United States,International Standard Industrial Classification,1975-04-04,Paul Allen,Redmond,228000,Hong Kong Stock Exchange,BlackRock,wikidata
+Q2632842,Traf-O-Data,Q2632842,early predecessor company to Microsoft,United States,transportation engineering,1972-01-01,Paul Allen,,,,,wikidata
+Q4050859,TerraPower,Q4050859,nuclear reactor design company,United States,energy industry,2008-01-01,Bill Gates,Bellevue,,,,wikidata
+Q73801,Xbox Game Studios,Q73801,American video game company,United States,video game industry,2000-03-01,Bill Gates,Redmond,,,Microsoft,wikidata
+Q15064314,FWD.us,Q15064314,lobbying group for immigration and education reform in the US,,immigration policy,2013-04-11,Drew Houston,,,,,wikidata
+Q1144725,Microsoft Research,Q1144725,research division of Microsoft Corporation,United States,,,,,,,,wikidata
+Q4206709,Cascade Investment,Q4206709,American holding and investment company,United States,investment,1995-01-01,Bill Gates,Kirkland,,,Bill Gates,wikidata
+Q1050976,bgC3,Q1050976,company,United States,,2008-01-01,Bill Gates,Kirkland,,,,wikidata
+Q2034767,Salomon Brothers,Q2034767,former American investment bank,,financial services,1910-01-01,,New York,,,,wikidata
+Q13977,Bloomberg L.P.,Q13977,American multinational mass media corporation,United States,media industry,1981-10-01,Michael Bloomberg,New York City,20000,,Michael Bloomberg,wikidata
+Q42393368,Willett Advisors,Q42393368,Investment arm for the personal and philanthropic assets of former New York Mayor Michael R. Bloomberg,,financial services,2010-01-01,Michael Bloomberg,New York City,,,,wikidata
+Q31122925,Bloomberg IP Holdings LLC,Q31122925,operator of Internet domain .bloomberg,,,,Michael Bloomberg,,,,,wikidata
+Q2529982,The New York Times Company,Q2529982,American mass media company,United States,journalism,1851-09-18,Henry Jarvis Raymond,New York Times Building,,New York Stock Exchange,,wikidata
+Q482267,América Móvil,Q482267,Mexican multinational telecommunications company,Mexico,mobile phone industry,,,,,,,wikidata
+Q1420164,Telmex,Q1420164,Mexican telephone company,,telecommunications,1947-01-01,,Mexico City,0,,América Móvil,wikidata
+Q1770208,Claro,Q1770208,Latin American communications services brand owned by the Mexican company América Móvil,,wireless communication,2003-01-01,,,,,Carlos Slim,wikidata
+Q1396455,Grupo Carso,Q1396455,company,,,1990-01-01,Carlos Slim,Mexico City,78904,,,wikidata
+Q3517255,Telcel,Q3517255,Mobile telephony operator in Mexico,Mexico,telecommunications,1984-01-01,Carlos Slim,Mexico City,,,,wikidata
+Q2919781,Claro TV,Q2919781,Latin American operator of Pay television,Mexico,telecommunications,,Carlos Slim,Rio de Janeiro,,,América Móvil,wikidata
+Q908931,Reliance Industries Limited,Q908931,Indian company,India,petroleum industry,1958-01-01,Dhirubhai Ambani,Mumbai,389414,London Stock Exchange,Mukesh Ambani,wikidata
+Q122189669,Jio Financial,Q122189669,Indian Financial Company,India,financial services,,Mukesh Ambani,Mumbai,,National Stock Exchange of India,,wikidata
+Q7311028,Reliance Retail,Q7311028,Indian retail company,India,retail,,Mukesh Ambani,Mumbai,,,,wikidata
+Q51752119,Jio Payments Bank Limited,Q51752119,Indian payments bank,,financial services,2018-04-03,Mukesh Ambani,,,,Reliance Industries Limited,wikidata
+Q18393981,Reliance Foundation,Q18393981,private non-profit organization by Reliance Industries Ltd,India,nonprofit organization,2010-01-01,Mukesh Ambani,,,,Reliance Industries Limited,wikidata
+Q96418672,Jio Platforms,Q96418672,Indian telecommunications and technology company,India,technology,2019-11-15,Mukesh Ambani,Mumbai,,,Mukesh Ambani,wikidata
+Q24589909,LYF,Q24589909,"mobile handset company in India, subsidiary of Jio",India,consumer electronics industry,2015-01-01,Mukesh Ambani,Mumbai,,,,wikidata
+Q95,Google,Q95,"American multinational technology company, a subsidiary of Alphabet Inc.",United States,Internet,1998-09-04,Larry Page,Mountain View,187000,Nasdaq,,wikidata
+Q20800404,Alphabet Inc.,Q20800404,American multinational technology conglomerate,United States,information technology,2015-10-02,Sergey Brin,Mountain View,190234,Nasdaq,The Vanguard Group,wikidata
+Q9366,Google Search,Q9366,search engine by Google LLC,United States,online advertising,1997-09-15,Sergey Brin,,,,Google,wikidata
+Q90921713,"H211, LLC",Q90921713,,United States,,,Larry Page,,,,,wikidata
+Q147662,Zara,Q147662,"retailer for clothing, headquartered in Spain",Spain,fast fashion,1975-01-01,Amancio Ortega,Arteixo,,,,wikidata
+Q44504,Inditex,Q44504,Spanish multinational clothing company,Spain,fast fashion,1985-06-12,Amancio Ortega,Arteixo,161281,Madrid Stock Exchange,Amancio Ortega,wikidata
+Q827258,Bershka,Q827258,"clothing retailer, part of the Spanish Inditex group",Spain,retail,1998-04-01,Amancio Ortega,Tordera,,,,wikidata
+Q61388253,Q61388253,Q61388253,,Spain,construction industry,1987-01-01,Amancio Ortega,,132,,,wikidata
+Q3328552,Uterqüe,Q3328552,clothing and accessories brand of Massimo Dutti,Spain,retail,2008-01-01,Amancio Ortega,Tordera,,,,wikidata
+Q61390081,Pontegadea,Q61390081,,Spain,,2002-01-01,Amancio Ortega,Torre Picasso,,,,wikidata
+Q112958228,Lighter Than Air Research,Q112958228,aerospace research and development company,United States,,2015-01-01,Sergey Brin,Mountain View,,,,wikidata
+Q10895089,Nongfu Spring,Q10895089,Chinese company,,,1996-09-26,Zhong Shanshan,Xihu District,,Hong Kong Stock Exchange,,wikidata
+Q380,Meta,Q380,American technology company,United States,information technology,2004-07-29,Dustin Moskovitz,Menlo Park,58604,Nasdaq,Mark Zuckerberg,wikidata
+Q1496384,"Koch, Inc.",Q1496384,second largest privately held company in the United States,United States,petroleum industry,1940-01-01,Fred Chase Koch,Wichita,,,David Koch,wikidata
+Q709066,Arthur D. Little,Q709066,company,United States,management consulting industry,1886-01-01,Arthur Dehon Little,Brussels metropolitan area,,,,wikidata
+Q17343056,Walton Enterprises,Q17343056,Family office of the Waltons,,,,,Bentonville,,,S. Robson Walton,wikidata
+Q23777930,Llama Company,Q23777930,former American investment bank founded by Alice Walton,,investment bank,1988-01-01,Alice Walton,Fayetteville,,,,wikidata
+Q327247,ASICS,Q327247,Japanese athletic equipment company,United States,textile industry,1949-01-01,,Kobe,9039,Tokyo Stock Exchange,,wikidata
+Q483915,Nike,Q483915,American athletic equipment company,United States,clothing industry,1964-01-25,Phil Knight,Beaverton,76700,New York Stock Exchange,,wikidata
+Q931207,Kering,Q931207,French business (1962-),France,activities of head offices,1955-06-02,François Pinault,Paris,44000,Euronext Paris,Groupe Artémis,wikidata
+Q2866000,Groupe Artémis,Q2866000,French holding company,France,holding company activities,1990-07-10,François Pinault,Paris,,,Financière Pinault,wikidata
+Q2278052,Pinault Collection,Q2278052,Art company of the Pinault family.,,,1999-01-01,François Pinault,,,,,wikidata
+Q671267,Kuehne + Nagel,Q671267,global logistics company based in Switzerland,Switzerland,freight transport,1890-07-01,Friedrich Nagel,Feusisberg,76000,Swiss Stock Exchange,,wikidata
+Q42419453,HSV Fußball AG,Q42419453,"stock corporation, whose shares are owned by Hamburger SV e. V., Kühne Holding AG and various minority shareholders. It runs the professional football department and the youth departments from the U16 onwards at HSV",,,1991-06-27,,,220,,Hamburger SV,wikidata
+Q269792,Ferrero SpA,Q269792,Italian manufacturer of chocolate and confectionery products,Italy,food industry,1946-01-01,Pietro Ferrero,Alba,48697,,,wikidata
+Q1604969,KOLOUR,Q1604969,Citistore,Hong Kong,real estate industry,1981-01-01,Lee Shau-kee,International Finance Centre,,Hong Kong Stock Exchange,Q7227153,wikidata
+Q7638341,Sun Hung Kai & Co.,Q7638341,listed non-bank financial corporation in Hong Kong,People's Republic of China,financial services,1969-01-01,Lee Shau-kee,Hong Kong,,Hong Kong Stock Exchange,,wikidata
+Q1789188,Sun Hung Kai Properties,Q1789188,Hong Kong real estate developer,Hong Kong,real estate industry,1969-01-01,Kwok Tak-Seng,Hong Kong,,OTC Pink Current,Raymond Kwok,wikidata
+Q5713273,Henderson China Holdings Ltd.,Q5713273,Chinese real estate developer,People's Republic of China,,,Lee Shau-kee,,,,,wikidata
+Q7649307,Susquehanna International Group,Q7649307,Trading firm,,investment,1987-01-01,Arthur Dantchik,Bala Cynwyd,,,,wikidata
+Q3424738,Renaissance Technologies,Q3424738,American hedge fund firm,United States,hedge fund,1982-01-01,Jim Simons,Setauket-East Setauket,,,,wikidata
+Q880942,Blackstone Inc.,Q880942,American alternative investment company,United States,financial services,1985-01-01,Peter George Peterson,New York City,4735,New York Stock Exchange,,wikidata
+Q320207,SGL Carbon SE,Q320207,German maufacturing company,Germany,specialty chemicals,1992-01-01,,Wiesbaden,4193,,,wikidata
+Q5647056,Hancock Prospecting,Q5647056,Australian mining and agriculture company,Australia,mining,1955-01-01,Lang Hancock,Perth,,,Gina Rinehart,wikidata
+Q196259,NetEase,Q196259,Chinese Internet technology company,Cayman Islands,technology industry,1997-06-01,Ding Lei,Hangzhou,10004,Nasdaq,,wikidata
+Q135991992,Q135991992,Q135991992,,Mexico,,,,,,,Germán Larrea Mota-Velasco,wikidata
+Q623591,Grupo México,Q623591,company,Mexico,mining,1978-01-01,,Mexico City,,OTC Markets Group,Sara Mota de Larrea,wikidata
+Q977145,Ferromex,Q977145,Mexican railway company,Mexico,,1998-01-01,Grupo México,Mexico City,,,Union Pacific Railroad,wikidata
+Q5629103,HCL Technologies,Q5629103,"information technology consulting, outsourcing services and software development company",India,software development,,,,,,,wikidata
+Q5629100,HCL Infosystems,Q5629100,,,,,Shiv Nadar,,,,,wikidata
+Q1418936,HCL Enterprise,Q1418936,,,,1991-11-12,Shiv Nadar,Paris,,,,wikidata
+Q20011294,Interactive Brokers,Q20011294,American multinational brokerage firm,United States,financial services,1994-01-01,Thomas Peterffy,Greenwich,,IEX Market,,wikidata
+Q4418250,Siberian Coal Energy Company,Q4418250,Russian business,Russia,coal industry,2001-01-01,Andrey Melnichenko,Moscow,33500,,Andrey Melnichenko,wikidata
+Q905159,EuroChem,Q905159,company,,chemical industry,2014-01-01,Andrey Melnichenko,Zug,21800,,Andrey Melnichenko,wikidata
+Q26678,BMW,Q26678,"German automobile manufacturer, and conglomerate",Germany,automotive industry,1916-03-07,Franz Josef Popp,Munich,149475,Frankfurt Stock Exchange,Stefan Quandt,wikidata
+Q55264501,Djarum Group,Q55264501,,,,,,,,,Michael Bambang Hartono,wikidata
+Q1534233,Interros,Q1534233,company,Russia,financial services,1990-01-01,Vladimir Potanin,Moscow,,,Vladimir Potanin,wikidata
+Q16947973,Cainiao,Q16947973,package delivery service in China,,logistics,2013-01-01,Jack Ma,Shenzhen,,,,wikidata
+Q513307,alibaba.com,Q513307,B2B website owned by Alibaba Group,,e-commerce,1999-01-01,Jack Ma,Hangzhou,,Hong Kong Stock Exchange,Alibaba Group,wikidata
+Q1359568,Alibaba Group,Q1359568,Chinese multinational technology company,People's Republic of China,e-commerce,1999-06-28,Joseph Tsai,Binjiang District,251462,New York Stock Exchange,Altaba,wikidata
+Q21979415,Ant Group,Q21979415,Chinese company,People's Republic of China,financial services,2000-10-19,Jack Ma,Xihu District,,,,wikidata
+Q2609533,Midea,Q2609533,Chinese electrical appliance manufacturer,People's Republic of China,industrial manufacturing,1968-01-01,He Xiangjian,Beijiao Town,190000,Shenzhen Stock Exchange,,wikidata
+Q673231,Ineos,Q673231,privately owned multinational chemicals company,United Kingdom,petroleum industry,1998-01-01,Jim Ratcliffe,Luxembourg,7517,,,wikidata
+Q379801,Advent International,Q379801,American global private equity firm,United States,,1984-01-01,Peter Brooke,Boston,,,Worldpay,wikidata
+Q2608329,Q2608329,Q2608329,Chinese battery and electric vehicles manufacturer,People's Republic of China,battery industry,1995-02-10,Lu Xiang-yang,Shenzhen,703500,Shenzhen Stock Exchange,Wang Chuanfu,wikidata
+Q27423,BYD Auto,Q27423,Chinese automobile manufacturer,People's Republic of China,automotive industry,2003-01-22,Wang Chuanfu,Xi'an,,,,wikidata
+Q5165314,Continental Resources,Q5165314,American oil and natural gas company,United States,extraction of crude petroleum and natural gas,1967-01-01,Harold Hamm,Oklahoma City,,New York Stock Exchange,,wikidata
+Q193326,Goldman Sachs,Q193326,American investment bank,United States,"financial service activities, except insurance and pension funding",1869-01-01,Marcus Goldman,New York City,34400,New York Stock Exchange,The Vanguard Group,wikidata
+Q4780897,Appaloosa Management,Q4780897,American hedge fund,United States,hedge fund,1993-01-01,David Tepper,Short Hills,,,David Tepper,wikidata
+Q15910944,Volga Group,Q15910944,private investment vehicle managing assets on behalf of Gennady Timchenko,,,2007-01-01,,Luxembourg,,,Gennady Timchenko,wikidata
+Q665870,Gunvor,Q665870,commodity trading company,Netherlands,energy sector,1997-01-01,Torbjörn Törnqvist,Geneva,,,,wikidata
+Q27893,ArcelorMittal,Q27893,multinational steel manufacturing corporation,Luxembourg,mining industry,2006-01-01,Lakshmi Mittal,Luxembourg,125416,Madrid Stock Exchange,Société Générale,wikidata
+Q50810093,Value Holdings II,Q50810093,Luxembourgish holding company,Luxembourg,,,,Luxembourg,,,Lakshmi Mittal,wikidata
+Q27879,Mittal Steel Company,Q27879,steel producer from India till 2006,Netherlands,iron and steel industry,1989-01-01,Lakshmi Mittal,Rotterdam,,,,wikidata
+Q132402972,ArcelorMittal Temirtau,Q132402972,,Kazakhstan,mining,1995-11-17,Lakshmi Mittal,Temirtau,,,,wikidata
+Q1509905,Jindal Steel,Q1509905,Indian multi-national corporation,,iron and steel industry,1952-01-01,O. P. Jindal,New Delhi,,,,wikidata
+Q1639897,Menards,Q1639897,American home improvement store chain,United States,retail,,,,,,,wikidata
+Q386442,Fox Networks Group,Q386442,a subsidiary of Walt Disney Direct-to-Consumer & International,United States,television,1993-01-01,Rupert Murdoch,Los Angeles,,,The Walt Disney Company,wikidata
+Q925249,Fox Entertainment Group,Q925249,American entertainment company,United States,film industry,1990-01-23,Rupert Murdoch,Fox Plaza,12100,New York Stock Exchange,21st Century Fox,wikidata
+Q23012801,Fox Networks Group Latin America,Q23012801,,,,2004-01-01,Rupert Murdoch,Los Angeles,,,,wikidata
+Q185278,News Corporation,Q185278,multinational media corporation (1980–2013),United States,entertainment industry,1980-01-01,Rupert Murdoch,New York City,51000,Nasdaq,,wikidata
+Q60238941,Fox Corporation,Q60238941,"American mass media company, successor to 21st Century Fox",United States,media industry,2019-01-01,Rupert Murdoch,New York City,9000,Nasdaq,Rupert Murdoch,wikidata
+Q918390,Sky Group,Q918390,British media and telecommunications conglomerate,United Kingdom,media industry,1990-11-02,Rupert Murdoch,Isleworth,,,Comcast,wikidata
+Q166419,Fox Broadcasting Company,Q166419,American commercial broadcast television network,United States,,1986-10-09,Barry Diller,1211 Avenue of the Americas,,,,wikidata
+Q16606776,Sky Italia (company),Q16606776,Italian company,Italy,telecommunications,2003-07-31,Rupert Murdoch,Milan,,,Sky Group,wikidata
+Q14289857,News Corp,Q14289857,American multinational mass media company (2013-),United States,journalism,2013-06-28,Rupert Murdoch,New York City,,Nasdaq,,wikidata
+Q5476713,21st Century Fox,Q5476713,American multinational mass media corporation (2013–2019),United States,journalism,2013-06-28,Rupert Murdoch,New York City,25000,Nasdaq,Rupert Murdoch,wikidata
+Q5476982,Fox Television Stations,Q5476982,television station division of Fox,United States,terrestrial television,1986-01-01,Barry Diller,New York City,,,Fox Corporation,wikidata
+Q796719,Sky Italia,Q796719,Italian television platform,Italy,media industry,2003-07-31,Rupert Murdoch,Rome,,,Sky Italia (company),wikidata
+Q110565573,FX Networks,Q110565573,American mass media company owned by Disney,,entertainment,,Rupert Murdoch,,,,The Walt Disney Company,wikidata
+Q961065,NDS Group,Q961065,technology company,,,1989-01-01,Rupert Murdoch,Staines-upon-Thames,,,,wikidata
+Q60712251,PPF Holdings,Q60712251,Netherlandese holding company,Netherlands,,,,Amsterdam,,,Amalar Holding,wikidata
+Q1979720,PPF Group,Q1979720,Czech financial group,Czech Republic,,1994-12-29,Petr Kellner,Prague,45000,,PPF Holdings,wikidata
+Q312,Apple Inc.,Q312,"American multinational technology company based in Cupertino, California",United States,digital distribution,1976-04-01,Steve Wozniak,Cupertino,164000,Nasdaq,The Vanguard Group,wikidata
+Q63344709,Steering Committee of the Bilderberg Meetings,Q63344709,organisation which plans and organises annual Bilderberg Group conferences,,,,,,,,,wikidata
+Q188326,H&M,Q188326,Swedish multinational clothing-retail company,Sweden,retail,1947-10-04,Erling Persson,Stockholm,177000,Nasdaq Stockholm AB,Ramsbury Invest,wikidata
+Q18653563,Contemporary Amperex Technology Co. Limited,Q18653563,Chinese battery company,People's Republic of China,Manufacture of batteries and accumulators,2011-01-01,Robin Zeng,Ningde,83601,Shenzhen Stock Exchange,,wikidata
+Q611064,Charoen Pokphand,Q611064,Thai multinational conglomerate,Thailand,food industry,1921-01-01,,Bangkok,,Hong Kong Stock Exchange,Dhanin Chearavanont,wikidata
+Q3268422,True Corporation,Q3268422,Thai telecommunications company,Thailand,mobile phone industry,2023-03-01,Dhanin Chearavanont,Bangkok,,Stock Exchange of Thailand,,wikidata
+Q1067634,Charoen Pokphand Foods,Q1067634,company,Thailand,industrial agriculture,1978-01-01,Dhanin Chearavanont,Bangkok,,Stock Exchange of Thailand,,wikidata
+Q15304350,ThaiBev,Q15304350,Thai beverage company,Thailand,beverage industry,2003-10-29,Charoen Sirivadhanabhakdi,Bangkok,,OTC Markets Group,,wikidata
+Q77761013,Frasers Property,Q77761013,multi-national real estate and property management company,Singapore,,,,,,,,wikidata
+Q29438842,Kroenke Sports & Entertainment,Q29438842,"an American sports and entertainment holding company based in Denver, Colorado",United States,professional sport,1999-01-01,Stan Kroenke,Denver,,,Stan Kroenke,wikidata
+Q137227294,Winecup Gamble Ranch,Q137227294,large ranch in Nevada,United States,,,,,,,Stan Kroenke,wikidata
+Q20182134,LetterOne,Q20182134,Luxembourgish investment company,Luxembourg,investment,2013-01-01,Mikhail Fridman,Luxembourg,,,Mikhail Fridman,wikidata
+Q1377835,Alfa-Bank,Q1377835,European private bank headquartered in Russia,Russia,,1990-01-01,,Moscow,21036,,Mikhail Fridman,wikidata
+Q2004123,Alfa Group,Q2004123,big industrial and financial group in Russia,,,1989-01-01,German Khan,Moscow,,,,wikidata
+Q105976216,"Ningxia Baofeng Energy Group Co., Ltd.",Q105976216,"Chinese company producing and selling coal chemicals which includes tar, thiamine, and benzol",People's Republic of China,coal industry,,,,,,,wikidata
+Q766546,Udacity,Q766546,for-profit educational organization,United States,online education,2011-06-01,Sebastian Thrun,Mountain View,,,,wikidata
+Q837244,Shangri-La Hotels and Resorts,Q837244,hotel chain,People's Republic of China,hotel industry,1971-01-01,Robert Kuok,Hong Kong,,Hong Kong Stock Exchange,,wikidata
+Q43386,Perlis Plantations Bhd,Q43386,company,Malaysia,agriculture,1968-01-01,Robert Kuok,Kuala Lumpur,,Bursa Malaysia,,wikidata
+Q16530750,Q16530750,Q16530750,,Russia,,2011-01-01,Yuri Milner,Nevsky Prospect,,,,wikidata
+Q14883323,Digital Fortress LLC,Q14883323,,United States,,2013-01-01,Q149067,Buffalo,,,,wikidata
+Q1284261,Nornickel,Q1284261,Russian company,Russia,mining,1993-06-30,,Moscow,73700,London Stock Exchange,Olderfrey Holdings,wikidata
+Q4328957,ONEXIM Group,Q4328957,private investment fund,Russia,,,,,,,,wikidata
+Q689240,Richemont,Q689240,Swiss holding company,Switzerland,,1987-03-31,Johann Rupert,Bellevue,19137,Johannesburg Stock Exchange,,wikidata
+Q5760704,Hikvision,Q5760704,Chinese video surveillance equipment company,People's Republic of China,closed-circuit television,2001-11-30,Gong Hongjia,Hangzhou,42.685,Shenzhen Stock Exchange,,wikidata
+wiki_hikvision,Hikvision,wiki_hikvision,(from Wikipedia infobox),,,,,,,,,wikipedia
+Q20183163,Union Pacific Corporation,Q20183163,American railroad company,United States,transport,1969-01-30,,Omaha,46445,New York Stock Exchange,,wikidata
+Q255700,Washington Examiner,Q255700,American newspaper,United States,,,,,,,,wikidata
+Q765680,Qwest,Q765680,former telecommunication company in the United States,,telecommunications,1995-01-01,Philip Anschutz,Denver,,,Lumen Technologies,wikidata
+Q4854076,Banco Azteca,Q4854076,South American banking chain,Mexico,financial services,2002-10-26,,Mexico City,,,Ricardo Salinas Pliego,wikidata
+Q5612254,Grupo Salinas,Q5612254,Mexican corporate conglomerate,Mexico,,1906-01-01,,Monterrey,,,,wikidata
+Q1281055,TV Azteca,Q1281055,Mexican multimedia group,Mexico,television,1993-01-01,Ricardo Salinas Pliego,Mexico City,,Mexican Stock Exchange,,wikidata
+Q6093543,Italika,Q6093543,Mexican motorcycle brand,Mexico,industrial manufacturing,2004-01-01,Ricardo Salinas Pliego,Toluca de Lerdo,,,,wikidata
+Q1142753,Grupo Elektra,Q1142753,"Mexican department store conglomerate, owned by Grupo Salinas",Mexico,retail,1950-01-01,Hugo Salinas Price,Mexico City,,,,wikidata
+Q757307,Atlassian,Q757307,Australian enterprise software company,Australia,software industry,2002-01-01,Scott Farquhar,"341 George Street, Sydney",4907,Nasdaq,,wikidata
+Q11180568,Longfor Properties,Q11180568,investment holding company,,,1994-02-18,,Beijing,,Hong Kong Stock Exchange,,wikidata
+Q1799045,La Provence,Q1799045,French newspaper belonging to CMA CGM,France,,1997-01-01,,,,,Bernard Tapie,wikidata
+Q1537811,Skanska,Q1537811,Swedish multinational construction and development company,Sweden,construction,1887-01-01,,Solna Municipality,56000,Nasdaq Nordic,,wikidata
+Q662174,Securitas,Q662174,Swedish security services company,Sweden,private security company,1934-01-01,Erik Philip-Sörensen,Stockholm,,Nasdaq Stockholm AB,,wikidata

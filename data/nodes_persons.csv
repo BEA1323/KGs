@@ -1,0 +1,201 @@
+id,node_type,label,qid,net_worth_usd_m,country,citizenship,industry,sourcecompany,birth_date,gender,age,organization,title,self_made,philanthropy_score,state,city
+Bernard Arnault & family,person,Bernard Arnault & family,Q32055,211000.0,France,France,Fashion & Retail,LVMH,1949-03-05,M,74.0,LVMH Moët Hennessy Louis Vuitton,Chairman and CEO,False,,,Paris
+Elon Musk,person,Elon Musk,Q317521,180000.0,United States,United States,Automotive,"Tesla, SpaceX",1971-06-28,M,51.0,Tesla,CEO,True,1.0,Texas,Austin
+Jeff Bezos,person,Jeff Bezos,Q312556,114000.0,United States,United States,Technology,Amazon,1964-01-12,M,59.0,Amazon,Chairman and Founder,True,2.0,Washington,Medina
+Larry Ellison,person,Larry Ellison,Q92759,107000.0,United States,United States,Technology,Oracle,1944-08-17,M,78.0,Oracle,CTO and Founder,True,1.0,Hawaii,Lanai
+Warren Buffett,person,Warren Buffett,Q47213,106000.0,United States,United States,Finance & Investments,Berkshire Hathaway,1930-08-30,M,92.0,Berkshire Hathaway Inc. (Cl A),CEO,True,5.0,Nebraska,Omaha
+Bill Gates,person,Bill Gates,Q5284,104000.0,United States,United States,Technology,Microsoft,1955-10-28,M,67.0,Bill & Melinda Gates Foundation,Cochair,True,5.0,Washington,Medina
+Michael Bloomberg,person,Michael Bloomberg,Q607,94500.0,United States,United States,Media & Entertainment,Bloomberg LP,1942-02-14,M,81.0,Bloomberg,CEO,True,4.0,New York,New York
+Carlos Slim Helu & family,person,Carlos Slim Helu & family,Q170419,93000.0,Mexico,Mexico,Telecom,Telecom,1940-01-28,M,83.0,América Móvil,Honorary Chairman,True,,,Mexico City
+Mukesh Ambani,person,Mukesh Ambani,Q298547,83400.0,India,India,Diversified,Diversified,1957-04-19,M,65.0,Reliance Industries Ltd.,Founder and Chairman,False,,,Mumbai
+Steve Ballmer,person,Steve Ballmer,Q181162,80700.0,United States,United States,Technology,Microsoft,1956-03-24,M,67.0,Los Angeles Clippers,Owner,True,2.0,Washington,Hunts Point
+Francoise Bettencourt Meyers & family,person,Francoise Bettencourt Meyers & family,Q516720,80500.0,France,France,Fashion & Retail,L'Oréal,1953-07-10,F,69.0,,,False,,,Paris
+Larry Page,person,Larry Page,Q4934,79200.0,United States,United States,Technology,Google,1973-03-26,M,50.0,Alphabet,Cofounder and board member,True,1.0,California,Palo Alto
+Amancio Ortega,person,Amancio Ortega,Q29279,77300.0,Spain,Spain,Fashion & Retail,Zara,1936-03-28,M,87.0,,,True,,,La Coruna
+Sergey Brin,person,Sergey Brin,Q92764,76000.0,United States,United States,Technology,Google,1973-08-21,M,49.0,Alphabet,Cofounder and board member,True,2.0,California,Los Altos
+Zhong Shanshan,person,Zhong Shanshan,Q99312028,68000.0,China,China,Food & Beverage,"Beverages, pharmaceuticals",1954-12-01,M,68.0,,,True,,,Hangzhou
+Mark Zuckerberg,person,Mark Zuckerberg,Q36215,64400.0,United States,United States,Technology,Facebook,1984-05-14,M,38.0,Meta Platforms,Cofounder,True,3.0,California,Palo Alto
+Charles Koch & family,person,Charles Koch & family,Q1066551,59000.0,United States,United States,Diversified,Koch Industries,1935-11-01,M,87.0,"Koch Industries, Inc.",Chairman and CEO,False,2.0,Kansas,Wichita
+Julia Koch & family,person,Julia Koch & family,Q116037165,59000.0,United States,United States,Diversified,Koch Industries,1962-04-12,F,60.0,,,False,2.0,New York,New York
+Jim Walton,person,Jim Walton,Q20273945,58800.0,United States,United States,Fashion & Retail,Walmart,1948-06-07,M,74.0,"Arvest Bank Group, Inc.",Chairman and CEO,False,1.0,Arkansas,Bentonville
+Rob Walton & family,person,Rob Walton & family,Q736477,57600.0,United States,United States,Fashion & Retail,Walmart,1944-10-27,M,78.0,Walmart,Director,False,1.0,Arkansas,Bentonville
+Alice Walton,person,Alice Walton,Q289571,56700.0,United States,United States,Fashion & Retail,Walmart,1949-10-07,F,73.0,Crystal Bridges Museum of American Art,Philanthropist,False,2.0,Texas,Fort Worth
+David Thomson & family,person,David Thomson & family,,54400.0,Canada,Canada,Media & Entertainment,Media,1957-06-12,M,65.0,Thomson Reuters Corporation,Chairman,False,,,Toronto
+Michael Dell,person,Michael Dell,,50100.0,United States,United States,Technology,Dell Technologies,1965-02-23,M,58.0,Dell Inc.,Chairman and CEO,True,2.0,Texas,Austin
+Gautam Adani,person,Gautam Adani,,47200.0,India,India,Diversified,"Infrastructure, commodities",1962-06-24,M,60.0,,,True,,,Ahmedabad
+Phil Knight & family,person,Phil Knight & family,Q557305,45100.0,United States,United States,Fashion & Retail,Nike,1938-02-24,M,85.0,Nike,Chairman,True,3.0,Oregon,Hillsboro
+Zhang Yiming,person,Zhang Yiming,Q25252626,45000.0,China,China,Technology,TikTok,1984-01-01,M,39.0,ByteDance,Founder,True,,,Beijing
+Dieter Schwarz,person,Dieter Schwarz,Q130769241,42900.0,Germany,Germany,Fashion & Retail,Retail,1939-09-24,M,83.0,,,False,,,Neckarsulm
+François Pinault & family,person,François Pinault & family,Q1451167,40100.0,France,France,Fashion & Retail,Luxury goods,1936-08-21,M,86.0,,,True,,,Paris
+Klaus-Michael Kuehne,person,Klaus-Michael Kuehne,Q97739,39100.0,Switzerland,Germany,Logistics,Shipping,1937-06-02,M,85.0,,,False,,,Schindellegi
+Giovanni Ferrero,person,Giovanni Ferrero,Q3767222,38900.0,Belgium,Italy,Food & Beverage,"Nutella, chocolates",1964-09-21,M,58.0,,,False,,,Brussels
+Jacqueline Mars,person,Jacqueline Mars,,38300.0,United States,United States,Food & Beverage,"Candy, pet food",1939-10-10,F,83.0,,,False,,Virginia,The Plains
+John Mars,person,John Mars,,38300.0,United States,United States,Food & Beverage,"Candy, pet food",1935-10-15,M,87.0,,,False,,Wyoming,Jackson
+Li Ka-shing,person,Li Ka-shing,,38000.0,Hong Kong,Hong Kong,Diversified,Diversified,1928-06-13,M,94.0,CK Hutchison Holdings,Senior Advisor,True,,,
+Ma Huateng,person,Ma Huateng,,35300.0,China,China,Technology,Internet media,1971-10-29,M,51.0,Tencent,Chairman and CEO,True,,,Shenzhen
+Miriam Adelson & family,person,Miriam Adelson & family,,35000.0,United States,United States,Gambling & Casinos,Casinos,1945-10-10,F,77.0,,,False,2.0,Nevada,Las Vegas
+Ken Griffin,person,Ken Griffin,,35000.0,United States,United States,Finance & Investments,Hedge funds,1968-10-15,M,54.0,Citadel LLC,Founder & CEO,True,1.0,Florida,Miami
+Mark Mateschitz,person,Mark Mateschitz,,34700.0,Austria,Austria,Food & Beverage,Red Bull,1992-05-07,M,30.0,,,False,,,Salzburg
+Robin Zeng,person,Robin Zeng,,33400.0,China,Hong Kong,Automotive,Batteries,1969-01-01,M,54.0,,,True,,,Ningde
+Tadashi Yanai & family,person,Tadashi Yanai & family,,32600.0,Japan,Japan,Fashion & Retail,Fashion retail,1949-02-07,M,74.0,,,True,,,Tokyo
+Len Blavatnik,person,Len Blavatnik,,32100.0,United Kingdom,United States,Diversified,"Music, chemicals",1957-06-01,M,65.0,,,True,2.0,,London
+Gerard Wertheimer,person,Gerard Wertheimer,,31600.0,United States,France,Fashion & Retail,Chanel,1951-01-09,M,72.0,,,False,,New York,New York
+Alain Wertheimer,person,Alain Wertheimer,,31600.0,United States,France,Fashion & Retail,Chanel,1948-08-28,M,74.0,,,False,,New York,New York
+Gianluigi Aponte,person,Gianluigi Aponte,,31200.0,Switzerland,Switzerland,Logistics,Shipping,1940-06-27,M,82.0,,,True,,,Geneva
+Rafaela Aponte-Diamant,person,Rafaela Aponte-Diamant,,31200.0,Switzerland,Switzerland,Logistics,Shipping,1945-03-26,F,78.0,,,True,,,Geneva
+Colin Huang,person,Colin Huang,,30200.0,China,China,Technology,E-commerce,1980-02-02,M,43.0,,,True,,,Shanghai
+Reinhold Wuerth & family,person,Reinhold Wuerth & family,,29700.0,Germany,Germany,Manufacturing,Fasteners,1935-04-20,M,87.0,,,True,,,Kuenzelsau
+Lee Shau Kee,person,Lee Shau Kee,Q716047,29500.0,Hong Kong,Hong Kong,Real Estate,Real estate,1928-01-29,M,95.0,,,True,,,Hong Kong
+Jeff Yass,person,Jeff Yass,Q6175302,28500.0,United States,United States,Finance & Investments,"Trading, investments",1958-07-17,M,64.0,,,True,1.0,Pennsylvania,Haverford
+Jim Simons,person,Jim Simons,Q560847,28100.0,United States,United States,Finance & Investments,Hedge funds,1938-04-25,M,84.0,Renaissance Technologies Corp.,Founder,True,4.0,New York,East Setauket
+Stephen Schwarzman,person,Stephen Schwarzman,Q552465,27800.0,United States,United States,Finance & Investments,Investments,1947-02-14,M,76.0,Blackstone Group,Chairman and CEO,True,2.0,New York,New York
+Susanne Klatten,person,Susanne Klatten,Q289590,27400.0,Germany,Germany,Automotive,"BMW, pharmaceuticals",1962-04-28,F,60.0,,,False,,,Bad Homburg
+Gina Rinehart,person,Gina Rinehart,Q242982,27000.0,Australia,Australia,Metals & Mining,Mining,1954-02-09,F,69.0,Hancock Prospecting,Executive Chairman,False,,,Perth
+William Ding,person,William Ding,Q5278137,26700.0,China,China,Technology,Online games,1971-10-01,M,51.0,,,True,,,Hangzhou
+Germán Larrea Mota Velasco & family,person,Germán Larrea Mota Velasco & family,Q1395411,26600.0,Mexico,Mexico,Metals & Mining,Mining,1953-10-26,M,69.0,,,False,,,Mexico City
+Shiv Nadar,person,Shiv Nadar,Q3522726,25600.0,India,India,Technology,software services,1945-07-18,M,77.0,,,True,,,Delhi
+Low Tuck Kwong,person,Low Tuck Kwong,Q1659240,25500.0,Indonesia,Indonesia,Energy,Coal,1948-04-17,M,74.0,,,True,,,Jakarta
+Thomas Peterffy,person,Thomas Peterffy,Q7793127,25300.0,United States,United States,Finance & Investments,Discount brokerage,1944-09-30,M,78.0,,,True,1.0,Florida,Palm Beach
+Andrey Melnichenko & family,person,Andrey Melnichenko & family,Q502071,25200.0,United Arab Emirates,Russia,Metals & Mining,"Fertilizers, coal",1972-03-08,M,51.0,,,True,,,Ras Al Khaimah
+Stefan Quandt,person,Stefan Quandt,Q75900,24600.0,Germany,Germany,Automotive,BMW,1966-05-09,M,56.0,,,False,,,Frankfurt
+MacKenzie Scott,person,MacKenzie Scott,Q10322797,24400.0,United States,United States,Technology,Amazon,1970-04-07,F,52.0,,Philanthropist,False,5.0,Washington,Seattle
+R. Budi Hartono,person,R. Budi Hartono,Q2156645,24200.0,Indonesia,Indonesia,Finance & Investments,"Banking, tobacco",1941-01-01,M,82.0,,,False,,,Kudus
+Vladimir Potanin,person,Vladimir Potanin,Q739315,23700.0,Russia,Russia,Metals & Mining,Metals,1961-01-03,M,62.0,,,True,,,Moscow
+Jack Ma,person,Jack Ma,Q1137062,23500.0,China,China,Technology,E-commerce,1964-09-10,M,58.0,,,True,,,Hangzhou
+He Xiangjian & family,person,He Xiangjian & family,Q1515641,23400.0,China,China,Manufacturing,Home appliances,1942-08-11,M,80.0,,,True,,,Foshan
+Iris Fontbona & family,person,Iris Fontbona & family,Q19518169,23100.0,Chile,Chile,Metals & Mining,Mining,1943-01-01,F,80.0,,,False,,,Santiago
+Michael Hartono,person,Michael Hartono,Q106678612,23100.0,Indonesia,Indonesia,Manufacturing,"Banking, tobacco",1939-10-02,M,83.0,,,False,,,Kudus
+James Ratcliffe,person,James Ratcliffe,Q1440023,22900.0,United Kingdom,United Kingdom,Manufacturing,Chemicals,1953-01-01,M,70.0,,,True,,,London
+Cyrus Poonawalla,person,Cyrus Poonawalla,,22600.0,India,India,Healthcare,Vaccines,1941-05-11,M,81.0,,,False,,,Pune
+Masayoshi Son,person,Masayoshi Son,,22400.0,Japan,Japan,Telecom,"Internet, telecom",1957-08-11,M,65.0,SoftBank Group Corp.,CEO,True,,,Tokyo
+Vladimir Lisin,person,Vladimir Lisin,,22100.0,Russia,Russia,Metals & Mining,"Steel, transport",1956-05-07,M,66.0,,,True,,,Moscow
+Emmanuel Besnier,person,Emmanuel Besnier,,22000.0,France,France,Food & Beverage,Cheese,1970-09-18,M,52.0,,,False,,,Laval
+Leonid Mikhelson & family,person,Leonid Mikhelson & family,,21600.0,Russia,Russia,Energy,"Gas, chemicals",1955-08-11,M,67.0,,,True,,,Moscow
+Abigail Johnson,person,Abigail Johnson,,21600.0,United States,United States,Finance & Investments,Fidelity,1961-12-19,F,61.0,Fidelity Investments,CEO,False,1.0,Massachusetts,Milton
+Lukas Walton,person,Lukas Walton,,21200.0,United States,United States,Fashion & Retail,Walmart,1986-09-19,M,36.0,,,False,1.0,Illinois,Chicago
+Wang Wei,person,Wang Wei,,21200.0,China,China,Service,Package delivery,1970-10-01,M,52.0,,,True,,,Shenzhen
+Jensen Huang,person,Jensen Huang,,21100.0,United States,United States,Technology,Semiconductors,1963-02-17,M,60.0,Nvidia,CEO & President,True,1.0,California,Los Altos
+Leonard Lauder,person,Leonard Lauder,,21000.0,United States,United States,Fashion & Retail,Estee Lauder,1933-03-19,M,90.0,The Estée Lauder Companies,Chairman Emeritus,False,3.0,New York,New York
+Takemitsu Takizaki,person,Takemitsu Takizaki,,21000.0,Japan,Japan,Manufacturing,Sensors,1945-06-10,M,77.0,,,True,,,Osaka
+Alexey Mordashov & family,person,Alexey Mordashov & family,,20900.0,Russia,Russia,Metals & Mining,"Steel, investments",1965-09-26,M,57.0,,,True,,,Moscow
+Vagit Alekperov,person,Vagit Alekperov,,20500.0,Russia,Russia,Energy,Oil,1950-09-01,M,72.0,,,True,,,Moscow
+"Thomas Frist, Jr. & family",person,"Thomas Frist, Jr. & family",,20200.0,United States,United States,Healthcare,Hospitals,1938-08-12,M,84.0,,,True,1.0,Tennessee,Nashville
+Andrew Forrest,person,Andrew Forrest,,19600.0,Australia,Australia,Metals & Mining,Mining,1961-11-18,M,61.0,,,True,,,Perth
+Ray Dalio,person,Ray Dalio,,19100.0,United States,United States,Finance & Investments,Hedge funds,1949-08-08,M,73.0,Bridgewater Associates,Founder & Co-Chief Investment Officer,True,3.0,Connecticut,Greenwich
+Wang Wenyin,person,Wang Wenyin,,19000.0,China,China,Metals & Mining,"Mining, copper products",1968-03-01,M,55.0,,,True,,,Shenzhen
+Eric Li,person,Eric Li,,19000.0,China,China,Automotive,Automobiles,1963-06-01,M,59.0,,,True,,,Hangzhou
+Eyal Ofer,person,Eyal Ofer,,18900.0,Monaco,Israel,Diversified,"Real estate, shipping",1950-06-02,M,72.0,,,False,,,Monte Carlo
+Qin Yinglin,person,Qin Yinglin,,18900.0,China,China,Food & Beverage,Pig breeding,1965-04-17,M,57.0,,,True,,,Nanyang
+Wang Chuanfu,person,Wang Chuanfu,Q716030,18700.0,China,China,Automotive,"Batteries, automobiles",1966-02-15,M,57.0,,,True,,,Shenzhen
+Harold Hamm & family,person,Harold Hamm & family,Q1585842,18500.0,United States,United States,Energy,Oil & gas,1945-12-11,M,77.0,Continental Resources Inc. ,Chairman and CEO,True,1.0,Oklahoma,Oklahoma City
+David Tepper,person,David Tepper,Q459538,18500.0,United States,United States,Finance & Investments,Hedge funds,1957-09-11,M,65.0,Appaloosa Management,President and Founder,True,2.0,Florida,Palm Beach
+Gennady Timchenko,person,Gennady Timchenko,Q1502398,18500.0,Russia,Russia,Energy,"Oil, gas",1952-11-09,M,70.0,,,True,,,Moscow
+Daniel Gilbert,person,Daniel Gilbert,Q58496258,18000.0,United States,United States,Finance & Investments,Quicken Loans,1962-01-17,M,61.0,,,True,1.0,Michigan,Franklin
+Lakshmi Mittal,person,Lakshmi Mittal,Q191311,17700.0,United Kingdom,India,Metals & Mining,Steel,1950-06-15,M,72.0,ArcelorMittal (ADR),Chairman and CEO,False,,,London
+Savitri Jindal & family,person,Savitri Jindal & family,Q541662,17500.0,India,India,Metals & Mining,Steel,1950-03-20,F,73.0,,,False,,,Hisar
+Steve Cohen,person,Steve Cohen,Q512330,17500.0,United States,United States,Finance & Investments,Hedge funds,1956-06-11,M,66.0,Point72 Asset Management,Founder,True,3.0,Connecticut,Greenwich
+Carl Icahn,person,Carl Icahn,Q981479,17500.0,United States,United States,Finance & Investments,Investments,1936-02-16,M,87.0,Icahn Capital Management,Founder,True,2.0,Florida,Indian Creek
+Donald Bren,person,Donald Bren,Q554822,17400.0,United States,United States,Real Estate,Real estate,1932-05-11,M,90.0,Irvine Company,Chairman,True,4.0,California,Newport Beach
+"John Menard, Jr.",person,"John Menard, Jr.",Q6248460,17400.0,United States,United States,Fashion & Retail,Home improvement stores,1940-01-22,M,83.0,"Menard, Inc.",Founder,True,1.0,Wisconsin,Eau Claire
+Rupert Murdoch & family,person,Rupert Murdoch & family,Q53944,17100.0,United States,United States,Media & Entertainment,"Newspapers, TV network",1931-03-11,M,92.0,News Corp Class A,Chairman and CEO,False,1.0,New York,New York
+Vicky Safra & family,person,Vicky Safra & family,Q105816537,16700.0,Switzerland,Brazil,Finance & Investments,Banking,1953-01-01,F,70.0,,,False,,,Crans-Montana
+Renata Kellnerova & family,person,Renata Kellnerova & family,Q19602629,16500.0,Czech Republic,Czech Republic,Finance & Investments,"Finance, telecommunications",1967-07-04,F,55.0,,,False,,,Prague
+"Theo Albrecht, Jr. & family",person,"Theo Albrecht, Jr. & family",Q18704846,16500.0,Germany,Germany,Fashion & Retail,"Aldi, Trader Joe's",1951-01-01,M,72.0,,,False,,,Mulheim an der Ruhr
+Li Xiting,person,Li Xiting,Q11979011,16300.0,China,Singapore,Healthcare,medical devices,1951-01-01,M,72.0,,,True,,,Shenzhen
+Eric Schmidt,person,Eric Schmidt,Q92747,16200.0,United States,United States,Technology,Google,1955-04-27,M,67.0,,,True,2.0,California,Atherton
+Stefan Persson,person,Stefan Persson,Q732202,16200.0,Sweden,Sweden,Fashion & Retail,H&M,1947-10-04,M,75.0,Hennes & Mauritz Unsponsored ADR,Chairman,False,,,Stockholm
+Michael Platt,person,Michael Platt,Q131765850,16000.0,Switzerland,United Kingdom,Finance & Investments,Hedge funds,1968-03-18,M,55.0,BlueCrest Capital Management,Founder ,True,,,Geneva
+Pang Kang,person,Pang Kang,Q19893905,15900.0,China,China,Food & Beverage,Soy sauce,1956-01-19,M,67.0,,,True,,,Foshan
+Karl Albrecht Jr. & family,person,Karl Albrecht Jr. & family,,15800.0,Germany,Germany,Fashion & Retail,Supermarkets,,M,,,,False,,,
+Beate Heister,person,Beate Heister,,15800.0,,Germany,Fashion & Retail,Supermarkets,,F,,,,False,,,
+Jorge Paulo Lemann & family,person,Jorge Paulo Lemann & family,,15800.0,Switzerland,Brazil,Food & Beverage,Beer,1939-08-26,M,83.0,,"Investor, Philanthropist",True,,,Zurich
+Peter Woo,person,Peter Woo,,15800.0,Hong Kong,Hong Kong,Real Estate,Real estate,1946-09-05,M,76.0,,,False,,,Hong Kong
+Dilip Shanghvi,person,Dilip Shanghvi,,15600.0,India,India,Healthcare,Pharmaceuticals,1955-10-01,M,67.0,,,True,,,Mumbai
+Robert Pera,person,Robert Pera,,15500.0,United States,United States,Technology,Wireless networking,1978-03-10,M,45.0,Ubiquiti,Chief Executive Officer,True,1.0,California,San Jose
+Radhakishan Damani,person,Radhakishan Damani,,15300.0,India,India,Fashion & Retail,"Retail, investments",1955-01-01,M,68.0,,,True,,,Mumbai
+Huang Shilin,person,Huang Shilin,Q111914923,15200.0,China,China,Automotive,Batteries,1967-01-01,M,56.0,,,True,,,Ningde
+Dhanin Chearavanont,person,Dhanin Chearavanont,Q731705,14900.0,Thailand,Thailand,Diversified,Diversified,1939-04-19,M,83.0,,,False,,,Bangkok
+David Green & family,person,David Green & family,Q5234347,14900.0,United States,United States,Fashion & Retail,Retail,1941-11-13,M,81.0,Hobby Lobby,CEO,True,2.0,Oklahoma,Oklahoma City
+Charoen Sirivadhanabhakdi,person,Charoen Sirivadhanabhakdi,Q6658006,14800.0,Thailand,Thailand,Food & Beverage,"Alcohol, real estate",1944-05-02,M,78.0,,,True,,,Bangkok
+Charlene de Carvalho-Heineken & family,person,Charlene de Carvalho-Heineken & family,,14700.0,United Kingdom,Netherlands,Food & Beverage,Heineken,1954-06-30,F,68.0,,,False,,,London
+Xu Hang,person,Xu Hang,,14600.0,China,Hong Kong,Healthcare,Medical devices,1962-05-22,M,60.0,,,True,,,Shenzhen
+Wei Jianjun & family,person,Wei Jianjun & family,,14500.0,China,China,Automotive,Automobiles,1964-03-01,M,59.0,,,True,,,Baoding
+Alisher Usmanov,person,Alisher Usmanov,,14400.0,Uzbekistan,Russia,Metals & Mining,"Steel, telecom, investments",1953-09-09,M,69.0,Metalloinvest,Founder,True,,,Tashkent
+Goh Cheng Liang,person,Goh Cheng Liang,,14300.0,Singapore,Singapore,Manufacturing,Paints,1927-06-27,M,95.0,,,True,,,Singapore
+Kumar Birla,person,Kumar Birla,,14200.0,India,India,Diversified,Commodities,1967-06-14,M,55.0,,,False,,,Mumbai
+Aliko Dangote,person,Aliko Dangote,,14200.0,Nigeria,Nigeria,Manufacturing,"Cement, sugar",1957-04-10,M,65.0,Dangote Group,CEO,True,,,Lagos
+Kwong Siu-hing,person,Kwong Siu-hing,,14100.0,Hong Kong,Hong Kong,Real Estate,Real estate,1929-12-02,F,93.0,,,False,,,Hong Kong
+Idan Ofer,person,Idan Ofer,,14000.0,United Kingdom,Israel,Diversified,Shipping,1955-10-02,M,67.0,,,False,,,London
+Chen Bang,person,Chen Bang,,13900.0,China,China,Healthcare,Hospitals,1965-09-01,M,57.0,,,True,,,Changsha
+Lui Che Woo,person,Lui Che Woo,,13900.0,Hong Kong,Hong Kong,Gambling & Casinos,Casinos/hotels,1929-04-01,M,94.0,,,True,,,Hong Kong
+John Fredriksen,person,John Fredriksen,,13700.0,United Kingdom,Cyprus,Logistics,Shipping,1945-02-01,M,78.0,,Investor,True,,,London
+Diane Hendricks,person,Diane Hendricks,,13700.0,United States,United States,Construction & Engineering,Building supplies,1947-03-02,F,76.0,ABC Supply,Cofounder,True,1.0,Wisconsin,Afton
+Jan Koum,person,Jan Koum,,13700.0,United States,United States,Technology,WhatsApp,1976-02-24,M,47.0,WhatsApp Inc.,"CEO, cofounder",True,2.0,California,Atherton
+Jerry Jones,person,Jerry Jones,,13300.0,United States,United States,Sports,Dallas Cowboys,1942-10-13,M,80.0,Dallas Cowboys,President and General Manager,True,1.0,Texas,Dallas
+George Kaiser,person,George Kaiser,,13300.0,United States,United States,Energy,"Oil & gas, banking",1942-07-29,M,80.0,BOK Financial Corp.,Chairman,False,4.0,Oklahoma,Tulsa
+Joseph Lau,person,Joseph Lau,,13300.0,Hong Kong,Hong Kong,Real Estate,Real estate,1951-07-21,M,71.0,,,True,,,Hong Kong
+Lu Xiangyang,person,Lu Xiangyang,,13200.0,China,China,Automotive,"Automobiles, batteries",1962-12-28,M,60.0,,,True,,,Guangzhou
+Harry Triguboff,person,Harry Triguboff,,13100.0,Australia,Australia,Real Estate,Real estate,1933-03-03,M,90.0,,,True,,,Sydney
+Uday Kotak,person,Uday Kotak,,12900.0,India,India,Finance & Investments,Banking,1959-03-15,M,64.0,,,True,,,Mumbai
+Stanley Kroenke,person,Stanley Kroenke,Q945207,12900.0,United States,United States,Sports,"Sports, real estate",1947-07-29,M,75.0,,,True,,Texas,Electra
+Mikhail Fridman,person,Mikhail Fridman,Q732142,12600.0,United Kingdom,Russia,Energy,"Oil, banking, telecom",1964-04-21,M,58.0,,,True,,,London
+Sarath Ratanavadi,person,Sarath Ratanavadi,Q106977260,12300.0,Thailand,Thailand,Energy,Energy,1965-07-12,M,57.0,,,True,,,Bangkok
+Dang Yanbao,person,Dang Yanbao,Q111649065,12200.0,China,China,Metals & Mining,Coal,1973-02-01,M,50.0,,,True,,,Yinchuan
+Jiang Rensheng & family,person,Jiang Rensheng & family,Q108561860,12200.0,China,China,Healthcare,Vaccines,1953-10-08,M,69.0,,,True,,,Chongqing
+Shahid Khan,person,Shahid Khan,Q40960510,12100.0,United States,United States,Automotive,Auto parts,1950-07-18,M,72.0,,,True,1.0,Florida,Naples
+Laurene Powell Jobs & family,person,Laurene Powell Jobs & family,Q3133593,12000.0,United States,United States,Technology,"Apple, Disney",1963-11-06,F,59.0,Emerson Collective,"Investor, Philanthropist",False,1.0,California,Palo Alto
+Robert Kuok,person,Robert Kuok,Q2121595,11800.0,Hong Kong,Malaysia,Diversified,"Palm oil, shipping, property",1923-10-06,M,99.0,,,True,,,Hong Kong
+Stephen Ross,person,Stephen Ross,Q531857,11600.0,United States,United States,Real Estate,Real estate,1940-05-10,M,82.0,,,True,2.0,New York,New York
+Pavel Durov,person,Pavel Durov,Q149067,11500.0,United Arab Emirates,United Arab Emirates,Technology,Messaging app,1984-10-10,M,38.0,,,True,,,Dubai
+Andreas Struengmann & family,person,Andreas Struengmann & family,Q4755637,11500.0,Germany,Germany,Healthcare,Pharmaceuticals,1950-02-16,M,73.0,,,True,,,Tegernsee
+Thomas Struengmann & family,person,Thomas Struengmann & family,,11500.0,Germany,Germany,Healthcare,Pharmaceuticals,1950-02-16,M,73.0,,,True,,,Tegernsee
+Liu Hanyuan,person,Liu Hanyuan,,11400.0,China,China,Food & Beverage,Agribusiness,1964-01-01,M,59.0,,,True,,,Chengdu
+Michael Rubin,person,Michael Rubin,,11400.0,United States,United States,Fashion & Retail,Online retail,1972-07-21,M,50.0,Kynetic,CEO,True,1.0,Pennsylvania,Bryn Mawr
+Israel Englander,person,Israel Englander,,11300.0,United States,United States,Finance & Investments,Hedge funds,1948-09-30,M,74.0,"Millennium Management, L.L.C.",Founder,True,1.0,New York,New York
+Viatcheslav Kantor,person,Viatcheslav Kantor,Q4212677,11300.0,Israel,Russia,Manufacturing,"Fertilizer, real estate",1953-09-08,M,69.0,,,True,,,Herzliya
+Anthony Pratt,person,Anthony Pratt,Q115558766,11300.0,Australia,Australia,Manufacturing,Manufacturing,1960-04-11,M,62.0,,,False,,,Melbourne
+Mikhail Prokhorov,person,Mikhail Prokhorov,Q233581,11300.0,Switzerland,Russia,Finance & Investments,Investments,1965-05-03,M,57.0,,,True,,,Frauenfeld
+Johann Rupert & family,person,Johann Rupert & family,Q6216224,11100.0,South Africa,South Africa,Fashion & Retail,Luxury goods,1950-06-01,M,72.0,,,False,,,Cape Town
+Giorgio Armani,person,Giorgio Armani,Q157054,11100.0,Italy,Italy,Fashion & Retail,Luxury goods,1934-07-11,M,88.0,,,True,,,Milan
+Gong Hongjia & family,person,Gong Hongjia & family,Q18811132,11000.0,Hong Kong,Hong Kong,Finance & Investments,Video surveillance,1965-01-01,M,58.0,,,True,,,Hong Kong
+Zhang Zhidong,person,Zhang Zhidong,Q197344,11000.0,China,China,Technology,Internet media,1972-01-01,M,51.0,,,True,,,Shenzhen
+Philip Anschutz,person,Philip Anschutz,Q1133456,10900.0,United States,United States,Finance & Investments,"Energy, sports, entertainment",1939-12-28,M,83.0,,,False,3.0,Colorado,Denver
+Judy Love & family,person,Judy Love & family,Q64520830,10900.0,United States,United States,Fashion & Retail,Gas stations,1937-06-17,F,85.0,Love's Travel Stops and Country Stores,Chairman and CEO,True,1.0,Oklahoma,Oklahoma City
+Ricardo Salinas Pliego & family,person,Ricardo Salinas Pliego & family,Q664097,10900.0,Mexico,Mexico,Fashion & Retail,"Retail, media",1955-10-19,M,67.0,,,False,,,Mexico City
+Donald Newhouse,person,Donald Newhouse,Q3036070,10700.0,United States,United States,Media & Entertainment,Media,1929-08-05,M,93.0,,,False,2.0,New York,New York
+Robert Kraft,person,Robert Kraft,Q104254,10600.0,United States,United States,Sports,"Manufacturing, New England Patriots",1941-06-05,M,81.0,The Kraft Group,Chairman & CEO,True,3.0,Massachusetts,Brookline
+Marcel Herrmann Telles & family,person,Marcel Herrmann Telles & family,Q1893048,10600.0,Brazil,Brazil,Food & Beverage,Beer,1950-01-01,M,73.0,,,True,,,Sao Paulo
+Sky Xu,person,Sky Xu,,10500.0,China,China,Fashion & Retail,E-commerce,1984-01-01,M,39.0,,,True,,,Guangzhou
+Changpeng Zhao,person,Changpeng Zhao,,10500.0,United Arab Emirates,Canada,Finance & Investments,Cryptocurrency exchange,1977-09-10,M,45.0,,,True,,,Dubai
+Suleiman Kerimov & family,person,Suleiman Kerimov & family,,10500.0,Russia,Russia,Finance & Investments,Gold,1966-03-12,M,57.0,,,True,,,Moscow
+Andrew Beal,person,Andrew Beal,,10300.0,United States,United States,Finance & Investments,"Banks, real estate",1952-11-29,M,70.0,,,True,1.0,Texas,Dallas
+Christy Walton,person,Christy Walton,,10200.0,United States,United States,Fashion & Retail,Walmart,1949-02-08,F,74.0,,,False,1.0,Wyoming,Jackson
+Eduardo Saverin,person,Eduardo Saverin,,10200.0,Singapore,Brazil,Technology,Facebook,1982-03-19,M,41.0,Meta Platforms,Investor,True,,,Singapore
+Viktor Rashnikov,person,Viktor Rashnikov,,10200.0,Russia,Russia,Manufacturing,Steel,1948-10-13,M,74.0,,,True,,,Magnitogorsk
+Georg Schaeffler,person,Georg Schaeffler,,10200.0,Germany,Germany,Automotive,Auto parts,1964-10-19,M,58.0,,,False,,,Herzogenaurach
+David Duffield,person,David Duffield,,10200.0,United States,United States,Technology,Business software,1940-09-21,M,82.0,Workday,Chairman and Cofounder,True,3.0,Nevada,Incline Village
+Carl Cook,person,Carl Cook,Q112576626,10200.0,United States,United States,Healthcare,Medical devices,1962-08-19,M,60.0,,,False,,Indiana,Bloomington
+Mike Cannon-Brookes,person,Mike Cannon-Brookes,Q23939846,10200.0,Australia,Australia,Technology,Software,1979-11-17,M,43.0,,,True,,,Sydney
+Jeffery Hildebrand,person,Jeffery Hildebrand,Q6176049,10200.0,United States,United States,Energy,Oil,1959-03-05,M,64.0,,,True,2.0,Texas,Houston
+Scott Farquhar,person,Scott Farquhar,Q23939847,10100.0,Australia,Australia,Technology,Software,1979-12-17,M,43.0,,,True,,,Sydney
+Quek Leng Chan,person,Quek Leng Chan,Q2122664,10100.0,Malaysia,Malaysia,Diversified,"Banking, property",1941-08-12,M,81.0,,,False,,,Kuala Lumpur
+Wu Yajun,person,Wu Yajun,Q2594678,10100.0,China,China,Real Estate,Real estate,1964-01-01,F,59.0,,,True,,,Beijing
+Autry Stephens,person,Autry Stephens,Q124537944,10000.0,United States,United States,Energy,Oil,1938-03-08,M,85.0,,,True,,Texas,Midland
+Liu Yongxing,person,Liu Yongxing,Q1719548,9900.0,China,China,Service,Diversified,1948-06-01,M,74.0,East Hope Group,Chairman,True,,,Shanghai
+Tanya Saadé Zeenny,person,Tanya Saadé Zeenny,Q126720250,9800.0,France,France,Logistics,Shipping,1968-02-01,F,55.0,,,False,,,Marseille
+Rodolphe Saadé,person,Rodolphe Saadé,Q3438372,9800.0,France,France,Logistics,Shipping,1970-03-03,M,53.0,CMA CGM,Chairman and CEO,False,,,Marseille
+Melker Schorling & family,person,Melker Schorling & family,Q1919467,9800.0,Sweden,Sweden,Finance & Investments,Investments,1947-05-15,M,75.0,,,True,,,Stockholm
+Nicolas Puech,person,Nicolas Puech,Q18745021,9800.0,Switzerland,France,Fashion & Retail,Hermes,1943-01-29,M,80.0,,,False,,,Martigny
+Vinod Adani,person,Vinod Adani,Q103991895,9800.0,United Arab Emirates,Cyprus,Diversified,"Infrastructure, commodities",1949-01-10,M,74.0,,,True,,,Dubai
+"Jacques Saadé, Jr.",person,"Jacques Saadé, Jr.",,9800.0,France,France,Logistics,Shipping,1971-08-10,M,51.0,,,False,,,Marseille
+Andrei Guryev & family,person,Andrei Guryev & family,,9700.0,Russia,Russia,Manufacturing,Fertilizers,1960-03-24,M,63.0,,,True,,,Moscow
+Michael Kim,person,Michael Kim,Q57418688,9700.0,South Korea,United States,Finance & Investments,Private equity,1963-10-01,M,59.0,MBK Partners,,True,1.0,,Seoul
+Lei Jun,person,Lei Jun,,9700.0,China,China,Technology,Smartphones,1969-12-16,M,53.0,Xiaomi,Founder and CEO,True,,,Beijing
+Friedhelm Loh,person,Friedhelm Loh,,9700.0,Germany,Germany,Manufacturing,Manufacturing,1946-08-15,M,76.0,,,False,,,Haiger
+Sun Piaoyang,person,Sun Piaoyang,,9700.0,China,China,Healthcare,Pharmaceuticals,1958-09-01,M,64.0,,,True,,,Lianyungang
+Victoria Mars,person,Victoria Mars,,9600.0,United States,United States,Food & Beverage,"Candy, pet food",1956-12-15,F,66.0,,,False,,Pennsylvania,Philadelphia
+Valerie Mars,person,Valerie Mars,,9600.0,United States,United States,Food & Beverage,"Candy, pet food",1959-01-26,F,64.0,,,False,,New York,New York
+Pamela Mars,person,Pamela Mars,,9600.0,United States,United States,Food & Beverage,"Candy, pet food",1960-08-01,F,62.0,,,False,,Virginia,Alexandria
+Marijke Mars,person,Marijke Mars,,9600.0,United States,United States,Food & Beverage,"Candy, pet food",1964-07-28,F,58.0,,,False,,California,Los Angeles
+Jin Baofang,person,Jin Baofang,,9600.0,China,China,Energy,Solar panels,1952-09-01,M,70.0,,,True,,,Xingtai
+Rick Cohen & family,person,Rick Cohen & family,,9600.0,United States,United States,Technology,Warehouse automation,1952-07-25,M,70.0,C&S Wholesale Grocers,Entrepreneur,False,,New Hampshire,Keene

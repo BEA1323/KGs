@@ -1,0 +1,699 @@
+owner_qid,owner_label,owner_type,owned_qid,owned_label,owned_type,percentage,percentage_raw,wikidata_source
+Q386442,Fox Networks Group,Company,Q247498,Fox,Company,,,P1830
+Q13977,Bloomberg L.P.,Company,Q13975,Bloomberg Television,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q2014847,BabyTV,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q2273453,STAR World,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q1189112,Nat Geo Music,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q306585,Channel V,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q715030,STAR Chinese Channel,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q715035,STAR Chinese Movies,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q715045,Star Movies,Company,,,P1830
+Q13977,Bloomberg L.P.,Company,Q875078,731 Lexington Avenue,Company,,,P1830
+Q13977,Bloomberg L.P.,Company,Q4928189,Bloomberg Law,Company,,,P1830
+Q13977,Bloomberg L.P.,Company,Q4998403,Bloomberg Industry Group,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5427397,FX,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5427403,FX Australia,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5427400,Star Comedy,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5476545,Fox,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5476558,Star Channel,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5476561,Fox,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5476678,Fox Crime Asia,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5476691,Fox Family Movies,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5476721,Nat Geo/Fox HD,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5476806,FX Life,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q2377451,Star Channel,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q2679822,FX,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q3244518,Fox,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q3336878,National Geographic,Company,,,P1830
+Q13977,Bloomberg L.P.,Company,Q3564619,WBBR,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q3737417,FX,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q3749166,Fox Life,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q4710305,NOW,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5476819,Fox Movies,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5476840,Fox Movies Premium,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q5476940,Fox Sports Brasil,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q6972876,National Geographic Channel,Company,,,P1830
+Q13977,Bloomberg L.P.,Company,Q7953259,WNBP,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q9035455,Star Premium,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q10388504,Utilísima,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q11199711,Fox Sports Japan,Company,,,P1830
+Q13977,Bloomberg L.P.,Company,Q14270642,Bloomberg News,Company,,,P1830
+Q7311028,Reliance Retail,Company,Q124434213,Netmeds,Company,,,P1830
+Q2608329,,Company,Q125181634,Chengxin Lithium Group,Company,5.0,5,P1830
+Q13977,Bloomberg L.P.,Company,Q15524972,Bloomberg TV Indonesia Jakarta,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q15730334,Fox,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q17265718,Fox,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q17994474,FOX Life,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q17994472,Template:Fhwuicon,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q19844314,Star Cinema,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q19844315,Star Classics,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q19844313,Star Comedy,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q19844341,Star Fun,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q19844347,Star Series,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q19945981,Fox Africa,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q22079560,YourTV,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q23037283,Fox Sports Colombia,Company,,,P1830
+Q13977,Bloomberg L.P.,Company,Q25245121,Bloomberg Radio,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q25352517,FX,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q37672192,ESPN Premium Argentina,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q43774968,Fox Sports Peru,Company,,,P1830
+Q13977,Bloomberg L.P.,Company,Q46996829,Bloomberg London,Company,,,P1830
+Q2608329,,Company,Q96405817,SkyRail Bahia,Company,,,P1830
+Q13977,Bloomberg L.P.,Company,Q112610835,Bloomberg.com,Company,,,P1830
+Q386442,Fox Networks Group,Company,Q19844342,,Company,,,P1830
+Q32049814,Telegram FZ-LLC,Company,Q15616276,,Company,,,P1830
+Q2283,Microsoft,Company,Q2300682,Cambria,Company,,,P1830
+Q95,Google,Company,Q2327932,Google Moon,Company,,,P1830
+Q95,Google,Company,Q2334242,Google Pay Send,Company,,,P1830
+Q95,Google,Company,Q2452519,Google Friend Connect,Company,,,P1830
+Q95,Google,Company,Q356,Google+,Company,,,P1830
+Q2283,Microsoft,Company,Q131910,Viva Engage,Company,,,P1830
+Q95,Google,Company,Q135622,Google Translate,Company,,,P1830
+Q95,Google,Company,Q164203,VirusTotal,Company,,,P1830
+Q2283,Microsoft,Company,Q73801,Xbox Game Studios,Company,,,P1830
+Q95,Google,Company,Q79564,Google Now,Company,,,P1830
+Q2283,Microsoft,Company,Q130729,Turn 10 Studios,Company,,,P1830
+Q2283,Microsoft,Company,Q364,GitHub,Company,,,P1830
+Q95,Google,Company,Q3773423,Google Public Data Explorer,Company,,,P1830
+Q2283,Microsoft,Company,Q3835206,Live Search Academic,Company,,,P1830
+Q2283,Microsoft,Company,Q3835210,Live Search Books,Company,,,P1830
+Q2283,Microsoft,Company,Q3857021,Microsoft Pinpoint,Company,,,P1830
+Q95,Google,Company,Q4039596,google.by,Company,,,P1830
+Q2283,Microsoft,Company,Q20712437,Microsoft Garage,Company,,,P1830
+Q2283,Microsoft,Company,Q21490961,Microsoft Translator,Company,,,P1830
+Q95,Google,Company,Q51712,Google Voice,Company,,,P1830
+Q95,Google,Company,Q58508,meebo,Company,,,P1830
+Q2283,Microsoft,Company,Q4044236,Microsoft Popfly,Company,,,P1830
+Q2283,Microsoft,Company,Q4048220,Revolution Analytics,Company,,,P1830
+Q95,Google,Company,Q4605228,Google Cloud Storage,Company,,,P1830
+Q2283,Microsoft,Company,Q4673224,Aces Studio,Company,,,P1830
+Q95,Google,Company,Q4759462,Android sculptures,Company,,,P1830
+Q95,Google,Company,Q4860420,Barely Political,Company,,,P1830
+Q95,Google,Company,Q4904867,BigQuery,Company,,,P1830
+Q2283,Microsoft,Company,Q4914134,Bing Health,Company,,,P1830
+Q2283,Microsoft,Company,Q4914149,MSN Travel,Company,,,P1830
+Q2283,Microsoft,Company,Q4914152,Bing Videos,Company,,,P1830
+Q2283,Microsoft,Company,Q4922077,The Coalition,Company,,,P1830
+Q2283,Microsoft,Company,Q2499854,Office Online,Company,,,P1830
+Q2283,Microsoft,Company,Q2547997,Windows Live Call,Company,,,P1830
+Q95,Google,Company,Q2605933,Google Hacking Database,Company,,,P1830
+Q2283,Microsoft,Company,Q2611367,Windows Live Web Messenger,Company,,,P1830
+Q95,Google,Company,Q2673730,GOOG-411,Company,,,P1830
+Q95,Google,Company,Q2736257,Google Voice Search,Company,,,P1830
+Q95,Google,Company,Q2737191,Google Mars,Company,,,P1830
+Q95,Google,Company,Q3235742,Google Patents,Company,,,P1830
+Q95,Google,Company,Q3238742,Google Bookmarks,Company,,,P1830
+Q95,Google,Company,Q3306902,Google Blog Search,Company,,,P1830
+Q2283,Microsoft,Company,Q3400976,Microsoft PowerToys,Company,,,P1830
+Q95,Google,Company,Q3630287,Google Image Labeler,Company,,,P1830
+Q95,Google,Company,Q3631285,Aardvark,Company,,,P1830
+Q95,Google,Company,Q207656,Apache Wave,Company,,,P1830
+Q95,Google,Company,Q213602,Google Street View,Company,,,P1830
+Q2283,Microsoft,Company,Q213660,LinkedIn,Company,,,P1830
+Q95,Google,Company,Q305910,iGoogle,Company,,,P1830
+Q95,Google,Company,Q306623,elgooG,Company,,,P1830
+Q95,Google,Company,Q9366,Google Search,Company,,,P1830
+Q95,Google,Company,Q6994244,Neotonic Software,Company,,,P1830
+Q95,Google,Company,Q7333756,RightsFlow,Company,,,P1830
+Q2283,Microsoft,Company,Q7663628,System Center Advisor,Company,,,P1830
+Q95,Google,Company,Q7948665,WDYL,Company,,,P1830
+Q2283,Microsoft,Company,Q8043371,Launchworks,Company,,,P1830
+Q2283,Microsoft,Company,Q9303048,Microsoft Vine,Company,,,P1830
+Q95,Google,Company,Q10847349,Google URL Shortener,Company,,,P1830
+Q2283,Microsoft,Company,Q219136,Outlook.com,Company,,,P1830
+Q95,Google,Company,Q219885,Google Videos,Company,,,P1830
+Q95,Google,Company,Q42274,Google Earth,Company,,,P1830
+Q95,Google,Company,Q623456,Google Sites,Company,,,P1830
+Q2283,Microsoft,Company,Q641542,Microsoft account,Company,,,P1830
+Q95,Google,Company,Q166561,Google Fiber,Company,,,P1830
+Q95,Google,Company,Q170438,111 Eighth Avenue,Company,,,P1830
+Q95,Google,Company,Q171186,Blogger,Company,,,P1830
+Q95,Google,Company,Q328216,Google Search Console,Company,,,P1830
+Q2283,Microsoft,Company,Q332268,Ciao,Company,,,P1830
+Q95,Google,Company,Q369089,Google Arts & Culture,Company,,,P1830
+Q95,Google,Company,Q17385422,Google Domains,Company,,,P1830
+Q2283,Microsoft,Company,Q18199129,Sway,Company,,,P1830
+Q95,Google,Company,Q18275458,Google Directory,Company,,,P1830
+Q95,Google,Company,Q18357313,Inbox by Gmail,Company,,,P1830
+Q2283,Microsoft,Company,Q192845,MSN,Company,,,P1830
+Q95,Google,Company,Q206033,Google Books,Company,,,P1830
+Q2283,Microsoft,Company,Q5072376,Channel 9,Company,,,P1830
+Q95,Google,Company,Q5090112,Chelsea Market,Company,,,P1830
+Q2283,Microsoft,Company,Q5287259,docs.com,Company,,,P1830
+Q2283,Microsoft,Company,Q5582926,Good Science Studio,Company,,,P1830
+Q95,Google,Company,Q5583801,Google Workspace Marketplace,Company,,,P1830
+Q95,Google,Company,Q5583816,Google Chrome extension,Company,,,P1830
+Q95,Google,Company,Q5583830,Google Dictionary,Company,,,P1830
+Q2283,Microsoft,Company,Q182496,Microsoft Bing,Company,,,P1830
+Q95,Google,Company,Q648625,Google Knowledge Graph,Company,,,P1830
+Q2283,Microsoft,Company,Q658148,Hotmail Calendar,Company,,,P1830
+Q95,Google,Company,Q664672,Google Code Search,Company,,,P1830
+Q95,Google,Company,Q371060,Google Reader,Company,,,P1830
+Q95,Google,Company,Q431241,Google Labs,Company,,,P1830
+Q95,Google,Company,Q1012004,Google Public DNS,Company,,,P1830
+Q95,Google,Company,Q1047941,Picasa Web Albums,Company,,,P1830
+Q2283,Microsoft,Company,Q1062711,Games for Windows,Company,,,P1830
+Q2283,Microsoft,Company,Q1065154,Microsoft Academic Search,Company,,,P1830
+Q95,Google,Company,Q1122325,Gears,Company,,,P1830
+Q95,Google,Company,Q21614062,Google Fi,Company,,,P1830
+Q95,Google,Company,Q22906681,BebaPay,Company,,,P1830
+Q2283,Microsoft,Company,Q24063850,.NET My Services,Company,,,P1830
+Q95,Google,Company,Q25422520,Google Nearline,Company,,,P1830
+Q95,Google,Company,Q28000367,Lift Labs,Company,,,P1830
+Q2283,Microsoft,Company,Q28136779,Microsoft Academic,Company,,,P1830
+Q2283,Microsoft,Company,Q31327320,Microsoft s.r.o.,Company,,,P1830
+Q95,Google,Company,Q41750199,Google Italy,Company,,,P1830
+Q2283,Microsoft,Company,Q48817502,Columbia Data Center,Company,,,P1830
+Q2283,Microsoft,Company,Q56348898,Microsoft Casual Games,Company,,,P1830
+Q95,Google,Company,Q56512593,Google Dataset Search,Company,,,P1830
+Q95,Google,Company,Q18859887,Project Zero,Company,,,P1830
+Q95,Google,Company,Q19758689,Google Store,Company,,,P1830
+Q95,Google,Company,Q20007086,Google Photos,Company,,,P1830
+Q95,Google,Company,Q2737647,Pyra Labs,Company,,,P1830
+Q2283,Microsoft,Company,Q2878637,Bing News,Company,,,P1830
+Q2283,Microsoft,Company,Q2889043,Bing Webmaster Center,Company,,,P1830
+Q2283,Microsoft,Company,Q2894122,Ms. Dewey,Company,,,P1830
+Q2283,Microsoft,Company,Q3049573,MSN Games,Company,,,P1830
+Q2283,Microsoft,Company,Q3073996,Xamarin,Company,,,P1830
+Q95,Google,Company,Q3110754,Google Catalogs,Company,,,P1830
+Q95,Google,Company,Q3110761,Google Offers,Company,,,P1830
+Q196259,NetEase,Company,Q10851366,LOFTER,Company,,,P1830
+Q95,Google,Company,Q11775280,Google Tag Manager,Company,,,P1830
+Q95,Google,Company,Q15023900,Lifescape,Company,,,P1830
+Q2283,Microsoft,Company,Q15281614,Xbox,Company,,,P1830
+Q95,Google,Company,Q15733006,Google DeepMind,Company,,,P1830
+Q95,Google,Company,Q183480,Google AdSense,Company,,,P1830
+Q95,Google,Company,Q185179,Knol,Company,,,P1830
+Q95,Google,Company,Q694178,Googleplex,Company,,,P1830
+Q95,Google,Company,Q776845,FeedBurner,Company,,,P1830
+Q95,Google,Company,Q220577,Google Analytics,Company,,,P1830
+Q2283,Microsoft,Company,Q224599,Powerset,Company,,,P1830
+Q2283,Microsoft,Company,Q1129295,Mojang Studios,Company,,,P1830
+Q95,Google,Company,Q1138257,Google Map Maker,Company,,,P1830
+Q196259,NetEase,Company,Q20063955,NetEase Cloud Music,Company,,,P1830
+Q2283,Microsoft,Company,Q20571273,.bing,Company,,,P1830
+Q95,Google,Company,Q20573011,.gle,Company,,,P1830
+Q95,Google,Company,Q20573262,.google,Company,,,P1830
+Q95,Google,Company,Q20671898,Google Link Graph,Company,,,P1830
+Q95,Google,Company,Q231396,Orkut,Company,,,P1830
+Q95,Google,Company,Q239516,Panoramio,Company,,,P1830
+Q95,Google,Company,Q473873,Vevo,Company,,,P1830
+Q95,Google,Company,Q476786,Google Buzz,Company,,,P1830
+Q95,Google,Company,Q12020,Google News,Company,,,P1830
+Q95,Google,Company,Q15330,Waymo,Company,,,P1830
+Q95,Google,Company,Q5583836,Google Flights,Company,,,P1830
+Q95,Google,Company,Q5583843,Google Help Forums,Company,,,P1830
+Q95,Google,Company,Q5583847,Google Image Swirl,Company,,,P1830
+Q95,Google,Company,Q5583854,Google Moderator,Company,,,P1830
+Q95,Google,Company,Q6547045,like.com,Company,,,P1830
+Q2283,Microsoft,Company,Q6715783,MGS Mobile Gaming,Company,,,P1830
+Q2283,Microsoft,Company,Q6717831,MSN China,Company,,,P1830
+Q2283,Microsoft,Company,Q6717838,MSN Internet Access,Company,,,P1830
+Q2283,Microsoft,Company,Q6717849,MSN Music,Company,,,P1830
+Q2283,Microsoft,Company,Q6784797,Massive Incorporated,Company,,,P1830
+Q2283,Microsoft,Company,Q6840240,Microsoft Update Catalog,Company,,,P1830
+Q95,Google,Company,Q1139551,Jaiku,Company,,,P1830
+Q2283,Microsoft,Company,Q1146863,Live Search,Company,,,P1830
+Q2283,Microsoft,Company,Q1156115,Windows Live Home,Company,,,P1830
+Q95,Google,Company,Q494817,Google Scholar,Company,,,P1830
+Q55264501,Djarum Group,Company,Q806626,Bank Central Asia,Company,,,P1830
+Q95,Google,Company,Q840820,Google Groups,Company,,,P1830
+Q95,Google,Company,Q1198691,Google Finance,Company,,,P1830
+Q95,Google,Company,Q1211075,Chrome Web Store,Company,,,P1830
+Q95,Google,Company,Q1296464,Google Health,Company,,,P1830
+Q95,Google,Company,Q63481268,Alooma,Company,,,P1830
+Q95,Google,Company,Q110544181,Google Bus,Company,,,P1830
+Q2283,Microsoft,Company,Q123485668,OpenAI Global,Company,,,P1830
+Q2283,Microsoft,Company,Q124993733,Microsoft,Company,,,P1830
+Q95,Google,Company,Q1537675,Trimble 3D Warehouse,Company,,,P1830
+Q95,Google,Company,Q1537691,Google Optimize,Company,,,P1830
+Q95,Google,Company,Q1575434,Metaweb,Company,,,P1830
+Q2283,Microsoft,Company,Q240638,CodePlex,Company,,,P1830
+Q2283,Microsoft,Company,Q246125,Skype Technologies,Company,,,P1830
+Q2283,Microsoft,Company,Q246157,Corbel,Company,,,P1830
+Q95,Google,Company,Q271982,Google Ads,Company,,,P1830
+Q196259,NetEase,Company,Q15930736,NetEase Mail,Company,,,P1830
+Q95,Google,Company,Q16049689,.みんな,Company,,,P1830
+Q95,Google,Company,Q16638513,Google Garage,Company,,,P1830
+Q95,Google,Company,Q16927666,Google Traffic,Company,,,P1830
+Q95,Google,Company,Q16927802,Google Express,Company,,,P1830
+Q2283,Microsoft,Company,Q16967691,Press Play,Company,,,P1830
+Q95,Google,Company,Q16972647,Google Chrome app,Company,,,P1830
+Q95,Google,Company,Q17081187,Terra Bella,Company,,,P1830
+Q2283,Microsoft,Company,Q841814,Windows Live,Company,,,P1830
+Q95,Google,Company,Q844992,Dodgeball,Company,,,P1830
+Q95,Google,Company,Q847115,Google Trends,Company,,,P1830
+Q95,Google,Company,Q1424622,Google Answers,Company,,,P1830
+Q95,Google,Company,Q1433417,Google Shopping,Company,,,P1830
+Q95,Google,Company,Q1537673,Google Contacts,Company,,,P1830
+Q95,Google,Company,Q509284,Google Workspace,Company,,,P1830
+Q95,Google,Company,Q521550,Google Images,Company,,,P1830
+Q2283,Microsoft,Company,Q2118736,MSN Groups,Company,,,P1830
+Q95,Google,Company,Q2233943,Google Programmable Search Engine,Company,,,P1830
+Q95,Google,Company,Q1816282,On2 Technologies,Company,,,P1830
+Q95,Google,Company,Q1827543,Google Chrome Experiments,Company,,,P1830
+Q95,Google,Company,Q1983108,Google Questions and Answers,Company,,,P1830
+Q2283,Microsoft,Company,Q2045936,so.cl,Company,,,P1830
+Q95,Google,Company,Q2067785,Google Alerts,Company,,,P1830
+Q95,Google,Company,Q848618,Google Notebook,Company,,,P1830
+Q2283,Microsoft,Company,Q848985,Microsoft Developer Network,Company,,,P1830
+Q2283,Microsoft,Company,Q863756,Bing Maps,Company,,,P1830
+Q2283,Microsoft,Company,Q522563,Windows Live Admin Center,Company,,,P1830
+Q95,Google,Company,Q540202,Google Cloud Print,Company,,,P1830
+Q2283,Microsoft,Company,Q864889,Microsoft OneDrive,Company,,,P1830
+Q2283,Microsoft,Company,Q876646,Windows Live Spaces,Company,,,P1830
+Q95,Google,Company,Q913902,Google Account,Company,,,P1830
+Q2283,Microsoft,Company,Q958338,Microsoft TechNet,Company,,,P1830
+Q95,Google,Company,Q963120,Google Developers,Company,,,P1830
+Q95,Google,Company,Q974700,Google Sky,Company,,,P1830
+Q2283,Microsoft,Company,Q978096,BigPark,Company,,,P1830
+Q95,Google,Company,Q1011979,Google Latitude,Company,,,P1830
+Q95,Google,Company,Q1011981,Google China,Company,,,P1830
+Q2283,Microsoft,Company,Q192527,,Company,,,P1830
+Q2283,Microsoft,Company,Q308913,,Company,,,P1830
+Q2283,Microsoft,Company,Q835847,,Company,,,P1830
+Q2283,Microsoft,Company,Q1358859,,Company,,,P1830
+Q2283,Microsoft,Company,Q2660350,,Company,,,P1830
+Q2283,Microsoft,Company,Q3903488,,Company,,,P1830
+Q95,Google,Company,Q7854718,,Company,,,P1830
+Q95,Google,Company,Q14799884,,Company,,,P1830
+Q2283,Microsoft,Company,Q15897235,,Company,,,P1830
+Q2283,Microsoft,Company,Q21515527,,Company,,,P1830
+Q95,Google,Company,Q48817537,,Company,,,P1830
+Q95,Google,Company,Q866,,Company,,,P1830
+Q95,Google,Company,Q9334,,Company,,,P1830
+Q95,Google,Company,Q9340,,Company,,,P1830
+Q95,Google,Company,Q12013,,Company,,,P1830
+Q312,Apple Inc.,Company,Q110553619,Apple corporate shuttle,Company,,,P1830
+Q327247,ASICS,Company,Q118623270,ASICS,Company,,,P1830
+Q330120,Carolina Panthers,Company,Q806673,Bank of America Stadium,Company,,,P1830
+Q312,Apple Inc.,Company,Q1119662,Imagination Technologies,Company,8.32,0.0832,P1830
+Q112626243,"X Holdings I, Inc.",Company,Q1390577,Twitter,Company,100.0,1,P1830
+Q60712251,PPF Holdings,Company,Q1979720,PPF Group,Company,14.3,0.143,P1830
+Q327247,ASICS,Company,Q7093962,Onitsuka Tiger,Company,,,P1830
+Q193701,SpaceX,Company,Q16950811,Starbase,Company,,,P1830
+Q193701,SpaceX,Company,Q62833385,Starship,Company,,,P1830
+Q166419,Fox Broadcasting Company,Company,Q75776,Fox Sports,Company,,,P1830
+Q166419,Fox Broadcasting Company,Company,Q77625,Fox Sports International,Company,,,P1830
+Q193326,Goldman Sachs,Company,Q116002,200 West Street,Company,,,P1830
+Q689240,Richemont,Company,Q138109,Baume et Mercier,Company,,,P1830
+Q689240,Richemont,Company,Q62341,Vacheron Constantin,Company,,,P1830
+Q689240,Richemont,Company,Q142691,Montblanc International GmbH,Company,,,P1830
+Q166419,Fox Broadcasting Company,Company,Q186068,Fox News,Company,,,P1830
+Q689240,Richemont,Company,Q538587,Cartier,Company,,,P1830
+Q689240,Richemont,Company,Q658961,Piaget,Company,,,P1830
+Q689240,Richemont,Company,Q662902,International Watch Company,Company,,,P1830
+Q689240,Richemont,Company,Q278880,A. Lange & Söhne,Company,,,P1830
+Q689240,Richemont,Company,Q378698,Jaeger-LeCoultre,Company,,,P1830
+Q166419,Fox Broadcasting Company,Company,Q495107,Fox Life,Company,,,P1830
+Q193326,Goldman Sachs,Company,Q2274634,Getlink,Company,,,P1830
+Q193326,Goldman Sachs,Company,Q2275601,30 Hudson Street,Company,,,P1830
+Q689240,Richemont,Company,Q2708181,Van Cleef & Arpels,Company,,,P1830
+Q44504,Inditex,Company,Q691029,Pull&Bear,Company,,,P1830
+Q44504,Inditex,Company,Q788231,Massimo Dutti,Company,,,P1830
+Q44504,Inditex,Company,Q827258,Bershka,Company,,,P1830
+Q193326,Goldman Sachs,Company,Q1023871,CMC Markets,Company,,,P1830
+Q689240,Richemont,Company,Q1075391,Chloé,Company,,,P1830
+Q193326,Goldman Sachs,Company,Q1241260,Ørsted,Company,,,P1830
+Q689240,Richemont,Company,Q1784995,Alfred Dunhill,Company,,,P1830
+Q44504,Inditex,Company,Q12391713,Lefties,Company,,,P1830
+Q193326,Goldman Sachs,Company,Q24282966,MONETA Bank,Company,,,P1830
+Q44504,Inditex,Company,Q3114054,Zara Home,Company,,,P1830
+Q44504,Inditex,Company,Q3322945,Stradivarius,Company,,,P1830
+Q44504,Inditex,Company,Q3327046,OYSHO,Company,,,P1830
+Q44504,Inditex,Company,Q3328552,Uterqüe,Company,,,P1830
+Q193326,Goldman Sachs,Company,Q5324991,EagleBank,Company,,,P1830
+Q18393981,Reliance Foundation,Company,Q908931,Reliance Industries Limited,Company,,,P1830
+Q1359568,Alibaba Group,Company,Q1143917,Meizu,Company,29.0,0.29,P1830
+Q1359568,Alibaba Group,Company,Q1895661,Suning.com,Company,19.99,0.1999,P1830
+Q1359568,Alibaba Group,Company,Q4049531,Singapore Post,Company,14.0,0.14,P1830
+Q379801,Advent International,Company,Q5086126,Charlotte Russe,Company,,,P1830
+Q50810093,Value Holdings II,Company,Q6479764,Aperam,Company,40.98,0.4098,P1830
+Q1359568,Alibaba Group,Company,Q8007810,Huayi Brothers,Company,4.0,0.04,P1830
+Q1359568,Alibaba Group,Company,Q24838019,Ele.me,Company,23.0,0.23,P1830
+Q1359568,Alibaba Group,Company,Q30922503,SB Cloud,Company,40.0,0.4,P1830
+Q379801,Advent International,Company,Q48791239,Maxar Technologies,Company,,,P1830
+Q379801,Advent International,Company,Q136461484,Vantor,Company,,,P1830
+Q1359568,Alibaba Group,Company,Q21019111,SoftBank Robotics Group,Company,20.0,0.2,P1830
+Q1359568,Alibaba Group,Company,Q21190510,DiDi,Company,6.0,0.06,P1830
+Q379801,Advent International,Company,Q10303178,International Meal Company,Company,,,P1830
+Q1359568,Alibaba Group,Company,Q11079561,Damai Entertainment,Company,49.5,0.495,P1830
+Q1359568,Alibaba Group,Company,Q12010467,Weibo Corporation,Company,31.0,0.31,P1830
+Q1359568,Alibaba Group,Company,Q17023100,Koubei,Company,38.0,0.38,P1830
+Q1359568,Alibaba Group,Company,Q18351488,Magic Leap,Company,10.0,0.1,P1830
+Q1359568,Alibaba Group,Company,Q19757718,Paytm,Company,36.0,0.36,P1830
+Q31122925,Bloomberg IP Holdings LLC,Company,Q20571303,.bloomberg,Company,,,P1830
+Q17343056,Walton Enterprises,Company,Q483551,,Company,47.95,0.4795,P1830
+Q217583,Berkshire Hathaway,Company,Q744149,Wells Fargo,Company,9.8,0.098,P1830
+Q217583,Berkshire Hathaway,Company,Q194360,American Express,Company,15.6,0.156,P1830
+Q217583,Berkshire Hathaway,Company,Q37156,IBM,Company,8.4,0.084,P1830
+Q217583,Berkshire Hathaway,Company,Q2961234,Charter Communications,Company,6.6,0.066,P1830
+Q217583,Berkshire Hathaway,Company,Q3295867,The Coca-Cola Company,Company,9.3,0.093,P1830
+Q217583,Berkshire Hathaway,Company,Q675585,Moody's Corporation,Company,12.6,0.126,P1830
+Q217583,Berkshire Hathaway,Company,Q739084,U.S. Bancorp,Company,5.8,0.058,P1830
+Q217583,Berkshire Hathaway,Company,Q850324,H. J. Heinz Company,Company,26.8,0.268,P1830
+Q217583,Berkshire Hathaway,Company,Q1656230,Phillips 66,Company,10.5,0.105,P1830
+Q1979720,PPF Group,Company,Q2380266,Solidcore Resources,Company,12.9,0.129,P1830
+Q757307,Atlassian,Company,Q2493781,Bitbucket,Company,,,P1830
+Q478214,Tesla,Company,Q96379480,Gigafactory Texas,Company,,,P1830
+Q1979720,PPF Group,Company,Q116053737,PPF Industrial Holding,Company,100.0,100,P1830
+Q478214,Tesla,Company,Q116972580,Gigafactory Mexico,Company,,,P1830
+Q21680767,Nash Holdings,Company,Q135682958,WP Company,Company,,,P1830
+Q60238941,Fox Corporation,Company,Q3735740,Fox Business,Company,,,P1830
+Q478214,Tesla,Company,Q7705509,Tesla Fremont Factory,Company,,,P1830
+Q21680767,Nash Holdings,Company,Q7736010,The Gazette,Company,,,P1830
+Q757307,Atlassian,Company,Q7838011,Trello,Company,,,P1830
+Q478214,Tesla,Company,Q17182894,Giga Nevada,Company,,,P1830
+Q1979720,PPF Group,Company,Q27230613,LEAG,Company,50.0,0.5,P1830
+Q478214,Tesla,Company,Q28221306,Giga New York,Company,,,P1830
+Q1979720,PPF Group,Company,Q28854725,ClearBank,Company,36.36,36.36,P1830
+Q478214,Tesla,Company,Q55642234,Giga Shanghai,Company,,,P1830
+Q1979720,PPF Group,Company,Q60712119,PPF TMT Holdco 1,Company,100.0,1,P1830
+Q478214,Tesla,Company,Q75327597,Gigafactory Berlin-Brandenburg,Company,,,P1830
+Q3884,Amazon,Company,Q285161,iRobot,Company,,,P1830
+Q3884,Amazon,Company,Q318128,AbeBooks,Company,,,P1830
+Q483915,Nike,Company,Q319515,Converse,Company,,,P1830
+Q3884,Amazon,Company,Q230051,Alexa Internet,Company,,,P1830
+Q3884,Amazon,Company,Q366651,"Audible, Inc.",Company,,,P1830
+Q483915,Nike,Company,Q420953,Air Jordan,Company,,,P1830
+Q3884,Amazon,Company,Q456157,Amazon Web Services,Company,,,P1830
+Q3884,Amazon,Company,Q481464,LoveFilm,Company,,,P1830
+Q483915,Nike,Company,Q653927,Swoosh,Company,,,P1830
+Q3884,Amazon,Company,Q655286,Gates Foundation,Company,,,P1830
+Q3884,Amazon,Company,Q22906322,Amazon Books,Company,,,P1830
+Q3884,Amazon,Company,Q5275948,Digital Photography Review,Company,,,P1830
+Q3884,Amazon,Company,Q5376156,endless.com,Company,,,P1830
+Q3884,Amazon,Company,Q6312959,junglee.com,Company,,,P1830
+Q3884,Amazon,Company,Q7493603,Shelfari,Company,,,P1830
+Q3884,Amazon,Company,Q7719162,Book Depository,Company,,,P1830
+Q483915,Nike,Company,Q10854602,Just Do It,Company,,,P1830
+Q3884,Amazon,Company,Q21015906,Day 1,Company,,,P1830
+Q3884,Amazon,Company,Q21015905,Amazon Tower I,Company,,,P1830
+Q3884,Amazon,Company,Q1628791,Amazon CloudFront,Company,,,P1830
+Q3884,Amazon,Company,Q1663991,Woot,Company,,,P1830
+Q3884,Amazon,Company,Q1809448,Whole Foods Market,Company,,,P1830
+Q3884,Amazon,Company,Q2617469,.free,Company,,,P1830
+Q3884,Amazon,Company,Q2665841,Double Helix Games,Company,,,P1830
+Q3884,Amazon,Company,Q4042525,Amazon Lab126,Company,,,P1830
+Q3884,Amazon,Company,Q4048134,Reflexive Entertainment,Company,,,P1830
+Q483915,Nike,Company,Q4545920,10//2,Company,,,P1830
+Q3884,Amazon,Company,Q4740857,Amazon S3 Glacier,Company,,,P1830
+Q3884,Amazon,Company,Q4807249,Askville,Company,,,P1830
+Q3884,Amazon,Company,Q5151724,ComiXology,Company,,,P1830
+Q3884,Amazon,Company,Q5271745,Diapers.com,Company,,,P1830
+Q117705742,X Holdings Corp,Company,Q117617480,X Corp.,Company,,,P1830
+Q3884,Amazon,Company,Q2359213,Goodreads,Company,,,P1830
+Q3884,Amazon,Company,Q2593067,Amazon S3,Company,,,P1830
+Q3884,Amazon,Company,Q24033137,.yamaxun,Company,,,P1830
+Q3884,Amazon,Company,Q25550681,.zappos,Company,,,P1830
+Q3884,Amazon,Company,Q27676067,Amazon Go,Company,,,P1830
+Q3884,Amazon,Company,Q42323573,Amazon HQ2,Company,,,P1830
+Q3884,Amazon,Company,Q47011664,Treasure Truck,Company,,,P1830
+Q3884,Amazon,Company,Q48596158,Amazon Spheres,Company,,,P1830
+Q3884,Amazon,Company,Q68576014,INLT,Company,,,P1830
+Q3884,Amazon,Company,Q85727717,One Medical,Company,,,P1830
+Q3884,Amazon,Company,Q98081129,Twitch Interactive,Company,,,P1830
+Q3884,Amazon,Company,Q100711695,eero,Company,,,P1830
+Q3884,Amazon,Company,Q136469,,Company,,,P1830
+Q3884,Amazon,Company,Q4740860,,Company,,,P1830
+Q3884,Amazon,Company,Q28129037,,Company,,,P1830
+Q14289857,News Corp,Company,Q211374,New York Post,Company,,,P1830
+Q542767,Christian Dior,Company,Q504998,LVMH,Company,41.87,41.87,P1830
+Q390285,Branded Entertainment Network,Company,Q3022257,Demotix,Company,,,P1830
+Q14289857,News Corp,Company,Q19866742,Realtor.com,Company,,,P1830
+Q673231,Ineos,Company,Q104481392,Petroineos Trading,Company,50.1,50.1,P1830
+Q14289857,News Corp,Company,Q1126244,Dow Jones & Company,Company,,,P1830
+Q1390577,Twitter,Company,Q918,X,Company,,,P1830
+Q26678,BMW,Company,Q116232,Mini,Company,,,P1830
+Q26678,BMW,Company,Q41793761,BMW factory,Company,,,P1830
+Q26678,BMW,Company,Q173339,BMW M,Company,,,P1830
+Q26678,BMW,Company,Q526963,BMW Headquarters,Company,,,P1830
+Q26678,BMW,Company,Q699614,BMW Welt,Company,,,P1830
+Q26678,BMW,Company,Q703212,BMW Museum,Company,,,P1830
+Q26678,BMW,Company,Q796354,BMW plant Hams Hall,Company,,,P1830
+Q26678,BMW,Company,Q796504,DesignworksUSA,Company,,,P1830
+Q26678,BMW,Company,Q796603,BMW Motorrad World Endurance,Company,,,P1830
+Q26678,BMW,Company,Q796752,BMW US Manufacturing Company,Company,,,P1830
+Q26678,BMW,Company,Q796784,BMW i,Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q841959,"Island Shangri-La, Hong Kong",Company,,,P1830
+Q18643672,Jio,Company,Q908931,Reliance Industries Limited,Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q3481407,Shangri-La Hotel Paris,Company,,,P1830
+Q26678,BMW,Company,Q4836021,BMW Brilliance,Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q6146488,Shangri-La Hotel Singapore,Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q6435059,Kowloon Shangri-La,Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q6738851,Makati Shangri-La,Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q7488584,"Shangri-La Hotel, Tokyo",Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q7488588,"Shangri-La Mactan, Cebu",Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q16241516,China World Hotel,Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q16890873,"Edsa Shangri-La, Manila",Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q19840749,"Shangri-La Hotel, Bangkok",Company,,,P1830
+Q837244,Shangri-La Hotels and Resorts,Company,Q39048411,Shangri-La Hotel,Company,,,P1830
+Q5760704,Hikvision,Company,Q61056930,,Company,,,P1830
+Q29438842,Kroenke Sports & Entertainment,Company,Q206297,Colorado Avalanche,Company,,,P1830
+Q73801,Xbox Game Studios,Company,Q130744,Playground Games,Company,,,P1830
+Q29438842,Kroenke Sports & Entertainment,Company,Q162954,Denver Nuggets,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q41574,PL/SQL,Company,,,P1830
+Q29438842,Kroenke Sports & Entertainment,Company,Q9617,Arsenal F.C.,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q1431991,Hyperion Solutions Corporation,Company,,,P1830
+Q29438842,Kroenke Sports & Entertainment,Company,Q1775265,Arsenal W.F.C.,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q1928814,PeopleSoft,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q2456368,JD Edwards,Company,,,P1830
+Q29438842,Kroenke Sports & Entertainment,Company,Q246962,Colorado Mammoth,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q288567,iPlanet,Company,,,P1830
+Q29438842,Kroenke Sports & Entertainment,Company,Q337377,Los Angeles Rams,Company,,,P1830
+Q21708200,OpenAI,Company,Q123485703,OpenAI Holdings,Company,,http://www.wikidata.org/.well-known/genid/606293232660aa6ea1c6df773053bfdc,P1830
+Q21708200,OpenAI,Company,Q124734193,OpenAI GP,Company,100.0,100,P1830
+Q21708200,OpenAI,Company,Q136716113,OpenAI Group PBC,Company,26.0,26,P1830
+Q21708200,OpenAI,Company,Q139746409,The Deployment Company,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q352773,AddThis,Company,,,P1830
+Q29438842,Kroenke Sports & Entertainment,Company,Q642408,Colorado Rapids,Company,,,P1830
+Q73801,Xbox Game Studios,Company,Q642707,Rare Ltd.,Company,,,P1830
+Q27893,ArcelorMittal,Company,Q3121017,Stadionul Oțelul,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q4045248,NetSuite,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q4385596,java.net,Company,,,P1830
+Q73801,Xbox Game Studios,Company,Q5769598,Hired Gun,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q7249173,Project Kenai,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q7679213,Taleo,Company,,,P1830
+Q27893,ArcelorMittal,Company,Q10854950,Liberty Ostrava,Company,,,P1830
+Q27893,ArcelorMittal,Company,Q11822675,ArcelorMittal Poland,Company,,,P1830
+Q73801,Xbox Game Studios,Company,Q18388687,Lift London,Company,,,P1830
+Q27893,ArcelorMittal,Company,Q18654938,Espérance-Longdoz,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q14647,Sun Microsystems,Company,,,P1830
+Q29438842,Kroenke Sports & Entertainment,Company,Q19520501,SoFi Stadium,Company,,,P1830
+Q29438842,Kroenke Sports & Entertainment,Company,Q48837291,Los Angeles Gladiators,Company,,,P1830
+Q29438842,Kroenke Sports & Entertainment,Company,Q84587740,Los Angeles Guerrillas,Company,,,P1830
+Q21708200,OpenAI,Company,Q115564437,ChatGPT,Company,,,P1830
+Q73801,Xbox Game Studios,Company,Q765389,Lionhead Studios,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q1000428,MySQL AB,Company,,,P1830
+Q27893,ArcelorMittal,Company,Q1234590,Dofasco,Company,,,P1830
+Q611064,Charoen Pokphand,Company,Q1256188,Ping An Insurance,Company,,,P1830
+Q19900,Oracle Corporation,Company,Q2005,,Company,,,P1830
+Q482267,América Móvil,Company,Q688755,A1 Telekom Austria Group,Company,,,P1830
+Q261952,Ampex,Company,Q1158883,D-2,Company,,,P1830
+Q482267,América Móvil,Company,Q1420164,Telmex,Company,,,P1830
+Q482267,América Móvil,Company,Q3517255,Telcel,Company,,,P1830
+Q261952,Ampex,Company,Q3700309,DCT,Company,,,P1830
+Q482267,América Móvil,Company,Q5127747,Claro TV+,Company,,,P1830
+Q482267,América Móvil,Company,Q17625342,Claro Sports,Company,,,P1830
+Q482267,América Móvil,Company,Q39080697,Uno TV,Company,,,P1830
+Q482267,América Móvil,Company,Q10266304,,Company,,,P1830
+Q504998,LVMH,Company,Q274,Ardbeg,Company,,,P1830
+Q504998,LVMH,Company,Q142348,Le Parisien,Company,,,P1830
+Q504998,LVMH,Company,Q157974,Glenmorangie distillery,Company,,,P1830
+Q796719,Sky Italia,Company,Q173935,TV8,Company,,,P1830
+Q504998,LVMH,Company,Q189601,Zenith,Company,,,P1830
+Q504998,LVMH,Company,Q596588,Clos des Lambrays,Company,,,P1830
+Q504998,LVMH,Company,Q610350,Veuve Clicquot,Company,,,P1830
+Q504998,LVMH,Company,Q645984,TAG Heuer,Company,,,P1830
+Q269792,Ferrero SpA,Company,Q683102,Thorntons,Company,,,P1830
+Q504998,LVMH,Company,Q691958,Hublot,Company,,,P1830
+Q504998,LVMH,Company,Q191485,Louis Vuitton,Company,,,P1830
+Q504998,LVMH,Company,Q699529,Moët & Chandon,Company,,,P1830
+Q504998,LVMH,Company,Q752515,Bulgari,Company,,,P1830
+Q269792,Ferrero SpA,Company,Q212193,Nutella,Company,,,P1830
+Q504998,LVMH,Company,Q816263,Belvedere,Company,,,P1830
+Q504998,LVMH,Company,Q821969,Berluti,Company,,,P1830
+Q504998,LVMH,Company,Q923193,Les Échos,Company,,,P1830
+Q504998,LVMH,Company,Q926575,Fendi,Company,,,P1830
+Q504998,LVMH,Company,Q948531,Celine,Company,,,P1830
+Q5476713,21st Century Fox,Company,Q953040,Searchlight Pictures,Company,,,P1830
+Q504998,LVMH,Company,Q966905,Loewe,Company,,,P1830
+Q504998,LVMH,Company,Q980908,Champagne Mercier,Company,,,P1830
+Q269792,Ferrero SpA,Company,Q1018081,Butterfinger,Company,,,P1830
+Q269792,Ferrero SpA,Company,Q1059233,Kinder Chocolate,Company,,,P1830
+Q504998,LVMH,Company,Q1090405,Château Cheval Blanc,Company,,,P1830
+Q504998,LVMH,Company,Q1090764,Château d'Yquem,Company,,,P1830
+Q504998,LVMH,Company,Q1137991,Thomas Pink,Company,,,P1830
+Q796719,Sky Italia,Company,Q1174202,Sky TG24,Company,,,P1830
+Q504998,LVMH,Company,Q1200698,Le Bon Marché,Company,,,P1830
+Q504998,LVMH,Company,Q3373076,Pavillon de Muire,Company,,,P1830
+Q504998,LVMH,Company,Q3427299,Repossi,Company,,,P1830
+Q504998,LVMH,Company,Q4045977,Belmond,Company,,,P1830
+Q504998,LVMH,Company,Q4347948,Cloudy Bay Vineyards,Company,,,P1830
+Q504998,LVMH,Company,Q5144792,Colgin Cellars,Company,,,P1830
+Q504998,LVMH,Company,Q5204929,DFS Galleria,Company,,,P1830
+Q504998,LVMH,Company,Q5289839,Domaine Chandon,Company,,,P1830
+Q269792,Ferrero SpA,Company,Q5445249,Ferrara Candy Company,Company,,,P1830
+Q796719,Sky Italia,Company,Q13197861,Sky Sport,Company,,,P1830
+Q269792,Ferrero SpA,Company,Q15410057,Kinder,Company,,,P1830
+Q504998,LVMH,Company,Q16851797,Cape Mentelle Vineyards,Company,,,P1830
+Q504998,LVMH,Company,Q17011854,Make Up For Ever,Company,,,P1830
+Q504998,LVMH,Company,Q17111283,Newton Vineyard,Company,,,P1830
+Q504998,LVMH,Company,Q19871679,Bulgari Hotel and Residences,Company,,,P1830
+Q504998,LVMH,Company,Q26196912,Cheval Blanc St-Barth Isle de France,Company,,,P1830
+Q504998,LVMH,Company,Q1229287,Hennessy,Company,,,P1830
+Q504998,LVMH,Company,Q1287437,Rimowa,Company,80.0,0.8,P1830
+Q504998,LVMH,Company,Q1330945,Champagne Krug,Company,,,P1830
+Q504998,LVMH,Company,Q1340362,Radio Classique,Company,,,P1830
+Q504998,LVMH,Company,Q1553251,Guerlain,Company,,,P1830
+Q504998,LVMH,Company,Q1583780,La Samaritaine,Company,,,P1830
+Q504998,LVMH,Company,Q1686544,Loro Piana,Company,,,P1830
+Q269792,Ferrero SpA,Company,Q1803765,Yogurette,Company,,,P1830
+Q504998,LVMH,Company,Q1806967,Ruinart,Company,,,P1830
+Q504998,LVMH,Company,Q2056628,Acqua di Parma,Company,,,P1830
+Q504998,LVMH,Company,Q347187,Dom Pérignon,Company,,,P1830
+Q504998,LVMH,Company,Q53472173,Off-White,Company,,,P1830
+Q20800404,Alphabet Inc.,Company,Q100292691,XXVI Holdings,Company,,,P1830
+Q504998,LVMH,Company,Q106830328,Officine Universelle Buly,Company,,,P1830
+Q504998,LVMH,Company,Q39086893,BITE Beauty,Company,,,P1830
+Q504998,LVMH,Company,Q48796826,Terrazas de los Andes,Company,,,P1830
+Q504998,LVMH,Company,Q51135597,Fenty Beauty,Company,,,P1830
+Q269792,Ferrero SpA,Company,Q2297653,Kinder Bueno,Company,,,P1830
+Q504998,LVMH,Company,Q2408041,Sephora,Company,,,P1830
+Q504998,LVMH,Company,Q2895769,Benefit Cosmetics,Company,,,P1830
+Q504998,LVMH,Company,Q2932911,Caffè Cova,Company,,,P1830
+Q504998,LVMH,Company,Q2961620,Chaumet,Company,,,P1830
+Q504998,LVMH,Company,Q2993404,Connaissance des arts,Company,,,P1830
+Q504998,LVMH,Company,Q3086862,Fred Joaillier,Company,,,P1830
+Q504998,LVMH,Company,Q3117475,Groupe Les Echos,Company,,,P1830
+Q504998,LVMH,Company,Q3153914,Investir,Company,,,P1830
+Q504998,LVMH,Company,Q3173864,Patou,Company,,,P1830
+Q504998,LVMH,Company,Q3365049,Parfums Givenchy,Company,,,P1830
+Q504998,LVMH,Company,Q3365053,Parfums Christian Dior,Company,,,P1830
+Q796719,Sky Italia,Company,Q3962625,,Company,,,P1830
+Q765680,Qwest,Company,Q4640570,555 17th Street,Company,,,P1830
+Q185278,News Corporation,Company,Q41288,The Daily,Company,,,P1830
+Q185278,News Corporation,Company,Q50008,The Times,Company,,,P1830
+Q185278,News Corporation,Company,Q164746,The Wall Street Journal,Company,,,P1830
+Q185278,News Corporation,Company,Q908662,Dimension Films,Company,,,P1830
+Q185278,News Corporation,Company,Q211374,New York Post,Company,,,P1830
+Q185278,News Corporation,Company,Q307468,bTV,Company,,,P1830
+Q185278,News Corporation,Company,Q925249,Fox Entertainment Group,Company,,,P1830
+Q185278,News Corporation,Company,Q1148579,MyNetworkTV,Company,,,P1830
+Q185278,News Corporation,Company,Q2095955,The Courier-Mail,Company,,,P1830
+Q185278,News Corporation,Company,Q3067564,New World Pictures,Company,,,P1830
+Q185278,News Corporation,Company,Q3600483,ABC Family Worldwide,Company,,,P1830
+Q185278,News Corporation,Company,Q3630161,STAR One,Company,,,P1830
+Q185278,News Corporation,Company,Q3749167,Fox International Channels Italy,Company,,,P1830
+Q185278,News Corporation,Company,Q3943701,Sky Brasil,Company,,,P1830
+Q185278,News Corporation,Company,Q4836736,bTV Comedy,Company,,,P1830
+Q185278,News Corporation,Company,Q5209205,DailyFill,Company,,,P1830
+Q185278,News Corporation,Company,Q5476820,Fox Movie Channel,Company,,,P1830
+Q185278,News Corporation,Company,Q5477218,Foxstar Productions,Company,,,P1830
+Q185278,News Corporation,Company,Q7390014,SF Broadcasting,Company,,,P1830
+Q185278,News Corporation,Company,Q7991386,What They Play,Company,,,P1830
+Q185278,News Corporation,Company,Q8042672,XYZnetworks,Company,,,P1830
+Q185278,News Corporation,Company,Q16338891,Fox Sports,Company,,,P1830
+Q185278,News Corporation,Company,Q16568716,Fox Sports Uruguay,Company,,,P1830
+Q185278,News Corporation,Company,Q16937124,Fox Lab,Company,,,P1830
+Q185278,News Corporation,Company,Q102279854,Times Media,Company,,,P1830
+Q185278,News Corporation,Company,Q5476817,,Company,,,P1830
+Q20182134,LetterOne,Company,Q22079686,L1 Energy,Company,100.0,100,P1830
+Q471891,De Beers,Company,Q3020072,De Beers LV,Company,,,P127
+Q7414,The Walt Disney Company,Company,Q386442,Fox Networks Group,Company,,,P127
+Q24963168,Himalaya Capital,Company,Q2608329,,Company,3.04,0.0304,P127
+Q16840677,Berkshire Hathaway Energy,Company,Q2608329,,Company,3.01,0.0301,P127
+Q334204,Morgan Stanley,Company,Q2608329,,Company,3.59,0.0359,P127
+Q219635,BlackRock,Company,Q2608329,,Company,2.52,0.0252,P127
+Q3044742,Department of Health and Social Care,Company,Q4815607,Athlone House,Company,,,P127
+Q1742118,Kingdom Holding Company,Company,Q120599684,SpaceXAI,Company,,http://www.wikidata.org/.well-known/genid/9a9562c6d4857fcb69ad9e9552f1c633,P127
+Q193701,SpaceX,Company,Q120599684,SpaceXAI,Company,,,P127
+Q849363,The Vanguard Group,Company,Q2283,Microsoft,Company,6.0,0.06,P127
+Q505275,Capital Group Companies,Company,Q2283,Microsoft,Company,5.0,0.05,P127
+Q2037125,State Street Corporation,Company,Q2283,Microsoft,Company,4.0,0.04,P127
+Q219635,BlackRock,Company,Q2283,Microsoft,Company,7.1,0.071,P127
+Q5468821,Forest City Realty Trust,Company,Q807966,Barclays Center,Company,,,P127
+Q2866000,Groupe Artémis,Company,Q931207,Kering,Company,42.2,42.2,P127
+Q132225810,Amalar Holding,Company,Q60712251,PPF Holdings,Company,90.0,90,P127
+Q60712354,PPF Holdings,Company,Q60712251,PPF Holdings,Company,100.0,1,P127
+Q7603552,State Street Global Advisors,Company,Q312,Apple Inc.,Company,3.64,0.0364,P127
+Q849363,The Vanguard Group,Company,Q312,Apple Inc.,Company,7.91,0.0791,P127
+Q217583,Berkshire Hathaway,Company,Q312,Apple Inc.,Company,5.86,0.0586,P127
+Q219635,BlackRock,Company,Q312,Apple Inc.,Company,4.3,0.043,P127
+Q30,United States,Company,Q187063,Lanai,Company,,,P127
+Q116814157,Clarity Media Group,Company,Q255700,Washington Examiner,Company,,,P127
+Q1359568,Alibaba Group,Company,Q513307,alibaba.com,Company,,,P127
+Q139556071,,Company,Q1799045,La Provence,Company,,,P127
+Q908931,Reliance Industries Limited,Company,Q51752119,Jio Payments Bank Limited,Company,,,P127
+Q1340361,State Bank of India,Company,Q51752119,Jio Payments Bank Limited,Company,,,P127
+Q64023431,Ramsbury Invest,Company,Q188326,H&M,Company,72.9,72.9,P127
+Q2037125,State Street Corporation,Company,Q193326,Goldman Sachs,Company,6.31,0.0631,P127
+Q849363,The Vanguard Group,Company,Q193326,Goldman Sachs,Company,9.19,0.0919,P127
+Q219635,BlackRock,Company,Q193326,Goldman Sachs,Company,7.4,0.074,P127
+Q7915220,Worldpay,Company,Q379801,Advent International,Company,,,P127
+Q30321616,Altaba,Company,Q1359568,Alibaba Group,Company,15.0,0.15,P127
+Q201653,SoftBank Group,Company,Q1359568,Alibaba Group,Company,29.2,0.292,P127
+Q7227153,,Company,Q1604969,KOLOUR,Company,,,P127
+Q908931,Reliance Industries Limited,Company,Q18393981,Reliance Foundation,Company,,,P127
+Q1411292,Fidelity Investments,Company,Q217583,Berkshire Hathaway,Company,3.3,0.033,P127
+Q104626435,Capital Ventures International,Company,Q478214,Tesla,Company,6.7,0.067,P127
+Q505275,Capital Group Companies,Company,Q478214,Tesla,Company,5.9,0.059,P127
+Q4848455,Baillie Gifford,Company,Q478214,Tesla,Company,8.2,0.082,P127
+Q3511946,T. Rowe Price,Company,Q478214,Tesla,Company,7.4,0.074,P127
+Q1411292,Fidelity Investments,Company,Q478214,Tesla,Company,13.6,0.136,P127
+Q1196231,Government Pension Fund Global,Company,Q478214,Tesla,Company,0.48,0.0048,P127
+Q16658878,Murdoch family,Company,Q60238941,Fox Corporation,Company,39.0,0.39,P127
+Q5476713,21st Century Fox,Company,Q925249,Fox Entertainment Group,Company,,,P127
+Q132225810,Amalar Holding,Company,Q1979720,PPF Group,Company,78.741,78.741,P127
+Q60712485,Flowervale,Company,Q1979720,PPF Group,Company,0.535,0.00535,P127
+Q60712452,Redimco,Company,Q1979720,PPF Group,Company,0.535,0.00535,P127
+Q51974,Hamburger SV,Company,Q42419453,HSV Fußball AG,Company,,,P127
+Q918390,Sky Group,Company,Q16606776,Sky Italia (company),Company,,,P127
+Q120599684,SpaceXAI,Company,Q117617480,X Corp.,Company,,,P127
+Q1742118,Kingdom Holding Company,Company,Q117705742,X Holdings Corp,Company,,http://www.wikidata.org/.well-known/genid/a8ea898ce331b002897610cdc078b2a8,P127
+Q849363,The Vanguard Group,Company,Q3884,Amazon,Company,6.2,0.062,P127
+Q219635,BlackRock,Company,Q3884,Amazon,Company,5.2,0.052,P127
+Q23957588,Visual China Group,Company,Q390285,Branded Entertainment Network,Company,,,P127
+Q3117322,Agache,Company,Q542767,Christian Dior,Company,97.5,97.5,P127
+Q3072529,Financière Agache,Company,Q542767,Christian Dior,Company,,,P127
+Q1113804,Comcast,Company,Q918390,Sky Group,Company,0.75,0.0075,P127
+Q908931,Reliance Industries Limited,Company,Q18643672,Jio,Company,,,P127
+Q849363,The Vanguard Group,Company,Q1390577,Twitter,Company,9.2,0.092,P127
+Q334204,Morgan Stanley,Company,Q1390577,Twitter,Company,8.8,0.088,P127
+Q219635,BlackRock,Company,Q1390577,Twitter,Company,6.8,0.068,P127
+Q482267,América Móvil,Company,Q2919781,Claro TV,Company,,,P127
+Q60238941,Fox Corporation,Company,Q5476982,Fox Television Stations,Company,,,P127
+Q219635,BlackRock,Company,Q26678,BMW,Company,3.18,0.0318,P127
+Q849363,The Vanguard Group,Company,Q19900,Oracle Corporation,Company,5.3,0.053,P127
+Q505275,Capital Group Companies,Company,Q19900,Oracle Corporation,Company,14.7,0.147,P127
+Q270363,Société Générale,Company,Q27893,ArcelorMittal,Company,5.04,0.0504,P127
+Q219635,BlackRock,Company,Q27893,ArcelorMittal,Company,5.34,0.0534,P127
+Q30338593,Deutsche Bank,Company,Q806739,Bankers Trust,Company,,,P127
+Q1411292,Fidelity Investments,Company,Q20800404,Alphabet Inc.,Company,2.3,0.023,P127
+Q1196231,Government Pension Fund Global,Company,Q20800404,Alphabet Inc.,Company,0.8,0.008,P127
+Q849363,The Vanguard Group,Company,Q20800404,Alphabet Inc.,Company,2.2,0.022,P127
+Q219635,BlackRock,Company,Q20800404,Alphabet Inc.,Company,6.3,0.063,P127
+Q3117322,Agache,Company,Q504998,LVMH,Company,7.13,7.13,P127
+Q639709,Earl of Leicester,Company,Q683814,Codex Leicester,Company,,,P127
+Q16606776,Sky Italia (company),Company,Q796719,Sky Italia,Company,,,P127
+Q22032185,ValueAct Capital,Company,Q5476713,21st Century Fox,Company,2.34,0.0234,P127
+Q5063092,Lumen Technologies,Company,Q765680,Qwest,Company,,,P127
+Q7414,The Walt Disney Company,Company,Q110565573,FX Networks,Company,,,P127
+Q725793,Union Pacific Railroad,Company,Q977145,Ferromex,Company,26.0,0.26,P127
+Q623591,Grupo México,Company,Q977145,Ferromex,Company,74.0,0.74,P127
+Q116736440,Indiawin Sports,Company,Q1195237,Mumbai Indians,Company,,,P127
+Q908931,Reliance Industries Limited,Company,Q1195237,Mumbai Indians,Company,,,P127
+Q193701,SpaceX,Company,Q28874479,The Boring Company,Company,,http://www.wikidata.org/.well-known/genid/a04444ac9ad3b5ee17977ef734dd2a31,P127
+Q219635,BlackRock,Company,Q380,Meta,Company,2.3,0.023,P127
+Q117617480,X Corp.,Company,Q918,X,Company,,,P127
+Q17239559,Obvious Corporation,Company,Q918,X,Company,,,P127
+Q782242,Odeo,Company,Q918,X,Company,,,P127
+Q1885456,VK,Company,Q116933,VK,Company,,,P127
+Q112626243,"X Holdings I, Inc.",Company,Q112626244,"X Holdings II, Inc.",Company,,,P127
+Q121783,Los Angeles Lakers,Company,Q976396,Los Angeles Clippers,Company,,,P127
+Q16338095,Financière Pinault,Company,Q2866000,Groupe Artémis,Company,,,P127
+Q478214,Tesla,Company,Q7555824,SolarCity,Company,,,P127
+Q4038038,En+ Group,Company,Q1284261,Nornickel,Company,27.8,0.278,P127
+Q1642605,Rusal,Company,Q1284261,Nornickel,Company,27.8,0.278,P127
+Q1534233,Interros,Company,Q1284261,Nornickel,Company,30.4,0.304,P127
+Q96745556,Olderfrey Holdings,Company,Q1284261,Nornickel,Company,34.6,0.346,P127

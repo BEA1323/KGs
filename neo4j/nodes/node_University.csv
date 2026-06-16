@@ -1,0 +1,115 @@
+id,name,qid,description,country,founded_date,founder,location,data_source
+Q273626,École polytechnique,Q273626,French engineering grande école (selective higher education institution),France,1794-09-28,Gaspard Monge,,wikidata
+Q1329269,The Wharton School,Q1329269,business school of the University of Pennsylvania,United States,1881-01-01,Joseph Wharton,Philadelphia,wikidata
+Q49117,University of Pennsylvania,Q49117,"private research university in Philadelphia, Pennsylvania, United States",United States,1740-11-14,William Shippen,Philadelphia,wikidata
+Q1420038,Queen's University,Q1420038,"university in Kingston, Ontario, Canada",Canada,1841-10-16,,Kingston,wikidata
+Q604444,University of Pretoria,Q604444,university in South Africa,South Africa,1908-03-04,,Pretoria,wikidata
+Q41506,Stanford University,Q41506,"private research university in Stanford, California, USA",United States,1885-01-01,Jane Stanford,Santa Clara County,wikidata
+Q109332244,Texas Institute of Technology & Science,Q109332244,,United States,,Elon Musk,,wikidata
+Q21578,Princeton University,Q21578,"private Ivy League research university in Princeton, New Jersey, United States",United States,1746-01-01,John Witherspoon,Princeton,wikidata
+Q457281,University of Illinois Urbana-Champaign,Q457281,"public research university in Urbana and Champaign, Illinois, United States",United States,1867-01-01,,Champaign County,wikidata
+Q131252,University of Chicago,Q131252,"private university in Chicago, Illinois",United States,1890-01-01,American Baptist Education Society,Chicago,wikidata
+Q1353679,University of Nebraska–Lincoln,Q1353679,"public university in Lincoln, Nebraska, United States",United States,1869-01-01,,Lincoln,wikidata
+Q49123,Harvard College,Q49123,"undergraduate college of Harvard University in Cambridge, Massachusetts",United States,1636-01-01,,Cambridge,wikidata
+Q16972891,commencement at the Harvard University,Q16972891,,,,,,wikidata
+Q99999126,commencement at the Stanford University,Q99999126,,,,,,wikidata
+Q193727,Johns Hopkins University,Q193727,"private university in Baltimore, Maryland, USA",United States,1876-01-01,Daniel Coit Gilman,Baltimore,wikidata
+Q222738,National Autonomous University of Mexico,Q222738,public research university in Mexico,Mexico,1910-09-22,,Mexico City,wikidata
+Q6040089,Institute of Chemical Technology,Q6040089,"chemical technology research university in Mumbai, India",India,1933-10-01,,Matunga,wikidata
+Q406402,University of Mumbai,Q406402,"state public university in Mumbai, Maharashtra, India",India,1857-07-18,John Wilson,Mumbai City district,wikidata
+Q13371,Harvard University,Q13371,"private university in Cambridge, Massachusetts",United States,1636-09-08,Massachusetts General Court,Suffolk County,wikidata
+Q6504630,Lawrence Technological University,Q6504630,"private university in Southfield, Michigan, United States",United States,1932-01-01,,,wikidata
+Q230492,University of Michigan,Q230492,"public research university in Ann Arbor, Michigan",United States,1817-08-26,Gabriel Richard,Ann Arbor,wikidata
+Q503415,University of Maryland,Q503415,"public research university in the city of College Park in Prince George's County, Maryland, USA",United States,1856-01-01,,College Park,wikidata
+Q1540301,Hong Kong Metropolitan University,Q1540301,university in Hong Kong,British Hong Kong,1989-05-23,,Hong Kong,wikidata
+Q1426464,Phillips Exeter Academy,Q1426464,"private college preparatory school in Exeter, New Hampshire",United States,1781-01-01,John Phillips,Exeter,wikidata
+Q16951582,Mercy University,Q16951582,"university in Dobbs Ferry, USA",United States,1950-01-01,,New York,wikidata
+Q16955,Tsinghua University,Q16955,"public university in Beijing, China",People's Republic of China,1911-03-30,,Beijing,wikidata
+Q4115972,New York Medical College,Q4115972,"private medical school in Valhalla, New York",United States,1860-01-01,,Valhalla,wikidata
+Q49108,Massachusetts Institute of Technology,Q49108,"private university in Cambridge, Massachusetts, USA, founded 1861",United States,1861-04-10,William Barton Rogers,Massachusetts,wikidata
+Q4897282,Beta Theta Pi,Q4897282,college social fraternity,United States,,,,wikidata
+wiki_university_of_central_arkansas,University of Central Arkansas,wiki_university_of_central_arkansas,(from Wikipedia infobox),,,,,wikipedia
+Q1070333,University of Arkansas,Q1070333,"public research university in Fayetteville, Arkansas, USA",United States,1871-01-01,,,wikidata
+Q1149089,Columbia Law School,Q1149089,law school of Columbia University,United States,1858-01-01,,,wikidata
+Q1311379,Trinity University,Q1311379,"university in San Antonio, Texas",United States,1869-01-01,Cumberland Presbyterian Church,San Antonio,wikidata
+Q861888,Oregon State University,Q861888,"public research university in Corvallis, Oregon, United States",United States,1856-01-01,,Corvallis,wikidata
+Q766145,University of Oregon,Q766145,"public research university in Eugene, Oregon, USA",United States,1876-01-01,Joshua Jones Walton,Eugene,wikidata
+Q19866455,Charles H. Lundquist College of Business,Q19866455,"college within University of Oregon, in Eugene, Oregon",United States,1884-01-01,,Eugene,wikidata
+wiki_nankai_university,Nankai University,wiki_nankai_university,(from Wikipedia infobox),,,,,wikipedia
+wiki_binghamton_university,Binghamton University,wiki_binghamton_university,(from Wikipedia infobox),,,,,wikipedia
+wiki_new_york_university,New York University,wiki_new_york_university,(from Wikipedia infobox),,,,,wikipedia
+Q168756,"University of California, Berkeley",Q168756,"public university in Berkeley, California, USA",United States,1868-03-23,,Berkeley,wikidata
+Q262854,University of Lancaster,Q262854,"research university in Lancaster, United Kingdom",United Kingdom,1964-01-01,,Lancaster,wikidata
+Q49112,Yale University,Q49112,"private university in New Haven, Connecticut",United States,1701-01-01,,New Haven,wikidata
+Q2599077,Yale College,Q2599077,Yale University's undergraduate liberal arts college,United States,1701-01-01,,New Haven,wikidata
+Q5230230,Davenport College,Q5230230,residential college at Yale University,United States,,,Connecticut,wikidata
+Q2010561,University of Buckingham,Q2010561,"private university in Buckinghamshire, UK",United Kingdom,1976-08-01,,Buckinghamshire,wikidata
+Q667972,International Institute for Management Development,Q667972,"business school in Lausanne, Switzerland",Switzerland,1990-01-01,,Lausanne,wikidata
+Q5971900,University of Electronic Science and Technology of China,Q5971900,a key multidisciplinary research-oriented university,People's Republic of China,1956-09-27,,Chengdu,wikidata
+Q7894232,Universidad Anáhuac,Q7894232,Private university in Mexico,Mexico,1964-01-01,,Huixquilucan de Degollado,wikidata
+Q7120651,PSG College of Technology,Q7120651,"Engineering college in Coimbatore, India",India,1951-01-01,,Coimbatore,wikidata
+Q4743438,"American College, Madurai",Q4743438,co-educational college in India,India,1881-01-01,,Madurai,wikidata
+Q3276104,Madurai Kamaraj University,Q3276104,"state public university in Madurai, Tamil Nadu, India",India,1965-01-01,,Madurai,wikidata
+Q2004114,Plekhanov Russian Economic University,Q2004114,university in Russia,Russia,1907-01-01,Aleksey Vishnyakov,Moscow,wikidata
+Q13164,Lomonosov Moscow State University,Q13164,"public research university in Moscow, Russia",Russia,,,,wikidata
+Q4200627,Diponegoro University,Q4200627,"national university in Central Java, Indonesia",Indonesia,1957-10-15,,Tembalang,wikidata
+Q322964,Moscow State Institute of International Relations,Q322964,diplomatic school of the Ministry of Foreign Affairs of Russia,Russia,1944-10-14,,Prospekt Vernadskogo District,wikidata
+Q5648125,Hangzhou Normal University,Q5648125,university in China,People's Republic of China,2007-01-01,,Hangzhou,wikidata
+Q223429,University of Birmingham,Q223429,"university in Birmingham, England, United Kingdom",United Kingdom,1900-01-01,Joseph Chamberlain,Birmingham,wikidata
+Q1481050,London Business School,Q1481050,business school affiliated to the University of London,United Kingdom,1964-01-01,,City of Westminster,wikidata
+Q5061828,Central South University,Q5061828,national university of China,People's Republic of China,,,,wikidata
+Q7185942,Phillips University,Q7185942,"American a private liberal arts institution in Enid, Oklahoma USA",United States,1906-01-01,,Oklahoma,wikidata
+Q235034,University of Pittsburgh,Q235034,"state-related research university located in Pittsburgh, Pennsylvania, United States",United States,1787-01-01,Hugh Henry Brackenridge,Pittsburgh,wikidata
+Q7701381,Tepper School of Business,Q7701381,business school of Carnegie Mellon University,United States,1949-01-01,"William Larimer Mellon, Sr.",Pennsylvania,wikidata
+Q1628544,Baltic State Technical University,Q1628544,university,Russia,1932-01-01,,Saint Petersburg,wikidata
+Q1634522,Université du Québec à Montréal,Q1634522,"university based in Montreal, Quebec, Canada",Canada,1969-04-09,,Quebec,wikidata
+Q829449,Marie and Louis Pasteur University,Q829449,French university based in Besançon,France,1423-01-01,,,wikidata
+Q1145306,University of Calcutta,Q1145306,"state public university in Kolkata, West Bengal, India",India,1857-01-01,Alexander Duff,Kolkata,wikidata
+Q29052,Vanderbilt University,Q29052,"private university in Nashville, Tennessee, US",United States,1873-01-01,Holland Nimmons McTyeire,,wikidata
+Q2094177,University of Memphis,Q2094177,"public research university in Memphis, Tennessee, USA",United States,1912-01-01,,Memphis,wikidata
+Q219563,University of Washington,Q219563,"public research university in Seattle, Washington, United States",United States,1861-11-04,,Seattle,wikidata
+Q5473751,University of Washington Michael G. Foster School of Business,Q5473751,business school,United States,1918-01-01,,Seattle,wikidata
+Q3551771,University of Wisconsin–Eau Claire,Q3551771,"public university in Eau Claire, Wisconsin",United States,1916-01-01,,Eau Claire,wikidata
+Q34433,University of Oxford,Q34433,"collegiate research university in Oxford, England",United Kingdom,1096-01-01,,Oxford,wikidata
+Q780745,Worcester College,Q780745,college of the University of Oxford,United Kingdom,1714-01-01,,Oxford,wikidata
+wiki_university_of_science_and_technology_of_china,University of Science and Technology of China,wiki_university_of_science_and_technology_of_china,(from Wikipedia infobox),,,,,wikipedia
+Q221645,Stockholm University,Q221645,"state university of Stockholm, Sweden",Sweden,1878-01-01,,Stockholm,wikidata
+Q3499600,Stockholm Business School,Q3499600,department at the University of Stockholm,Sweden,1876-01-01,,Stockholm,wikidata
+Q5698213,Hefei University of Technology,Q5698213,university in China,People's Republic of China,1945-01-01,,Hefei,wikidata
+Q5338120,PennWest Edinboro,Q5338120,"public university in Pennsylvania, U.S.",United States,1857-01-01,,Pennsylvania,wikidata
+Q579968,University of Missouri,Q579968,"public research university in Columbia, Missouri, USA",United States,1839-01-01,,Columbia,wikidata
+Q913611,Trulaske College of Business,Q913611,business school,United States,1914-01-01,,Missouri,wikidata
+Q4315005,National University of Science and Technology,Q4315005,"university in Moscow, Russia",Russia,1918-01-01,,Moscow,wikidata
+Q4614,University of Southern California,Q4614,"private university in Los Angeles, California, United States",United States,1880-10-06,Robert M. Widney,Los Angeles,wikidata
+Q855730,Chulalongkorn University,Q855730,"autonomous public research university in Bangkok, Thailand",Thailand,1917-03-26,Vajiravudh,Pathum Wan,wikidata
+Q16952,Peking University,Q16952,"university in Beijing, China",People's Republic of China,1898-07-03,Empress Dowager Cixi,Beijing,wikidata
+Q35794,University of Cambridge,Q35794,"collegiate public research university in Cambridge, England, United Kingdom",United Kingdom,1209-01-01,,Cambridgeshire,wikidata
+Q156598,Leiden University,Q156598,public university in the Netherlands,Netherlands,1575-02-18,William the Silent,Leiden,wikidata
+Q1732774,National Institute for Medical Research,Q1732774,"medical research institute in London, United Kingdom",United Kingdom,1913-01-01,,London,wikidata
+Q142740,MIT Sloan School of Management,Q142740,business school of the Massachusetts Institute of Technology,United States,,,,wikidata
+Q161562,California Institute of Technology,Q161562,"private research university located in Pasadena, California, USA",United States,1891-01-01,,Pasadena,wikidata
+Q1282089,Econometric Society,Q1282089,academic society and publisher,United States,1930-12-29,Joseph Schumpeter,Evanston,wikidata
+Q3064300,Faculty of Philology of Saint Petersburg State University,Q3064300,,Russia,1819-01-01,,Vasileostrovsky District,wikidata
+Q1719898,Moscow Aviation Institute,Q1719898,"public university in Moscow, Russia",Russia,1930-08-29,,Moscow,wikidata
+Q1416632,Finance University under the Government of the Russian Federation,Q1416632,university,Russia,1919-03-01,,Northern Administrative Okrug,wikidata
+Q1066492,Stellenbosch University,Q1066492,"public research university in Stellenbosch, Western Cape, South Africa",South Africa,1866-01-01,,Stellenbosch Local Municipality,wikidata
+Q46210,University of Milan,Q46210,"university in Milan, Italy",Italy,1923-09-30,,Milan,wikidata
+Q1711196,Huazhong University of Science and Technology,Q1711196,Chinese university,People's Republic of China,,,,wikidata
+Q52413,University of Kansas,Q52413,"public research university in Kansas, United States",United States,1864-03-21,,Lawrence,wikidata
+Q3275637,University of Central Oklahoma,Q3275637,"public university in Edmond, Oklahoma, USA",United States,1890-01-01,,Edmond,wikidata
+Q1193547,Tulane University of Louisiana,Q1193547,"private research university in New Orleans, Louisiana, United States",United States,1834-01-01,,New Orleans,wikidata
+Q14691627,Freeman School of Business,Q14691627,Business school of Tulane University,United States,1914-01-01,,Louisiana,wikidata
+Q617433,Syracuse University,Q617433,"private university in Syracuse, New York, United States",United States,1870-03-24,John Fletcher Hurst,Syracuse,wikidata
+Q7387536,S.I. Newhouse School of Public Communications,Q7387536,communications school at Syracuse University,United States,1919-01-01,,Syracuse,wikidata
+wiki_federal_university_of_rio_de_janeiro,Federal University of Rio de Janeiro,wiki_federal_university_of_rio_de_janeiro,(from Wikipedia infobox),,,,,wikipedia
+wiki_purdue_university,Purdue University,wiki_purdue_university,(from Wikipedia infobox),,,,,wikipedia
+wiki_university_of_iowa,University of Iowa,wiki_university_of_iowa,(from Wikipedia infobox),,,,,wikipedia
+Q734764,University of New South Wales,Q734764,"public research university in Kensington, Sydney, Australia",Australia,1949-01-01,,Kensington,wikidata
+wiki_university_of_texas_at_austin_bs,University of Texas at Austin (BS,wiki_university_of_texas_at_austin_bs,(from Wikipedia infobox),,,,,wikipedia
+wiki_ms,MS,wiki_ms,(from Wikipedia infobox),,,,,wikipedia
+Q832550,Northwestern Polytechnical University,Q832550,university in China,People's Republic of China,1938-01-01,,Xi'an,wikidata
+wiki_xihua_university,Xihua University,wiki_xihua_university,(from Wikipedia infobox),,,,,wikipedia
+Q326342,Concordia University,Q326342,"university in Montreal, Quebec, Canada",Canada,1974-01-01,,Quebec,wikidata
+Q371522,University of Gothenburg,Q371522,"university in Gothenburg, Sweden",Sweden,1954-07-01,,Gothenburg Municipality,wikidata
+Q1064735,"School of Business, Economics and Law",Q1064735,"business school of Gothenburg University, Sweden",Sweden,1923-01-01,,,wikidata
+Q5184029,Creighton University School of Medicine,Q5184029,American medical school,United States,1892-01-01,,Omaha,wikidata

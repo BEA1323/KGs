@@ -1,0 +1,680 @@
+id,name,qid,description,country,industry,founded_date,founder,headquarters,employee_count,stock_exchange,parent_company,data_source
+Q186068,Fox News,Q186068,American cable television news channel,United States,news media,1996-10-07,,New York City,,,Fox Broadcasting Company,wikidata_ownership_discovery
+Q776845,FeedBurner,Q776845,"Email notification system for blogs, made by Google",,,2003-01-01,Dick Costolo,,,,Google,wikidata_ownership_discovery
+Q7719162,Book Depository,Q7719162,UK-based online book seller,United Kingdom,online shopping,2004-01-01,Andrew Crawford,London,,,Amazon,wikidata_ownership_discovery
+Q11079561,Damai Entertainment,Q11079561,Chinese film company,People's Republic of China,cinematography,2014-01-01,,People's Republic of China,,Hong Kong Stock Exchange,Alibaba Group,wikidata_ownership_discovery
+Q75776,Fox Sports,Q75776,sports programming division of the Fox Corporation,United States,,1994-08-12,,Los Angeles,,,News Corporation,wikidata_ownership_discovery
+Q948531,Celine,Q948531,French luxury fashion house,France,perfumes industry,1945-01-01,Céline Vipiana,Paris,,,LVMH,wikidata_ownership_discovery
+Q1229287,Hennessy,Q1229287,French brandy distillery,France,cognac,1765-01-01,Richard Hennessy,Cognac,,,LVMH,wikidata_ownership_discovery
+Q5445249,Ferrara Candy Company,Q5445249,American candy manufacturer,United States,,1907-01-01,,Chicago,,,Ferrero SpA,wikidata_ownership_discovery
+Q850324,H. J. Heinz Company,Q850324,American food processing company known for its ketchup and condiments,United States,food industry,1869-01-01,Henry J. Heinz,Pittsburgh,,,Kraft Heinz,wikidata_ownership_discovery
+Q53472173,Off-White,Q53472173,Italian luxury fashion label founded by Virgil Abloh,Italy,textile industry,2012-01-01,Virgil Abloh,Milan,,,Bluestar Alliance,wikidata_ownership_discovery
+Q173935,TV8,Q173935,Italian television station,Italy,,2015-01-01,,,,,,wikidata_ownership_discovery
+Q206297,Colorado Avalanche,Q206297,"National Hockey League team in Denver, Colorado",United States,,1972-01-01,,,,,,wikidata_ownership_discovery
+Q216272,23andMe,Q216272,American biotechnology company,United States,biotechnology industry,2006-04-01,Paul Cusenza,South San Francisco,,,,wikidata_ownership_discovery
+Q220577,Google Analytics,Q220577,web analytics service offered by Google,United States,,,,,,,,wikidata_ownership_discovery
+Q639709,Earl of Leicester,Q639709,a peerage in Britian,United Kingdom,,1107-01-01,,,,,,wikidata_ownership_discovery
+Q715035,STAR Chinese Movies,Q715035,Singaporean Chinese language pay TV channel,Hong Kong,,1994-01-01,,,,,,wikidata_ownership_discovery
+Q725793,Union Pacific Railroad,Q725793,Class I freight-hauling railroad in the United States,United States,rail transport,1862-01-01,,Omaha,,New York Stock Exchange,,wikidata_ownership_discovery
+Q796784,BMW i,Q796784,sub-brand of BMW,,automotive industry,2011-01-01,,,,,,wikidata_ownership_discovery
+Q1358859,Q1358859,Q1358859,discontinued Microsoft audio player software application,,,2006-01-01,,,,,,wikidata_ownership_discovery
+Q1411292,Fidelity Investments,Q1411292,US American multinational financial services corporation,United States,financial services,1946-01-01,Edward C. Johnson II,Boston,45000,,,wikidata_ownership_discovery
+Q2275601,30 Hudson Street,Q2275601,"Skyscraper in Jersey City, New Jersey",United States,,2004-01-01,,,,,,wikidata_ownership_discovery
+Q2300682,Cambria,Q2300682,serif font family,,,2004-01-01,,,,,,wikidata_ownership_discovery
+Q3427299,Repossi,Q3427299,Italian Jewelry,Italy,,1920-01-01,,Italy,,,,wikidata_ownership_discovery
+Q4347948,Cloudy Bay Vineyards,Q4347948,winery in New Zealand,New Zealand,,1985-01-01,,,,,,wikidata_ownership_discovery
+Q4640570,555 17th Street,Q4640570,"skyscraper in Denver, Colorado",United States,,,,,,,,wikidata_ownership_discovery
+Q4710305,NOW,Q4710305,Turkey-based cable television channel,Turkey,,1993-04-22,,Istanbul,,,,wikidata_ownership_discovery
+Q5287259,docs.com,Q5287259,public document sharing service from Microsoft,,,,,,,,,wikidata_ownership_discovery
+Q6840240,Microsoft Update Catalog,Q6840240,update services website by Microsoft,,,,,,,,,wikidata_ownership_discovery
+Q6972876,National Geographic Channel,Q6972876,German television channel,Germany,,2004-01-01,,,,,,wikidata_ownership_discovery
+Q6994244,Neotonic Software,Q6994244,Email software company,,,2001-01-01,,San Francisco,,,,wikidata_ownership_discovery
+Q7705509,Tesla Fremont Factory,Q7705509,"automobile manufacturing plant in south Fremont, California",United States,automotive industry,2010-01-01,,Fremont,22000,,,wikidata_ownership_discovery
+Q8007810,Huayi Brothers,Q8007810,"Chinese film production company, record label and talent agency",People's Republic of China,cinematography,1994-01-01,Wang Zhonglei,Beijing,,Shenzhen Stock Exchange,,wikidata_ownership_discovery
+Q17111283,Newton Vineyard,Q17111283,napa Valley grape orchard,United States,,,,,,,,wikidata_ownership_discovery
+Q18859887,Project Zero,Q18859887,security analysis team employed by Google,,,2014-07-15,,,,,,wikidata_ownership_discovery
+Q20573262,.google,Q20573262,top-level Internet domain,,,2014-09-04,,,,,,wikidata_ownership_discovery
+Q20671898,Google Link Graph,Q20671898,,,,,,,,,,wikidata_ownership_discovery
+Q23957588,Visual China Group,Q23957588,Chinese company,People's Republic of China,stock photography,2000-01-01,,Shenzhen,,Shenzhen Stock Exchange,,wikidata_ownership_discovery
+Q60712452,Redimco,Q60712452,Luxembourgish holding company,Luxembourg,,2014-01-01,,Luxembourg,,,,wikidata_ownership_discovery
+Q96745556,Olderfrey Holdings,Q96745556,Cypriot holding company,Cyprus,,2014-01-01,,Nicosia,,,,wikidata_ownership_discovery
+Q12013,Q12013,Q12013,Google's web mapping service (launched 2005),United States,,2005-02-08,Jens Eilstrup Rasmussen,Mountain View,,,,wikidata_ownership_discovery
+Q1816282,On2 Technologies,Q1816282,American video technology company,United States,software industry,1992-01-01,,New York City,,,Google,wikidata_ownership_discovery
+Q6717838,MSN Internet Access,Q6717838,Internet service provider operated by Microsoft,,,,,Redmond,,,Microsoft,wikidata_ownership_discovery
+Q481464,LoveFilm,Q481464,UK-based provider of DVD-by-mail and streaming video on demand in the UK and Germany,Germany,trade,2003-01-01,Saul Klein,Munich,,,Amazon,wikidata_ownership_discovery
+Q27230613,LEAG,Q27230613,German company,Germany,energy supply,2016-01-01,,Cottbus,,,LEAG Holding,wikidata_ownership_discovery
+Q142691,Montblanc International GmbH,Q142691,German company,Germany,light industry,1908-03-23,,Hamburg,,,Richemont,wikidata_ownership_discovery
+Q278880,A. Lange & Söhne,Q278880,company,Germany,horology,1845-01-01,,Black Forest,,,Richemont,wikidata_ownership_discovery
+Q1129295,Mojang Studios,Q1129295,Swedish video game developer,Sweden,video game industry,2009-01-01,Markus Persson,Stockholm,600,,Xbox Game Studios,wikidata_ownership_discovery
+Q1784995,Alfred Dunhill,Q1784995,British luxury goods brand,,retail,1907-01-01,Alfred Dunhill,London,,,Richemont,wikidata_ownership_discovery
+Q300311,A,Q300311,motor yacht built in 2008,,,,,,,,,wikidata_ownership_discovery
+Q306623,elgooG,Q306623,website consisting of several Google easter eggs,,,2002-01-01,,,,,,wikidata_ownership_discovery
+Q337377,Los Angeles Rams,Q337377,"NFL franchise in Inglewood, California, United States",United States,,1936-01-01,Homer Marshman,,,,,wikidata_ownership_discovery
+Q347187,Dom Pérignon,Q347187,brand of champagne by Moët & Chandon,France,,1921-01-01,,,,,,wikidata_ownership_discovery
+Q509284,Google Workspace,Q509284,"email, cloud storage, collaboration tools, hardware, administration, social media and other business apps",,software industry,2006-02-01,,,,,,wikidata_ownership_discovery
+Q655286,Gates Foundation,Q655286,private foundation founded by Bill and Melinda Gates,United States,research,2000-01-01,Melinda Gates,Seattle,1603,,,wikidata_ownership_discovery
+Q807966,Barclays Center,Q807966,"arena in New York, United States",United States,,2012-09-21,,,,,,wikidata_ownership_discovery
+Q840820,Google Groups,Q840820,service from Google that provides discussion groups,,,,,,,,,wikidata_ownership_discovery
+Q848618,Google Notebook,Q848618,website,,,2006-05-15,,,,,,wikidata_ownership_discovery
+Q1211075,Chrome Web Store,Q1211075,Google's online store for its Chrome web browser,,,2010-12-06,,,,,,wikidata_ownership_discovery
+Q1340361,State Bank of India,Q1340361,Indian public sector bank and financial services organization,India,economics of banking,1806-06-02,,Mumbai,209567,National Stock Exchange of India,,wikidata_ownership_discovery
+Q2297653,Kinder Bueno,Q2297653,chocolate bar made by Ferrero,,,1990-01-01,,,,,,wikidata_ownership_discovery
+Q2334242,Google Pay Send,Q2334242,mobile payment system developed by Google,United States,,2011-01-01,,,,,,wikidata_ownership_discovery
+Q2593067,Amazon S3,Q2593067,cloud storage service offered by Amazon Web Services,,,2006-03-14,,,,,,wikidata_ownership_discovery
+Q3153914,Investir,Q3153914,French news website and weekly newspaper,,journalism,1974-01-01,Gérard Vidalenche,Paris,,,,wikidata_ownership_discovery
+Q3511946,T. Rowe Price,Q3511946,American publicly owned investment firm,United States,asset management,1937-01-01,"Thomas Rowe Price, Jr.",Baltimore,,Nasdaq,,wikidata_ownership_discovery
+Q3700309,DCT,Q3700309,magnetic tape-based videocassette format,,,1992-01-01,,,,,,wikidata_ownership_discovery
+Q4815607,Athlone House,Q4815607,"Large Victorian house near Hampstead Heath, London",United Kingdom,,,,,,,,wikidata_ownership_discovery
+Q4904867,BigQuery,Q4904867,"fully managed, scalable data warehouse with built-in machine learning",,,,,,,,,wikidata_ownership_discovery
+Q5476678,Fox Crime Asia,Q5476678,Asian TV channel,Singapore,,2006-01-01,,,,,,wikidata_ownership_discovery
+Q6435059,Kowloon Shangri-La,Q6435059,hotel in Hong Kong,Hong Kong,,1981-01-01,,,,,,wikidata_ownership_discovery
+Q16658878,Murdoch family,Q16658878,"prominent media family in Australia, the United Kingdom and the United States",,,,,,,,,wikidata_ownership_discovery
+Q18351488,Magic Leap,Q18351488,American augmented reality hardware manufacturer,United States,high tech,2010-01-01,Rony Abovitz,Plantation,,,,wikidata_ownership_discovery
+Q21015906,Day 1,Q21015906,skyscraper in the United States,United States,,,,,,,,wikidata_ownership_discovery
+Q24838019,Ele.me,Q24838019,online food delivery and local life service platform,People's Republic of China,food delivery service,2008-09-01,,Shanghai,,,,wikidata_ownership_discovery
+Q25550681,.zappos,Q25550681,top-level Internet domain,,,,,,,,,wikidata_ownership_discovery
+Q41793761,BMW factory,Q41793761,,,,,,,,,,wikidata_ownership_discovery
+Q116972580,Gigafactory Mexico,Q116972580,Proposed electric vehicle factory in Mexico,Mexico,,2023-01-01,Tesla,,,,,wikidata_ownership_discovery
+Q124434213,Netmeds,Q124434213,Indian e-pharmacy,India,,,,,,,,wikidata_ownership_discovery
+Q124993733,Microsoft,Q124993733,"brand of computers, computer accessories, and software owned by Microsoft Corporation",,,,,,,,,wikidata_ownership_discovery
+Q37156,IBM,Q37156,American multinational technology corporation,United States,software industry,1911-06-16,"Thomas John Watson, Sr.",Armonk,352600,New York Stock Exchange,,wikidata_ownership_discovery
+Q42274,Google Earth,Q42274,virtual map program developed by Google,,,2001-06-11,,,,,,wikidata_ownership_discovery
+Q4042525,Amazon Lab126,Q4042525,"research and development and computer hardware company based in Sunnyvale, California and owned by Amazon.com",United States,,2004-01-01,Gregg Zehr,Cupertino,,,Amazon,wikidata_ownership_discovery
+Q1885456,VK,Q1885456,Russian internet company,Cyprus,investment,2005-01-01,Dmitry Grishin,Moscow,8840,Moscow Exchange,MegaFon,wikidata_ownership_discovery
+Q2408041,Sephora,Q2408041,French multinational chain of cosmetics stores,France,retail sale of perfumery and beauty products in specialized stores,1969-01-01,,Neuilly-sur-Seine,,,LVMH,wikidata_ownership_discovery
+Q1234590,Dofasco,Q1234590,Canadian steel company,Canada,iron and steel industry,1912-01-01,,Hamilton,,,ArcelorMittal,wikidata_ownership_discovery
+Q3114054,Zara Home,Q3114054,Spanish multinational interior decoration retail chain,Spain,retail,2003-01-01,,Arteixo,,,Inditex,wikidata_ownership_discovery
+Q1126244,Dow Jones & Company,Q1126244,American publishing and financial information company,United States,news,1882-01-01,Edward Jones,New York City,,,News Corp,wikidata_ownership_discovery
+Q2665841,Double Helix Games,Q2665841,American video game developer,United States,video game industry,2007-01-01,,Irvine,75,,Foundation 9 Entertainment,wikidata_ownership_discovery
+Q19757718,Paytm,Q19757718,Indian e-commerce payment system and financial technology company,India,economics of banking,2010-01-01,Vijay Shekhar Sharma,Noida,,,One97 Communications,wikidata_ownership_discovery
+Q77625,Fox Sports International,Q77625,American brand of television programming,United States,,,,Los Angeles,,,,wikidata_ownership_discovery
+Q135622,Google Translate,Q135622,multilingual neural machine translation service from Google,,,,Google,,,,,wikidata_ownership_discovery
+Q192845,MSN,Q192845,collection of Internet sites by Microsoft,,,1995-08-24,,,,,,wikidata_ownership_discovery
+Q231396,Orkut,Q231396,social networking site owned and operated by Google,,,2004-01-24,Orkut Büyükkökten,,,,,wikidata_ownership_discovery
+Q596588,Clos des Lambrays,Q596588,French wine,France,,1981-01-01,,,,,,wikidata_ownership_discovery
+Q739084,U.S. Bancorp,Q739084,"American financial services holding company, parent company of U.S. Bank",United States,economics of banking,1850-01-01,,Minneapolis,68108,New York Stock Exchange,,wikidata_ownership_discovery
+Q966905,Loewe,Q966905,"fashion house specialising in leather goods, clothing, perfumes and other fashion accessories",Spain,fashion,1846-01-01,,Madrid,1300,,,wikidata_ownership_discovery
+Q974505,Indian Wells Open,Q974505,combined WTA/ATP tournament,United States,,1974-01-01,,,,,,wikidata_ownership_discovery
+Q1065154,Microsoft Academic Search,Q1065154,former academic search engine,United States,,,,,,,,wikidata_ownership_discovery
+Q1537675,Trimble 3D Warehouse,Q1537675,,,,2006-04-24,,,,,,wikidata_ownership_discovery
+Q2233943,Google Programmable Search Engine,Q2233943,platform for creating custom search engines based on Google Search,,,,,,,,,wikidata_ownership_discovery
+Q2679822,FX,Q2679822,Polish TV channel,Poland,,2010-11-06,,,,,,wikidata_ownership_discovery
+Q3336878,National Geographic,Q3336878,French television channel,,,2001-01-01,,Paris,,,,wikidata_ownership_discovery
+Q3835210,Live Search Books,Q3835210,"Microsoft books website, 2006–2008",,,,,,,,,wikidata_ownership_discovery
+Q3903488,Q3903488,Q3903488,free web-based email service,,,1996-01-01,,,,,,wikidata_ownership_discovery
+Q4759462,Android sculptures,Q4759462,"series of dessert-themed plastic statues, based on code names of Android mobile operating system, at Google Headquarters",United States,,,,,,,,wikidata_ownership_discovery
+Q4879682,Beechwood,Q4879682,"mansion in Newport, Rhode Island, United States",United States,,1741-01-01,,,,,,wikidata_ownership_discovery
+Q5151724,ComiXology,Q5151724,online comic distribution platform,United States,,2007-07-01,,New York City,,,,wikidata_ownership_discovery
+Q5376156,endless.com,Q5376156,American e-commerce website,,retail,2006-01-01,,,,,,wikidata_ownership_discovery
+Q5583854,Google Moderator,Q5583854,user feedback platform,,,,,,,,,wikidata_ownership_discovery
+Q7915220,Worldpay,Q7915220,American payment processing company,United States,financial services,1971-01-01,Fifth Third Bank,Cincinnati,,New York Stock Exchange,,wikidata_ownership_discovery
+Q11199711,Fox Sports Japan,Q11199711,,,,2012-07-01,,,,,,wikidata_ownership_discovery
+Q14799884,Q14799884,Q14799884,free webfont embedding service,,,2010-01-01,,,,,,wikidata_ownership_discovery
+Q16049689,.みんな,Q16049689,generic top-level Internet domain,,,2013-01-01,,,,,,wikidata_ownership_discovery
+Q16338095,Financière Pinault,Q16338095,company,,,,,,,,,wikidata_ownership_discovery
+Q16927802,Google Express,Q16927802,same-day shopping service from Google,,,,,,,,,wikidata_ownership_discovery
+Q17239559,Obvious Corporation,Q17239559,,United States,,2006-01-01,,San Francisco,,,,wikidata_ownership_discovery
+Q17994472,Template:Fhwuicon,Q17994472,,,,,,,,,,wikidata_ownership_discovery
+Q24033137,.yamaxun,Q24033137,top-level Internet domain,,,,,,,,,wikidata_ownership_discovery
+Q39048411,Shangri-La Hotel,Q39048411,"hotel in Colombo, Sri Lanka",Sri Lanka,,2017-01-01,,,,,,wikidata_ownership_discovery
+Q48837291,Los Angeles Gladiators,Q48837291,American professional esports team,United States,,2017-01-01,,,,,,wikidata_ownership_discovery
+Q61056930,Q61056930,Q61056930,,,,,,,,,,wikidata_ownership_discovery
+Q28129037,Q28129037,Q28129037,video game company,,video game industry,2012-08-07,,Seattle,,,Amazon,wikidata_ownership_discovery
+Q173339,BMW M,Q173339,high-performance cars manufacturer owned by BMW,Germany,automotive industry,1972-01-01,,Munich,,,BMW,wikidata_ownership_discovery
+Q189601,Zenith,Q189601,Swiss luxury watchmaker,Switzerland,horology,1865-01-01,Georges Favre-Jacot,Le Locle,,,LVMH,wikidata_ownership_discovery
+Q752515,Bulgari,Q752515,Italian luxury fashion house,Italy,horology,1884-01-01,Sotirios Voulgaris,Rome,3950,Irish Stock Exchange - All Market,LVMH,wikidata_ownership_discovery
+Q953040,Searchlight Pictures,Q953040,American film distribution company,United States,film industry,1994-01-01,Tom Rothman,Los Angeles,,,Walt Disney Studios,wikidata_ownership_discovery
+Q3600483,ABC Family Worldwide,Q3600483,television subsidiary responsible for Freeform,United States,broadcasting,1990-01-01,Pat Robertson,Burbank,,,ABC Entertainment,wikidata_ownership_discovery
+Q17081187,Terra Bella,Q17081187,"subsidiary of Planet Labs based in Mountain View, California",United States,,2009-01-01,Dan Berkenstock,Mountain View,,,Planet Labs,wikidata_ownership_discovery
+Q136716113,OpenAI Group PBC,Q136716113,holding company,United States,,2025-10-28,,,,,OpenAI,wikidata_ownership_discovery
+Q121783,Los Angeles Lakers,Q121783,American professional basketball team,United States,,1946-01-01,,Los Angeles,,,,wikidata_ownership_discovery
+Q142348,Le Parisien,Q142348,French newspaper,France,,1944-01-01,,France,,,,wikidata_ownership_discovery
+Q206033,Google Books,Q206033,search engine for books by Google,United States,,2005-01-01,,,,,,wikidata_ownership_discovery
+Q219635,BlackRock,Q219635,American multinational investment management corporation,United States,asset management,1988-01-01,Rob Kapito,New York City,19800,New York Stock Exchange,,wikidata_ownership_discovery
+Q270363,Société Générale,Q270363,French multinational banking and financial services company,France,other monetary intermediations,1864-01-01,,Paris,145700,Euronext Paris,,wikidata_ownership_discovery
+Q715045,Star Movies,Q715045,Television channel,,,1992-01-01,,,,,,wikidata_ownership_discovery
+Q796752,BMW US Manufacturing Company,Q796752,company,,automotive industry,1993-06-04,,Greer,,,,wikidata_ownership_discovery
+Q875078,731 Lexington Avenue,Q875078,skyscraper in New York City,United States,,2005-01-01,,,,,,wikidata_ownership_discovery
+Q1023871,CMC Markets,Q1023871,company,United Kingdom,financial services,1989-01-01,Peter Cruddas,London,,,,wikidata_ownership_discovery
+Q2045936,so.cl,Q2045936,Defunct social networking service,,,2011-01-01,,,,,,wikidata_ownership_discovery
+Q2359213,Goodreads,Q2359213,social book catalog website (2006-),,,2006-12-01,,,,,,wikidata_ownership_discovery
+Q3373076,Pavillon de Muire,Q3373076,,France,,1573-01-01,,,,,,wikidata_ownership_discovery
+Q5072376,Channel 9,Q5072376,part of MSDN that publishes videos and podcasts on software development,,,,,,,,,wikidata_ownership_discovery
+Q5427403,FX Australia,Q5427403,television channel,Australia,,2012-01-01,,Sydney,,,,wikidata_ownership_discovery
+Q6146488,Shangri-La Hotel Singapore,Q6146488,hotel in Singapore,Singapore,,1971-01-01,,,,,,wikidata_ownership_discovery
+Q10303178,International Meal Company,Q10303178,Brazilian holding company,Brazil,restaurant,2006-01-01,,São Paulo,,São Paulo Stock Exchange,,wikidata_ownership_discovery
+Q16241516,China World Hotel,Q16241516,hotel in Beijing Central Business District,People's Republic of China,,1990-01-01,,,,,,wikidata_ownership_discovery
+Q16950811,Starbase,Q16950811,"SpaceX spaceport in Boca Chica Village, Texas, United States",United States,,,SpaceX,,,,,wikidata_ownership_discovery
+Q18275458,Google Directory,Q18275458,discontinued web directory hosted by Google,,,http://www,,,,,,wikidata_ownership_discovery
+Q19520501,SoFi Stadium,Q19520501,"stadium in Inglewood, California",United States,,,,,,,,wikidata_ownership_discovery
+Q20548134,Pazo de Anceis,Q20548134,,Spain,,,,,,,,wikidata_ownership_discovery
+Q21190510,DiDi,Q21190510,Chinese transportation network company headquartered in Beijing,People's Republic of China,transport industry,2012-06-01,Cheng Wei,Beijing,,,,wikidata_ownership_discovery
+Q22906681,BebaPay,Q22906681,Electronic ticketing platform,,,2013-01-01,,,,,,wikidata_ownership_discovery
+Q46996829,Bloomberg London,Q46996829,office building in the City of London,United Kingdom,,,,,,,,wikidata_ownership_discovery
+Q56275621,Musashi,Q56275621,yacht built in 2011,,,,,,,,,wikidata_ownership_discovery
+Q60712485,Flowervale,Q60712485,Luxembourgish holding company,Luxembourg,,2014-01-01,,Luxembourg,,,,wikidata_ownership_discovery
+Q104626435,Capital Ventures International,Q104626435,Cayman Islands holding company,Cayman Islands,,,,Bala Cynwyd,,,,wikidata_ownership_discovery
+Q107270531,Q107270531,Q107270531,,,,,,,,,,wikidata_ownership_discovery
+Q115564437,ChatGPT,Q115564437,artificial intelligence chatbot developed by OpenAI,,,,OpenAI,,,,,wikidata_ownership_discovery
+Q139746409,The Deployment Company,Q139746409,Company designed to help organizations build and deploy AI systems they can rely on every day across their most important work.,United States,,2026-01-01,,,,,,wikidata_ownership_discovery
+Q866,Q866,Q866,American video-sharing platform owned by Alphabet Inc.,United States,online video platform,2005-02-14,Steve Chen,San Bruno,,,,wikidata_ownership_discovery
+Q50008,The Times,Q50008,British daily national newspaper based in London,United Kingdom,journalism,1785-01-01,John Walter,London,,,,wikidata_ownership_discovery
+Q835847,Q835847,Q835847,former United States video game developer,United States,video game industry,1996-01-01,Chris Roberts,Austin,,,Microsoft,wikidata_ownership_discovery
+Q30338593,Deutsche Bank,Q30338593,American subsidiary,United States,,,,New York City,,,Deutsche Bank,wikidata_ownership_discovery
+Q4116096,Banco Safra,Q4116096,Brazilian private bank,Brazil,financial services,1955-01-01,Aslan Safronchik,São Paulo,,,Safra Group,wikidata_ownership_discovery
+Q4922077,The Coalition,Q4922077,Canadian video game developer,Canada,video game industry,2010-02-01,,Vancouver,,,Xbox Game Studios,wikidata_ownership_discovery
+Q8043371,Launchworks,Q8043371,American video game developer,United States,video game industry,2008-01-01,,Redmond,,,Xbox Game Studios,wikidata_ownership_discovery
+Q21515527,Q21515527,Q21515527,American television and movie studio by Microsoft,United States,video game industry,2012-01-01,,Santa Monica,,,Xbox Game Studios,wikidata_ownership_discovery
+Q3322945,Stradivarius,Q3322945,women's clothing fashion brand,Spain,retail,1994-01-01,,Cerdanyola del Vallès,,,Inditex,wikidata_ownership_discovery
+Q3327046,OYSHO,Q3327046,clothing retailer of women's sportswear and leisure wear,,retail,2001-01-01,,Tordera,,,Inditex,wikidata_ownership_discovery
+Q13975,Bloomberg Television,Q13975,financial and business cable news channel,United States,,1994-01-01,,Hong Kong,,,Bloomberg L.P.,wikidata_ownership_discovery
+Q191485,Louis Vuitton,Q191485,French fashion house and luxury retail company,France,wholesale trade (business-to-business) of other household goods,1854-01-01,Louis Vuitton,Paris,,,LVMH,wikidata_ownership_discovery
+Q2961620,Chaumet,Q2961620,luxury jewelry retailer,France,,1780-01-01,Marie-Etienne Nitot,Paris,1275,,LVMH,wikidata_ownership_discovery
+Q3365053,Parfums Christian Dior,Q3365053,French perfume and cosmetics line,France,perfumery,1947-01-01,Marcel Boussac,France,,,LVMH,wikidata_ownership_discovery
+Q240638,CodePlex,Q240638,web-based collaborative software platform,,,2006-06-27,,,,,,wikidata_ownership_discovery
+Q332268,Ciao,Q332268,shopping web site,Germany,e-commerce,1999-01-01,,,,,,wikidata_ownership_discovery
+Q371060,Google Reader,Q371060,RSS/Atom feed aggregator,,,2005-10-07,,United States,,,,wikidata_ownership_discovery
+Q841959,"Island Shangri-La, Hong Kong",Q841959,hotel in Hong Kong,Hong Kong,,1991-01-01,,,,,,wikidata_ownership_discovery
+Q847115,Google Trends,Q847115,public outlet of Google that shows how often a particular search-term is entered relative to the total search-volume,,,2006-05-11,,,,,,wikidata_ownership_discovery
+Q1011979,Google Latitude,Q1011979,location-aware feature of Google Maps,United States,,,,,,,,wikidata_ownership_discovery
+Q1287437,Rimowa,Q1287437,German manufacturer of high quality travel gear,Germany,,1898-01-01,,Cologne,,,,wikidata_ownership_discovery
+Q1810787,Q1810787,Q1810787,motor yacht built by Lürssen,,,,,,,,,wikidata_ownership_discovery
+Q2971305,Château de la Mormaire,Q2971305,,France,,,,,,,,wikidata_ownership_discovery
+Q3044742,Department of Health and Social Care,Q3044742,British government ministerial department,United Kingdom,,1988-01-01,,Richmond House,,,,wikidata_ownership_discovery
+Q3306902,Google Blog Search,Q3306902,blog search engine,,,2005-01-01,,,,,,wikidata_ownership_discovery
+Q5209205,DailyFill,Q5209205,,,,2008-12-01,,,,,,wikidata_ownership_discovery
+Q5324991,EagleBank,Q5324991,"community bank headquartered in Bethesda, Maryland, US",United States,financial services,1998-01-01,,,,Nasdaq,,wikidata_ownership_discovery
+Q5583830,Google Dictionary,Q5583830,online dictionary service by Google,,,2009-12-01,,,,,,wikidata_ownership_discovery
+Q6116760,Jackling House,Q6116760,"home in California, United States",United States,,,,,,,,wikidata_ownership_discovery
+Q17265718,Fox,Q17265718,former Swedish TV channel,Sweden,,2014-09-22,,,,,,wikidata_ownership_discovery
+Q18199129,Sway,Q18199129,Microsoft presentation software plus service,,,2015-01-01,,,,,,wikidata_ownership_discovery
+Q19844313,Star Comedy,Q19844313,,United States,,,,Atlanta,,,,wikidata_ownership_discovery
+Q19945981,Fox Africa,Q19945981,defunct pan-African pay television channel,South Africa,,,,,,,,wikidata_ownership_discovery
+Q22032185,ValueAct Capital,Q22032185,San Francisco-based investment company,United States,hedge fund,2000-01-01,Jeffrey W. Ubben,San Francisco,,,,wikidata_ownership_discovery
+Q26196912,Cheval Blanc St-Barth Isle de France,Q26196912,luxury hotel,France,,,,,,,,wikidata_ownership_discovery
+Q28221306,Giga New York,Q28221306,photovoltaic (PV) cell factory,United States,,2014-01-01,,Buffalo,,,,wikidata_ownership_discovery
+Q39080697,Uno TV,Q39080697,,Mexico,,2008-12-22,,,,,,wikidata_ownership_discovery
+Q60712354,PPF Holdings,Q60712354,Luxembourgish holding company,Luxembourg,,2014-01-01,,Luxembourg,,,,wikidata_ownership_discovery
+Q64023431,Ramsbury Invest,Q64023431,Swedish holding company,Sweden,,,,Stockholm,,,,wikidata_ownership_discovery
+Q104481392,Petroineos Trading,Q104481392,"company in London, United Kingdom",Jersey,,2011-01-01,,London,,,,wikidata_ownership_discovery
+Q123485668,OpenAI Global,Q123485668,US holding company,United States,,2022-12-28,,Sacramento,,,,wikidata_ownership_discovery
+Q274,Ardbeg,Q274,Scotch whisky distillery,United Kingdom,,1794-01-01,,Ardbeg,,,,wikidata_ownership_discovery
+Q308913,Q308913,Q308913,video game developer company,United States,video game industry,1995-01-01,Tony Goodman,Dallas,,,Microsoft,wikidata_ownership_discovery
+Q3073996,Xamarin,Q3073996,"San Francisco, California-based software company by Microsoft",United States,software industry,2011-05-01,Joseph Hill,San Francisco,,,Microsoft,wikidata_ownership_discovery
+Q2014847,BabyTV,Q2014847,"Television channel for babies, toddlers, and parents",United Kingdom,,2003-01-01,,London,,,Fox Networks Group,wikidata_ownership_discovery
+Q21019111,SoftBank Robotics Group,Q21019111,,Japan,,2011-01-01,,Tokyo,,,SoftBank Group,wikidata_ownership_discovery
+Q1928814,PeopleSoft,Q1928814,Oracle on-premises suite of enterprise applications software,United States,software development,1987-01-01,,California,,,Oracle Corporation,wikidata_ownership_discovery
+Q3749167,Fox International Channels Italy,Q3749167,,Italy,,2004-01-01,,Rome,,,The Walt Disney Company,wikidata_ownership_discovery
+Q164203,VirusTotal,Q164203,cybersecurity website,Spain,computer security,2004-06-01,,Málaga,,,Chronicle,wikidata_ownership_discovery
+Q319515,Converse,Q319515,American shoe company and brand,United States,shoe,1910-01-01,Marquis Mills Converse,Boston,,,Nike,wikidata_ownership_discovery
+Q138109,Baume et Mercier,Q138109,Swiss luxury watchmaker,Switzerland,jewelry,1830-01-01,,Geneva,,,Richemont,wikidata_ownership_discovery
+Q1075391,Chloé,Q1075391,French fashion house created by Gaby Aghion,France,Wholesale trade (business-to-business) of clothing and footwear,1952-01-01,Gaby Aghion,Paris,,,Richemont,wikidata_ownership_discovery
+Q166561,Google Fiber,Q166561,Broadband network from Alphabet in the United States,United States,,2010-02-10,,,,,Alphabet Inc.,wikidata_ownership_discovery
+Q102279854,Times Media,Q102279854,British publisher (1966-),United Kingdom,,1966-12-22,Roy Thomson,,,,News UK,wikidata_ownership_discovery
+Q219885,Google Videos,Q219885,a video search engine from Google,,,2005-01-25,,,,,,wikidata_ownership_discovery
+Q371973,Bill Gates's house,Q371973,building,United States,,,,,,,,wikidata_ownership_discovery
+Q806626,Bank Central Asia,Q806626,Indonesian company,Indonesia,economics of banking,1955-10-10,Sudono Salim,Jakarta,24508,Indonesia Stock Exchange,,wikidata_ownership_discovery
+Q844992,Dodgeball,Q844992,company,,,2000-01-01,Dennis Crowley,,,,,wikidata_ownership_discovery
+Q947870,Torre Latinoamericana,Q947870,tower in Mexico City,Mexico,,1956-01-01,,,,,,wikidata_ownership_discovery
+Q1062711,Games for Windows,Q1062711,trademark,United States,,2006-11-08,,,,,,wikidata_ownership_discovery
+Q1122325,Gears,Q1122325,Google software,,,2007-05-31,,,,,,wikidata_ownership_discovery
+Q1137991,Thomas Pink,Q1137991,British shirtmaking company,United Kingdom,clothing industry,1984-01-01,,London,,,,wikidata_ownership_discovery
+Q1427761,Indian Wells Tennis Garden,Q1427761,"tennis venue in Indian Wells, California, USA",United States,,2014-03-03,,,,,,wikidata_ownership_discovery
+Q2736257,Google Voice Search,Q2736257,product that allows speech input to Google Search,,,,,,,,,wikidata_ownership_discovery
+Q2932911,Caffè Cova,Q2932911,"Italian pastry shop, delicatessen and coffeehouse",Italy,,,,,,,,wikidata_ownership_discovery
+Q3022257,Demotix,Q3022257,UK photo agency,United Kingdom,,2009-01-01,,London,,,,wikidata_ownership_discovery
+Q3110761,Google Offers,Q3110761,former Google online service,,,2011-01-01,,,,,,wikidata_ownership_discovery
+Q3173864,Patou,Q3173864,French fashion house,France,,1914-01-01,Jean Patou,Paris,,,,wikidata_ownership_discovery
+Q3630287,Google Image Labeler,Q3630287,feature in Google Images,,,,,,,,,wikidata_ownership_discovery
+Q3835206,Live Search Academic,Q3835206,web search engine for scholarly literature,,,,,,,,,wikidata_ownership_discovery
+Q4385596,java.net,Q4385596,defunct Java technology related community website with a web-based source code repository for Java projects,,,2003-01-01,,,,,,wikidata_ownership_discovery
+Q4740860,Q4740860,Q4740860,online music service,,,2007-09-25,,,,,,wikidata_ownership_discovery
+Q5144792,Colgin Cellars,Q5144792,"winery in Napa Valley, California, US",United States,,,,,,,,wikidata_ownership_discovery
+Q7249173,Project Kenai,Q7249173,software-publishing website,,,2008-09-17,,,,,,wikidata_ownership_discovery
+Q7488584,"Shangri-La Hotel, Tokyo",Q7488584,"hotel in Tokyo, Japan",Japan,,2009-01-01,,,,,,wikidata_ownership_discovery
+Q7736010,The Gazette,Q7736010,"weekly newspaper in Gaithersburg, Maryland, United States (1959-2015)",United States,,1959-01-01,,Gaithersburg,,,,wikidata_ownership_discovery
+Q13197861,Sky Sport,Q13197861,Italian television channels,Italy,,2003-07-31,,,,,,wikidata_ownership_discovery
+Q17023100,Koubei,Q17023100,Chinese website,People's Republic of China,,2004-06-01,,,,,,wikidata_ownership_discovery
+Q17625342,Claro Sports,Q17625342,sports television channel based in Mexico,Brazil,,,,Mexico City,,,,wikidata_ownership_discovery
+Q19844347,Star Series,Q19844347,,,,,,Atlanta,,,,wikidata_ownership_discovery
+Q22079686,L1 Energy,Q22079686,British oil and gas investment company,,petroleum industry,2015-01-01,,,,,,wikidata_ownership_discovery
+Q25422520,Google Nearline,Q25422520,Internet service,,,,,,,,,wikidata_ownership_discovery
+Q130729,Turn 10 Studios,Q130729,American video game developer,United States,video game industry,2001-01-01,,Redmond,,,Microsoft,wikidata_ownership_discovery
+Q1809448,Whole Foods Market,Q1809448,American supermarket chain specializing in natural and organic foods,United States,food industry,1980-09-20,John Mackey,Austin,91000,Nasdaq,Amazon,wikidata_ownership_discovery
+Q98081129,Twitch Interactive,Q98081129,Amazon subsidiary company that operates Twitch.tv,United States,Internet industry,2006-09-18,Kyle Vogt,San Francisco,,,Amazon,wikidata_ownership_discovery
+Q7603552,State Street Global Advisors,Q7603552,global investment management division of State Street Corporation,,financial services,1978-01-01,,Boston,2500,,State Street Corporation,wikidata_ownership_discovery
+Q60712119,PPF TMT Holdco 1,Q60712119,Netherlandese holding company,Netherlands,,,,Amsterdam,,,PPF Group,wikidata_ownership_discovery
+Q116053737,PPF Industrial Holding,Q116053737,Netherlandese holding company,Netherlands,,2018-01-01,,Amsterdam,,,PPF Group,wikidata_ownership_discovery
+Q16967691,Press Play,Q16967691,game development studio,Denmark,video game industry,2006-01-01,,Copenhagen,,,Xbox Game Studios,wikidata_ownership_discovery
+Q30922503,SB Cloud,Q30922503,,Japan,,2016-01-26,,,,,SoftBank Group,wikidata_ownership_discovery
+Q2895769,Benefit Cosmetics,Q2895769,American cosmetics company,,cosmetics industry,1976-01-01,,San Francisco,,,LVMH,wikidata_ownership_discovery
+Q116736440,Indiawin Sports,Q116736440,"subsidiary of Reliance industries, India",India,,,,,,,Reliance Industries Limited,wikidata_ownership_discovery
+Q213602,Google Street View,Q213602,technology featured in Google Maps and Google Earth that provides panoramic views from positions along many streets in the world,,,2007-01-01,,,,,,wikidata_ownership_discovery
+Q305910,iGoogle,Q305910,customizable start page or personal web portal by Google,,,,,,,,,wikidata_ownership_discovery
+Q352773,AddThis,Q352773,social bookmarking service,United States,,2006-01-01,,Vienna,,,,wikidata_ownership_discovery
+Q420953,Air Jordan,Q420953,"brand of shoes and athletic clothing designed, owned, and produced for Michael Jordan by Nike",United States,fashion,1984-01-01,,,,,,wikidata_ownership_discovery
+Q683814,Codex Leicester,Q683814,scientific manuscript by Leonardo da Vinci,,,,,,,,,wikidata_ownership_discovery
+Q864889,Microsoft OneDrive,Q864889,cloud storage and file synchronization service from Microsoft,,,2007-08-01,,,,,,wikidata_ownership_discovery
+Q1059233,Kinder Chocolate,Q1059233,Brand of chocolate bars,Germany,,1968-01-01,,,,,,wikidata_ownership_discovery
+Q1090405,Château Cheval Blanc,Q1090405,wine producer in Saint-Émilion in the Bordeaux wine region of France,France,,,,,,,,wikidata_ownership_discovery
+Q1174202,Sky TG24,Q1174202,Italian national television channel,Italy,journalism,2003-08-31,,Rome,,,,wikidata_ownership_discovery
+Q1575434,Metaweb,Q1575434,company,United States,data management,2005-01-01,Veda Hlubinka-Cook,San Francisco,,,,wikidata_ownership_discovery
+Q2067785,Google Alerts,Q2067785,service by Google,,,,,,,,,wikidata_ownership_discovery
+Q2617469,.free,Q2617469,top-level Internet domain,,,,,,,,,wikidata_ownership_discovery
+Q3400976,Microsoft PowerToys,Q3400976,Wikipedia overview article about a set of freeware system utilities developed by Microsoft,,,,,,,,,wikidata_ownership_discovery
+Q3481407,Shangri-La Hotel Paris,Q3481407,luxury hotel in Paris,France,,1892-01-01,,,,,,wikidata_ownership_discovery
+Q4545920,10//2,Q4545920,Nike clothing line,,,,,,,,,wikidata_ownership_discovery
+Q4848455,Baillie Gifford,Q4848455,investment management firm,United Kingdom,investment management,1908-01-01,,Edinburgh,,,,wikidata_ownership_discovery
+Q5476545,Fox,Q5476545,Greek TV channel,Greece,,2012-10-01,,Athens,,,,wikidata_ownership_discovery
+Q5477218,Foxstar Productions,Q5477218,television production subsidiary of News Corporation,,television studio,1993-01-01,Kevin Burns,Los Angeles,,,,wikidata_ownership_discovery
+Q7227153,Q7227153,Q7227153,,,,,,,,,,wikidata_ownership_discovery
+Q7663628,System Center Advisor,Q7663628,software as a service offering from Microsoft Corporation,,,,,,,,,wikidata_ownership_discovery
+Q7948665,WDYL,Q7948665,search engine from Google,,,2011-01-01,,,,,,wikidata_ownership_discovery
+Q12010467,Weibo Corporation,Q12010467,Chinese social network company,People's Republic of China,Internet,2010-01-01,,Beijing,,Nasdaq,,wikidata_ownership_discovery
+Q16851797,Cape Mentelle Vineyards,Q16851797,Western Australian winery,Australia,,1970-01-01,,Western Australia,,,,wikidata_ownership_discovery
+Q16927666,Google Traffic,Q16927666,feature on Google Maps,,,,,,,,,wikidata_ownership_discovery
+Q20573011,.gle,Q20573011,generic top-level Internet domain,,,2014-01-01,,,,,,wikidata_ownership_discovery
+Q28000367,Lift Labs,Q28000367,,United States,,,,San Francisco,,,,wikidata_ownership_discovery
+Q30321616,Altaba,Q30321616,"American investment company, formerly known as Yahoo Inc.",United States,investment management,1995-01-01,,New York City,,Nasdaq,,wikidata_ownership_discovery
+Q48596158,Amazon Spheres,Q48596158,Amazon employee lounge and workspace in Seattle,United States,,,,,,,,wikidata_ownership_discovery
+Q96379480,Gigafactory Texas,Q96379480,"Tesla car factory in Travis County, Texas, United States",United States,,,Tesla,,,,,wikidata_ownership_discovery
+Q356,Google+,Q356,defunct social networking service,United States,,2011-06-28,Bradley Horowitz,,,,,wikidata_ownership_discovery
+Q11822675,ArcelorMittal Poland,Q11822675,,Poland,,2002-01-01,,Dąbrowa Górnicza,12584,,ArcelorMittal,wikidata_ownership_discovery
+Q908662,Dimension Films,Q908662,American film industry organization,United States,,1992-01-01,Bob Weinstein,New York City,,,Lantern Entertainment,wikidata_ownership_discovery
+Q5086126,Charlotte Russe,Q5086126,American clothing store chain,United States,retail,1975-01-01,,San Diego,2069,,YM Inc,wikidata_ownership_discovery
+Q378698,Jaeger-LeCoultre,Q378698,Swiss luxury watches and clocks manufactured since 1833,Switzerland,watchmaker,1833-01-01,,Le Sentier,,,Richemont,wikidata_ownership_discovery
+Q12391713,Lefties,Q12391713,"clothing retailer, part of the Spanish Inditex group",Spain,textile industry,,,Tordera,,,Inditex,wikidata_ownership_discovery
+Q4048220,Revolution Analytics,Q4048220,statistical software company,United States,list of statistical packages,2007-01-01,,Mountain View,,,Microsoft,wikidata_ownership_discovery
+Q19758689,Google Store,Q19758689,online hardware retailer operated by Google,,retail,2015-03-11,,,,,Google,wikidata_ownership_discovery
+Q116933,VK,Q116933,social networking service from Russia,Russia,,2006-10-10,Lev Leviev,Singer House,,,,wikidata_ownership_discovery
+Q136469,Q136469,Q136469,e-book reading device,,,,,,,,,wikidata_ownership_discovery
+Q219136,Outlook.com,Q219136,Microsoft free web-based email service,,,1996-07-04,,,,,,wikidata_ownership_discovery
+Q239516,Panoramio,Q239516,website,Spain,,2005-10-03,,,,,,wikidata_ownership_discovery
+Q246157,Corbel,Q246157,typeface,,,,,,,,,wikidata_ownership_discovery
+Q246962,Colorado Mammoth,Q246962,National Lacrosse League franchise,United States,,2003-01-01,,Denver,,,,wikidata_ownership_discovery
+Q307468,bTV,Q307468,Bulgarian television station,Bulgaria,television,2000-06-01,,Sofia,,,,wikidata_ownership_discovery
+Q526963,BMW Headquarters,Q526963,"Munich, Germany landmark serving as world headquarters for the Bavarian automaker BMW",Germany,,1972-01-01,,,,,,wikidata_ownership_discovery
+Q641542,Microsoft account,Q641542,user account that provides access to Microsoft-owned services,,,,,,,,,wikidata_ownership_discovery
+Q649632,Dharavi,Q649632,large slum and administrative ward in Mumbai,India,,,,,,,,wikidata_ownership_discovery
+Q688755,A1 Telekom Austria Group,Q688755,Austrian multinational telecommunications company,Austria,telecommunications,1998-01-01,,Vienna,,Wiener Boerse AG,,wikidata_ownership_discovery
+Q976396,Los Angeles Clippers,Q976396,American professional basketball team,United States,,1970-01-01,,Los Angeles,,,,wikidata_ownership_discovery
+Q1200698,Le Bon Marché,Q1200698,"luxury department store in the 7ᵗʰ arrondissement of Paris, France",France,retail,1838-01-01,Aristide Boucicaut,,,,,wikidata_ownership_discovery
+Q1537673,Google Contacts,Q1537673,Google's contact management tool,,,,,,,,,wikidata_ownership_discovery
+Q1827543,Google Chrome Experiments,Q1827543,online showroom of web browser based experiments,,,,,,,,,wikidata_ownership_discovery
+Q2274634,Getlink,Q2274634,"European private company, Channel Tunnel infrastructure concessionaire until 2086",France,transport,1986-08-13,,Paris,3539,Euronext,,wikidata_ownership_discovery
+Q2547997,Windows Live Call,Q2547997,,,,,,,,,,wikidata_ownership_discovery
+Q2611367,Windows Live Web Messenger,Q2611367,browser-based instant messaging 2004–2008,,,,,,,,,wikidata_ownership_discovery
+Q2889043,Bing Webmaster Center,Q2889043,a tool to provide better indexing and search performance of websites on Bing,,,2009-01-01,,,,,,wikidata_ownership_discovery
+Q4039596,google.by,Q4039596,localised site for Google Search in Belarus,Belarus,,2009-01-01,,,,,,wikidata_ownership_discovery
+Q4045248,NetSuite,Q4045248,American cloud-based business management software company,United States,cloud computing,1998-01-01,,Austin,4603,New York Stock Exchange,,wikidata_ownership_discovery
+Q4745956,Amevi,Q4745956,motor yacht built in 2007,Marshall Islands,,,,,,,,wikidata_ownership_discovery
+Q4807249,Askville,Q4807249,user-driven research site (2006-2013),,,2006-01-01,,,,,,wikidata_ownership_discovery
+Q4836736,bTV Comedy,Q4836736,Bulgarian television channel,Bulgaria,,2005-01-01,,,,,,wikidata_ownership_discovery
+Q6312959,junglee.com,Q6312959,Amazon India,,e-commerce,2012-01-01,,,,,,wikidata_ownership_discovery
+Q7093962,Onitsuka Tiger,Q7093962,Sports-fashion brands under ASICS,Japan,footwear,1949-01-01,,,,,,wikidata_ownership_discovery
+Q7991386,What They Play,Q7991386,video game-centric website,,,2007-01-01,,,,,,wikidata_ownership_discovery
+Q15930736,NetEase Mail,Q15930736,email service by NetEase,,,2000-10-01,,,,,,wikidata_ownership_discovery
+Q21064707,White Pearl,Q21064707,sail-assisted motor yacht built in Kiel by Nobiskrug,Bermuda,,,,,,,,wikidata_ownership_discovery
+Q106830328,Officine Universelle Buly,Q106830328,French beauty and cosmetics brand,,,,,,,,,wikidata_ownership_discovery
+Q125181634,Chengxin Lithium Group,Q125181634,Chinese lithium company,People's Republic of China,metallurgy,2001-12-29,,Shenzhen,,Shenzhen Stock Exchange,,wikidata_ownership_discovery
+Q364,GitHub,Q364,hosting service for software projects using Git,United States,,2007-10-19,P. J. Hyett,San Francisco,,,,wikidata_ownership_discovery
+Q12020,Google News,Q12020,news aggregator and app developed by Google,United States,,2002-09-01,,,,,,wikidata_ownership_discovery
+Q4048134,Reflexive Entertainment,Q4048134,American video game developer,United States,video game industry,1997-01-01,,Lake Forest,,,Amazon,wikidata_ownership_discovery
+Q699529,Moët & Chandon,Q699529,"French fine winery, Epernay",France,fabrication of effervescent wines,1743-01-01,Claude Moët,Épernay,,,LVMH,wikidata_ownership_discovery
+Q980908,Champagne Mercier,Q980908,business,France,,1858-01-01,Eugène Mercier,Épernay,,,LVMH,wikidata_ownership_discovery
+Q2056628,Acqua di Parma,Q2056628,Italian luxury fragrance and cosmetics company,Italy,cosmetics industry,1916-01-01,,Milan,,,LVMH,wikidata_ownership_discovery
+Q3365049,Parfums Givenchy,Q3365049,French brand of perfumes and cosmetics,France,,1952-01-01,Hubert de Givenchy,Levallois-Perret,,,LVMH,wikidata_ownership_discovery
+Q495107,Fox Life,Q495107,international television channel,Serbia,,2004-01-01,,,,,News Corporation,wikidata_ownership_discovery
+Q18388687,Lift London,Q18388687,video game developer,,video game industry,2012-11-05,,London,,,Xbox Game Studios,wikidata_ownership_discovery
+Q285161,iRobot,Q285161,American technology company that produces consumer and military robots,United States,robotics,1990-01-01,Colin Angle,Bedford,,Nasdaq,Shenzhen Picea Robotics,wikidata_ownership_discovery
+Q15330,Waymo,Q15330,autonomous car technology company,United States,taxi service,2016-12-13,Sebastian Thrun,Mountain View,2500,,Alphabet Inc.,wikidata_ownership_discovery
+Q171186,Blogger,Q171186,social network and blogging platform by Google,United States,,1999-08-23,Pyra Labs,,,,Google,wikidata_ownership_discovery
+Q31327320,Microsoft s.r.o.,Q31327320,"Czech company, subsidiary of Microsoft Corporation",Czech Republic,software industry,1992-09-18,,Prague,222,,Microsoft,wikidata_ownership_discovery
+Q131910,Viva Engage,Q131910,enterprise social networking service,United States,,2008-09-01,David Sacks,San Francisco,,,,wikidata_ownership_discovery
+Q185179,Knol,Q185179,Google publishing project (2007–2011),,,2007-01-01,,,,,,wikidata_ownership_discovery
+Q308993,NeXT,Q308993,American computer company founded by Steve Jobs (1985–1997),United States,software industry,1985-06-20,Steve Jobs,Palo Alto,,,,wikidata_ownership_discovery
+Q473873,Vevo,Q473873,American video hosting service,,,2009-12-08,,New York City,,,,wikidata_ownership_discovery
+Q505275,Capital Group Companies,Q505275,financial services company from the United States,United States,financial services,1931-01-01,Jonathan Bell Lovelace,Los Angeles,7000,,,wikidata_ownership_discovery
+Q572134,Brooklyn Nets,Q572134,American professional basketball team,United States,,1967-01-01,,Brooklyn,,,,wikidata_ownership_discovery
+Q658148,Hotmail Calendar,Q658148,,,,,,,,,,wikidata_ownership_discovery
+Q841814,Windows Live,Q841814,former brand name for Microsoft online services,,,,,,,,,wikidata_ownership_discovery
+Q1196231,Government Pension Fund Global,Q1196231,Norwegian sovereign wealth fund,Norway,,2006-01-01,,,,,,wikidata_ownership_discovery
+Q1424622,Google Answers,Q1424622,website (2002-2006),,,2002-01-01,,,,,,wikidata_ownership_discovery
+Q1656230,Phillips 66,Q1656230,American energy and logistics company,United States,petroleum industry,1927-01-01,,Westchase,,New York Stock Exchange,,wikidata_ownership_discovery
+Q1806967,Ruinart,Q1806967,French champagne house based in Reims,France,fabrication of effervescent wines,1729-01-01,Nicolas Irénée Ruinart,Épernay,,,,wikidata_ownership_discovery
+Q2118736,MSN Groups,Q2118736,Legacy Social-Networking service provided by MSN,,,1995-01-01,,,,,,wikidata_ownership_discovery
+Q2605933,Google Hacking Database,Q2605933,,,,,,,,,,wikidata_ownership_discovery
+Q2968952,Q2968952,Q2968952,,France,,,,,,,,wikidata_ownership_discovery
+Q3238742,Google Bookmarks,Q3238742,defunct online bookmarking service (2005–2021),,,2005-10-10,,,,,,wikidata_ownership_discovery
+Q3295867,The Coca-Cola Company,Q3295867,American multinational beverage corporation,United States,fast-moving consumer goods,1886-05-08,Asa Griggs Candler,Atlanta,69700,New York Stock Exchange,,wikidata_ownership_discovery
+Q4044236,Microsoft Popfly,Q4044236,defunct mashup website,,,2007-05-18,,,,,,wikidata_ownership_discovery
+Q4928189,Bloomberg Law,Q4928189,online legal research service,United States,,2009-01-01,,,,,,wikidata_ownership_discovery
+Q5427397,FX,Q5427397,Asian entertainment channel of FX Networks,Hong Kong,,2004-01-01,,,,,,wikidata_ownership_discovery
+Q5476561,Fox,Q5476561,TV channel in the UK and Ireland,United Kingdom,,2004-01-01,,,,,,wikidata_ownership_discovery
+Q6717849,MSN Music,Q6717849,part of MSN's web services,,,,,,,,,wikidata_ownership_discovery
+Q10851366,LOFTER,Q10851366,social network and blogging platform by Netease,,,,,,,,,wikidata_ownership_discovery
+Q16338891,Fox Sports,Q16338891,Italian sports TV station,Italy,,,,Rome,,,,wikidata_ownership_discovery
+Q19871679,Bulgari Hotel and Residences,Q19871679,"luxury hotel in Knightsbridge, London",United Kingdom,,2012-01-01,,,,,,wikidata_ownership_discovery
+Q24963168,Himalaya Capital,Q24963168,Seattle investment firm,United States,,1997-01-01,Li Lu,Seattle,,,,wikidata_ownership_discovery
+Q43774968,Fox Sports Peru,Q43774968,Localised Fox Sports channel broadcasting in Peru,Peru,,,,,,,,wikidata_ownership_discovery
+Q85727717,One Medical,Q85727717,American healthcare company,United States,health care industry,2007-01-01,,San Francisco,,Nasdaq,,wikidata_ownership_discovery
+Q41574,PL/SQL,Q41574,"One of the technologies in Oracle Database, a programming language that combines SQL syntax",,,1992-01-01,,,,,,wikidata_ownership_discovery
+Q224599,Powerset,Q224599,company,United States,,2005-01-01,Barney Pell,San Francisco,,,Microsoft,wikidata_ownership_discovery
+Q27676067,Amazon Go,Q27676067,chain of grocery stores operated by Amazon.com,United States,retail,2016-12-05,Amazon,Seattle,,,Amazon,wikidata_ownership_discovery
+Q642408,Colorado Rapids,Q642408,"soccer club in Commerce City, Colorado, USA",United States,,1995-01-01,,Commerce City,,,Major League Soccer,wikidata_ownership_discovery
+Q56348898,Microsoft Casual Games,Q56348898,video game developer,United States,video game industry,,,Redmond,,,Xbox Game Studios,wikidata_ownership_discovery
+Q926575,Fendi,Q926575,Italian enterprise and fashion house,Italy,fashion,1925-01-01,,Rome,,,LVMH,wikidata_ownership_discovery
+Q1011981,Google China,Q1011981,Chinese subsidiary of Google LLC,People's Republic of China,Internet,2005-01-01,,Zhongguancun,,,Google Ireland Holdings Unlimited Company,wikidata_ownership_discovery
+Q1340362,Radio Classique,Q1340362,radio station in France,France,,1983-01-01,,,,,Groupe Les Echos,wikidata_ownership_discovery
+Q3067564,New World Pictures,Q3067564,American film production and distribution company,United States,cinematography,1970-01-01,Gene Corman,Atlanta,,,Fox Corporation,wikidata_ownership_discovery
+Q182496,Microsoft Bing,Q182496,web search engine from Microsoft,United States,,2009-06-03,,,,,,wikidata_ownership_discovery
+Q201653,SoftBank Group,Q201653,Japanese company,Japan,telecommunications,1981-09-03,Masayoshi Son,Minato,68402,Tokyo Stock Exchange,,wikidata_ownership_discovery
+Q334204,Morgan Stanley,Q334204,U.S. investment bank,United Kingdom,financial services,1924-01-01,Richard Samuel Reynolds Jr.,New York City,80006,New York Stock Exchange,,wikidata_ownership_discovery
+Q522563,Windows Live Admin Center,Q522563,,,,,,,,,,wikidata_ownership_discovery
+Q694178,Googleplex,Q694178,"building complex in California, United States",United States,,,Larry Page,,,,,wikidata_ownership_discovery
+Q699614,BMW Welt,Q699614,"show room in Munich, Germany",Germany,,,,,,,,wikidata_ownership_discovery
+Q703212,BMW Museum,Q703212,museum in Germany,Germany,,1972-01-01,,,,,,wikidata_ownership_discovery
+Q744149,Wells Fargo,Q744149,American multinational banking and financial services company,United States,economics of banking,1852-01-01,Henry Wells,San Francisco,150500,New York Stock Exchange,,wikidata_ownership_discovery
+Q848985,Microsoft Developer Network,Q848985,Microsoft forum for Developers and testers,,,1992-06-01,,,,,,wikidata_ownership_discovery
+Q1138257,Google Map Maker,Q1138257,colaborar,,,2008-06-01,,Mountain View,,,,wikidata_ownership_discovery
+Q1628791,Amazon CloudFront,Q1628791,content delivery network,,,2008-11-18,,,,,,wikidata_ownership_discovery
+Q2095955,The Courier-Mail,Q2095955,daily tabloid newspaper published in Brisbane,Australia,,1846-01-01,,Brisbane,,,,wikidata_ownership_discovery
+Q2452519,Google Friend Connect,Q2452519,social networkin,,,,,,,,,wikidata_ownership_discovery
+Q2493781,Bitbucket,Q2493781,web-based hosting service for software development projects,,,2008-01-01,,Sydney,,,,wikidata_ownership_discovery
+Q2737647,Pyra Labs,Q2737647,American company,United States,,1999-01-01,Meg Hourihan,San Francisco,,,,wikidata_ownership_discovery
+Q3943701,Sky Brasil,Q3943701,direct broadcast satellite company,Brazil,telecommunications,1996-01-01,Roberto Marinho,Santana de Parnaíba,,,,wikidata_ownership_discovery
+Q4860420,Barely Political,Q4860420,former comedy YouTube channel,,,2007-01-01,,,,,,wikidata_ownership_discovery
+Q5090112,Chelsea Market,Q5090112,multi-use building in New York City,United States,,,,,,,,wikidata_ownership_discovery
+Q5468821,Forest City Realty Trust,Q5468821,real estate management and development company,United States,real estate investment trust,1920-01-01,,Terminal Tower,,New York Stock Exchange,,wikidata_ownership_discovery
+Q5476691,Fox Family Movies,Q5476691,defunct Asian family movie channel,Hong Kong,,2010-01-01,,Hong Kong,,,,wikidata_ownership_discovery
+Q5476820,Fox Movie Channel,Q5476820,American TV channel,United States,,1994-01-01,,,,,,wikidata_ownership_discovery
+Q5476840,Fox Movies Premium,Q5476840,Hong Kong based English movies channel,,,2012-01-01,,,,,,wikidata_ownership_discovery
+Q5769598,Hired Gun,Q5769598,video game developer,United States,video game industry,,,Redmond,,,,wikidata_ownership_discovery
+Q6547045,like.com,Q6547045,price comparison website,,e-commerce,2006-11-08,,,,,,wikidata_ownership_discovery
+Q7493603,Shelfari,Q7493603,defunct social cataloging website for books,United States,,2006-10-01,,Seattle,,,,wikidata_ownership_discovery
+Q7854718,Q7854718,Q7854718,note-taking service developed by Google,,,2013-03-20,,,,,,wikidata_ownership_discovery
+Q15023900,Lifescape,Q15023900,software publisher bought by Google,,,,,,,,,wikidata_ownership_discovery
+Q24063850,.NET My Services,Q24063850,abandoned collection of XML-based Web services by Microsoft for storing and retrieving information,,,,,,,,,wikidata_ownership_discovery
+Q25352517,FX,Q25352517,Indian television channel,India,,,,,,,,wikidata_ownership_discovery
+Q32049814,Telegram FZ-LLC,Q32049814,non-profit organization; Telegram messaging service operator,United Arab Emirates,software industry,2013-01-01,,Dubai Media City,15,,,wikidata_ownership_discovery
+Q106466453,Chelton Properties,Q106466453,British Virgin Islands holding company,British Virgin Islands,,,,,,,,wikidata_ownership_discovery
+Q2005,Q2005,Q2005,high-level programming language,,,1995-12-04,,,,,,wikidata_ownership_discovery
+Q318128,AbeBooks,Q318128,online book seller,Germany,e-commerce,1995-01-01,,Düsseldorf,,,Amazon,wikidata_ownership_discovery
+Q765389,Lionhead Studios,Q765389,British video game developer,United Kingdom,video game industry,1996-01-01,Steve Jackson,Surrey,,,Xbox Game Studios,wikidata_ownership_discovery
+Q5476817,Q5476817,Q5476817,German recording label,Germany,,2000-01-01,,Berlin,,,News Corporation,wikidata_ownership_discovery
+Q788231,Massimo Dutti,Q788231,multinational clothing retailer from Spain,Spain,retail,1985-01-01,,Arteixo,10000,,Inditex,wikidata_ownership_discovery
+Q271982,Google Ads,Q271982,online advertising platform owned by Google,,,2000-10-24,,,,,Google,wikidata_ownership_discovery
+Q6784797,Massive Incorporated,Q6784797,subsidiary of Microsoft that implements dynamic advertising in video games,,advertising,2002-01-01,,New York City,,,Microsoft,wikidata_ownership_discovery
+Q162954,Denver Nuggets,Q162954,American basketball team,United States,,1967-01-01,,Denver,,,,wikidata_ownership_discovery
+Q187063,Lanai,Q187063,"island in Hawaii, USA",United States,,,,,,,,wikidata_ownership_discovery
+Q306585,Channel V,Q306585,music channel,Hong Kong,,1994-01-01,,Hong Kong,,,,wikidata_ownership_discovery
+Q330120,Carolina Panthers,Q330120,"National Football League franchise in Charlotte, North Carolina",United States,,1993-10-26,,,,,,wikidata_ownership_discovery
+Q796603,BMW Motorrad World Endurance,Q796603,FIM Endurance World Championship motorcycle racing team,Germany,,2007-01-01,,Munich,,,,wikidata_ownership_discovery
+Q849363,The Vanguard Group,Q849363,American investment management company,United States,financial services,1975-05-01,John C. Bogle,Malvern,15000,,,wikidata_ownership_discovery
+Q1018081,Butterfinger,Q1018081,candy bar,,,1923-01-01,,,,,,wikidata_ownership_discovery
+Q1143917,Meizu,Q1143917,Chinese consumer electronics company,People's Republic of China,electronics industry,2003-01-01,Jack Wong,Zhuhai,,,,wikidata_ownership_discovery
+Q1156115,Windows Live Home,Q1156115,Computer software,,,,,,,,,wikidata_ownership_discovery
+Q1296464,Google Health,Q1296464,"division of Google, dealing with personal health information",,,2008-05-20,,,,,,wikidata_ownership_discovery
+Q1433417,Google Shopping,Q1433417,Internet marketplace operated by Google,United States,e-commerce,2002-12-12,,,,,,wikidata_ownership_discovery
+Q1803765,Yogurette,Q1803765,,,,1970-01-01,,,,,,wikidata_ownership_discovery
+Q2327932,Google Moon,Q2327932,,,,2005-07-01,,,,,,wikidata_ownership_discovery
+Q2377451,Star Channel,Q2377451,Spanish television channel,Spain,,,,,,,,wikidata_ownership_discovery
+Q3110754,Google Catalogs,Q3110754,shopping application for tablet computers,,,,,,,,,wikidata_ownership_discovery
+Q3773423,Google Public Data Explorer,Q3773423,service by Google,,,,,,,,,wikidata_ownership_discovery
+Q4836021,BMW Brilliance,Q4836021,"automobile manufacturing company headquartered in Shenyang, China",,automotive industry,2003-05-23,,Shenyang,3900,,,wikidata_ownership_discovery
+Q5289839,Domaine Chandon,Q5289839,winery in California,United States,,1973-01-01,,,,,,wikidata_ownership_discovery
+Q6738851,Makati Shangri-La,Q6738851,"hotel in Makati, Philippines",Philippines,,1993-01-01,,,,,,wikidata_ownership_discovery
+Q7390014,SF Broadcasting,Q7390014,American media company,,terrestrial television,1994-03-01,,United States,,,,wikidata_ownership_discovery
+Q7953259,WNBP,Q7953259,"Bloomberg Radio station in Newburyport, Massachusetts, United States",United States,,1957-01-01,,,,,,wikidata_ownership_discovery
+Q9303048,Microsoft Vine,Q9303048,,,,2009-04-29,,United States,,,,wikidata_ownership_discovery
+Q17994474,FOX Life,Q17994474,,Spain,,,,,,,,wikidata_ownership_discovery
+Q19840749,"Shangri-La Hotel, Bangkok",Q19840749,"hotel in Bangkok, Thailand",Thailand,,1986-01-01,,,,,,wikidata_ownership_discovery
+Q19844315,Star Classics,Q19844315,,,,,,Atlanta,,,,wikidata_ownership_discovery
+Q21614062,Google Fi,Q21614062,mobile virtual network operator owned by Google,United States,,,,,,,,wikidata_ownership_discovery
+Q22079560,YourTV,Q22079560,television channel,,,2015-01-01,,,,,,wikidata_ownership_discovery
+Q25245121,Bloomberg Radio,Q25245121,business news radio network,,,1993-01-01,,New York City,,,,wikidata_ownership_discovery
+Q56512593,Google Dataset Search,Q56512593,search engine for datasets,,,2018-09-05,,,,,,wikidata_ownership_discovery
+Q96405817,SkyRail Bahia,Q96405817,former transport company in Brazil,Brazil,railway,,,Salvador,,,,wikidata_ownership_discovery
+Q110544181,Google Bus,Q110544181,shuttle bus service for Google employees in the San Francisco Bay Area,United States,,,,,,,,wikidata_ownership_discovery
+Q136461484,Vantor,Q136461484,space technology company,United States,,2025-10-01,,Westminster,,,,wikidata_ownership_discovery
+Q137710657,Dragonfly,Q137710657,2024 superyacht by Lürssen,,,,,,,,,wikidata_ownership_discovery
+Q139556071,Q139556071,Q139556071,,France,,,,Marseille,,,,wikidata_ownership_discovery
+Q1663991,Woot,Q1663991,company,United States,retail,2004-01-01,,Carrollton,,,Amazon,wikidata_ownership_discovery
+Q1000428,MySQL AB,Q1000428,Swedish company,Sweden,software industry,2001-01-01,David Axmark,Solna Municipality,400,,Sun Microsystems,wikidata_ownership_discovery
+Q471891,De Beers,Q471891,"International corporation that specialises in diamond exploration, diamond mining, diamond retail, rough diamond sales and industrial diamond manufacturing",South Africa,trade,1888-01-01,Cecil John Rhodes,London,20000,,Anglo American plc,wikidata_ownership_discovery
+Q1330945,Champagne Krug,Q1330945,French champagne brand,France,food industry,1843-01-01,,Reims,,,LVMH,wikidata_ownership_discovery
+Q130744,Playground Games,Q130744,British video game developer,United Kingdom,video game industry,2009-01-01,,England,175,,Xbox Game Studios,wikidata_ownership_discovery
+Q683102,Thorntons,Q683102,British confectionery company,United Kingdom,food industry,1911-01-01,Joseph William Thornton,Alfreton,,,Ferrero SpA,wikidata_ownership_discovery
+Q18654938,Espérance-Longdoz,Q18654938,former coal mining company in Belgium,Belgium,metal industry,1845-01-01,,Liège,,,ArcelorMittal,wikidata_ownership_discovery
+Q662902,International Watch Company,Q662902,Swiss-based international watch company and brand,Switzerland,horology,1868-01-01,,Schaffhausen,650,,Richemont,wikidata_ownership_discovery
+Q1189112,Nat Geo Music,Q1189112,Italian TV Channel,Singapore,,2007-01-01,,,,,Fox International Channels Italy,wikidata_ownership_discovery
+Q1642605,Rusal,Q1642605,Russian aluminium company,Jersey,metal industry,2000-01-01,Oleg Deripaska,Moscow,64000,Hong Kong Stock Exchange,En+ Group,wikidata_ownership_discovery
+Q10854950,Liberty Ostrava,Q10854950,Czech steel manufacturer,Czech Republic,metal industry,1992-01-01,,Ostrava,3034,Prague Stock Exchange,Liberty Steel Group,wikidata_ownership_discovery
+Q79564,Google Now,Q79564,intelligent personal assistant,,,2012-07-09,,,,,,wikidata_ownership_discovery
+Q207656,Apache Wave,Q207656,software framework for real-time collaborative editing online,,,,,,,,,wikidata_ownership_discovery
+Q213660,LinkedIn,Q213660,American social networking website for people in professional occupations,United States,,2002-01-01,Konstantin Guericke,Sunnyvale,,,,wikidata_ownership_discovery
+Q476786,Google Buzz,Q476786,"social networking, microblogging and messaging tool",,,2010-02-09,Google,,,,,wikidata_ownership_discovery
+Q653927,Swoosh,Q653927,Nike logo,,,1972-01-01,,,,,,wikidata_ownership_discovery
+Q821969,Berluti,Q821969,luxury brand,France,fashion,1895-01-01,Alessandro Berluti,Paris,,,,wikidata_ownership_discovery
+Q863756,Bing Maps,Q863756,web mapping service from Microsoft,United States,,2005-01-01,,,,,,wikidata_ownership_discovery
+Q974700,Google Sky,Q974700,feature for Google Earth and an online sky/outer space viewer,,,2007-08-22,,,,,,wikidata_ownership_discovery
+Q1241260,Ørsted,Q1241260,"integrated energy company based in Fredericia, Denmark",Denmark,energy industry,1972-01-01,,Fredericia,8000,Nasdaq Copenhagen A/S,,wikidata_ownership_discovery
+Q1583780,La Samaritaine,Q1583780,department store,France,retail,1870-03-21,Ernest Cognacq,Paris,,,,wikidata_ownership_discovery
+Q1775265,Arsenal W.F.C.,Q1775265,"women's football club from London, England",United Kingdom,,1987-01-01,,London,,,,wikidata_ownership_discovery
+Q4605228,Google Cloud Storage,Q4605228,cloud storage service offered by Google's Cloud Platform,,,,,,,,,wikidata_ownership_discovery
+Q5476806,FX Life,Q5476806,television channel,,,2008-12-01,,Athens,,,,wikidata_ownership_discovery
+Q5582926,Good Science Studio,Q5582926,American videogame developer,United States,video game industry,2009-01-01,,Redmond,,,,wikidata_ownership_discovery
+Q5583801,Google Workspace Marketplace,Q5583801,Software application marketplace,,,,,,,,,wikidata_ownership_discovery
+Q5583843,Google Help Forums,Q5583843,,,,2001-02-12,,,,,,wikidata_ownership_discovery
+Q5583847,Google Image Swirl,Q5583847,image search enhancing tool,,,,,,,,,wikidata_ownership_discovery
+Q7488588,"Shangri-La Mactan, Cebu",Q7488588,"hotel in Cebu, Philippines",Philippines,,1993-01-01,,,,,,wikidata_ownership_discovery
+Q15524972,Bloomberg TV Indonesia Jakarta,Q15524972,24-hour business news channel in Indonesia,Indonesia,,2013-01-01,,,,,,wikidata_ownership_discovery
+Q17385422,Google Domains,Q17385422,domain registration service offered by Google,,,,,,,,,wikidata_ownership_discovery
+Q18357313,Inbox by Gmail,Q18357313,email service developed by Google,United States,,2014-10-22,,,,,,wikidata_ownership_discovery
+Q20712437,Microsoft Garage,Q20712437,software by Microsoft,,,,,,,,,wikidata_ownership_discovery
+Q75327597,Gigafactory Berlin-Brandenburg,Q75327597,"Factory in Grünheide, Germany",Germany,,,Tesla,Grünheide (Mark),,,,wikidata_ownership_discovery
+Q110553619,Apple corporate shuttle,Q110553619,shuttle bus service for Apple employees in the San Francisco Bay Area,United States,,,,,,,,wikidata_ownership_discovery
+Q118623270,ASICS,Q118623270,lifestyle and sports equipment brand,Japan,,,,,,,,wikidata_ownership_discovery
+Q132225810,Amalar Holding,Q132225810,Czech holding company,Czech Republic,,2023-09-06,,Prague,,,,wikidata_ownership_discovery
+Q135682958,WP Company,Q135682958,US media company,United States,,1947-08-04,,"Washington, D.C.",,,,wikidata_ownership_discovery
+Q9340,Q9340,Q9340,cloud storage and file synchronization service from Google,,,2012-04-24,Google,,,,,wikidata_ownership_discovery
+Q51974,Hamburger SV,Q51974,"German sports club based in Hamburg, with its largest branch being its football department",Germany,,1887-09-29,,Hamburg,,,,wikidata_ownership_discovery
+Q610350,Veuve Clicquot,Q610350,French champagne house,France,alcohol industry,1772-01-01,,Reims,,,LVMH,wikidata_ownership_discovery
+Q1686544,Loro Piana,Q1686544,Italian Luxury Company,Italy,textile industry,1924-01-01,Pietro Loro Piana,Quarona,,,LVMH,wikidata_ownership_discovery
+Q2708181,Van Cleef & Arpels,Q2708181,"French jewellery, watch, and perfume company",France,Agents specialized in the trade of other specific products (French),1896-01-01,,Paris,,,Richemont,wikidata_ownership_discovery
+Q16840677,Berkshire Hathaway Energy,Q16840677,holding company,,petroleum industry,,,Des Moines,,,Berkshire Hathaway,wikidata_ownership_discovery
+Q16937124,Fox Lab,Q16937124,low-profile production sub-division of 20th Television,,,1995-01-01,,,,,News Corporation,wikidata_ownership_discovery
+Q211374,New York Post,Q211374,daily tabloid newspaper (1801-),United States,,1801-01-01,Alexander Hamilton,New York City,,,,wikidata_ownership_discovery
+Q212193,Nutella,Q212193,chocolate hazelnut spread manufactured by Ferrero,Italy,,1964-01-01,,,,,,wikidata_ownership_discovery
+Q288567,iPlanet,Q288567,Software company,,,,,,,,,wikidata_ownership_discovery
+Q478214,Tesla,Q478214,"American automotive, energy storage and solar power company",United States,automotive industry,2003-07-01,Martin Eberhard,Austin,140473,Xetra,,wikidata_ownership_discovery
+Q540202,Google Cloud Print,Q540202,remote printing service run by Google,,,2010-04-16,,,,,,wikidata_ownership_discovery
+Q648625,Google Knowledge Graph,Q648625,knowledge base used by Google to enhance its search engine's results,,,2012-01-01,,,,,,wikidata_ownership_discovery
+Q664672,Google Code Search,Q664672,website,,,2006-01-01,,,,,,wikidata_ownership_discovery
+Q715030,STAR Chinese Channel,Q715030,Taiwanese Mandarin general entertainment television channel,Hong Kong,,1991-01-01,,,,,,wikidata_ownership_discovery
+Q876646,Windows Live Spaces,Q876646,website,,,2004-01-01,,,,,,wikidata_ownership_discovery
+Q958338,Microsoft TechNet,Q958338,Microsoft web portal and web service for IT professionals,,,1998-01-01,,,,,,wikidata_ownership_discovery
+Q978096,BigPark,Q978096,Defunct video game developer,Canada,software development,2007-01-01,,Vancouver,,,,wikidata_ownership_discovery
+Q1113804,Comcast,Q1113804,American multinational telecommunications conglomerate,United States,telecommunications,1963-06-28,Ralph J. Roberts,Philadelphia,,Nasdaq,,wikidata_ownership_discovery
+Q1146863,Live Search,Q1146863,website by Microsoft,,,,,,,,,wikidata_ownership_discovery
+Q1148579,MyNetworkTV,Q1148579,American television syndication service,United States,,2006-09-05,,Los Angeles,,,,wikidata_ownership_discovery
+Q1158883,D-2,Q1158883,professional digital videocassette format,,,1988-01-01,,,,,,wikidata_ownership_discovery
+Q1198691,Google Finance,Q1198691,website focusing on business news and financial information hosted by Google,,,2006-03-21,,,,,,wikidata_ownership_discovery
+Q2878637,Bing News,Q2878637,news portal provided by Microsoft,,,2009-01-01,,,,,,wikidata_ownership_discovery
+Q3121017,Stadionul Oțelul,Q3121017,"stadium in Galaţi, Romania",Romania,,1982-03-30,,,,,,wikidata_ownership_discovery
+Q3244518,Fox,Q3244518,Asian TV channel,South Korea,,2009-01-01,,Hung Hom,,,,wikidata_ownership_discovery
+Q3749166,Fox Life,Q3749166,defunct Italian television channel,Italy,,2004-01-01,,,,,,wikidata_ownership_discovery
+Q4796642,Artsy,Q4796642,online platform designed to connect collectors to art,United States,fine art,2009-03-02,,Tribeca,,,,wikidata_ownership_discovery
+Q5476721,Nat Geo/Fox HD,Q5476721,Latin American pay television channel,Brazil,,,,,,,,wikidata_ownership_discovery
+Q6715783,MGS Mobile Gaming,Q6715783,,,video game industry,2010-01-01,,,,,,wikidata_ownership_discovery
+Q6717831,MSN China,Q6717831,Chinese Internet portal,People's Republic of China,,,,,,,,wikidata_ownership_discovery
+Q7838011,Trello,Q7838011,software application; owned since 2017 by Atlassian.com,United States,,2011-09-13,,,,,,wikidata_ownership_discovery
+Q9035455,Star Premium,Q9035455,former group of Latin American premium television movie channels,Brazil,,1997-01-01,,Atlanta,,,,wikidata_ownership_discovery
+Q11775280,Google Tag Manager,Q11775280,tag management system by Google,United States,,,,,,,,wikidata_ownership_discovery
+Q15616276,Q15616276,Q15616276,instant messaging service,,,2013-08-14,,,,,,wikidata_ownership_discovery
+Q17011854,Make Up For Ever,Q17011854,French cosmetics brand,France,,1984-01-01,,Paris,,,,wikidata_ownership_discovery
+Q21015905,Amazon Tower I,Q21015905,"skyscraper in Seattle, Washington",United States,,,,,,,,wikidata_ownership_discovery
+Q46845259,Elon Musk's Tesla Roadster,Q46845259,sports car launched into space in 2018,,,,,,,,,wikidata_ownership_discovery
+Q48796826,Terrazas de los Andes,Q48796826,winery in Argentina,Argentina,,,,,,,,wikidata_ownership_discovery
+Q48817537,Q48817537,Q48817537,GIF search engine,,,2014-02-01,,San Francisco,,,,wikidata_ownership_discovery
+Q9334,Q9334,Q9334,email service developed by Google,United States,,2004-04-01,,Pittsburgh,,,,wikidata_ownership_discovery
+Q41288,The Daily,Q41288,former news app in the United States and Australia,,,2011-02-02,,,,,,wikidata_ownership_discovery
+Q22906322,Amazon Books,Q22906322,bookstore chain by Amazon.com,,retail,2015-11-01,,,,,Amazon,wikidata_ownership_discovery
+Q3735740,Fox Business,Q3735740,American business channel,United States,,2007-10-15,,New York City,,,Fox News Media,wikidata_ownership_discovery
+Q18643672,Jio,Q18643672,telecommunications network in India,India,telecommunications,2007-02-15,Mukesh Ambani,Navi Mumbai,,,Jio Platforms,wikidata_ownership_discovery
+Q41750199,Google Italy,Q41750199,Italian subsidiary of Google,Italy,Internet industry,2002-01-01,Google,Milan,,,Alphabet Inc.,wikidata_ownership_discovery
+Q691958,Hublot,Q691958,clock and watch manufacturing company,Switzerland,clock,1980-01-01,,Nyon,1000,,LVMH,wikidata_ownership_discovery
+Q4045977,Belmond,Q4045977,hotel and leisure company,United Kingdom,hospitality industry,1976-01-01,,London,,New York Stock Exchange,LVMH,wikidata_ownership_discovery
+Q20063955,NetEase Cloud Music,Q20063955,Chinese music and video streaming service developed and operated by NetEase,,,2013-01-24,,Beijing,,Hong Kong Stock Exchange,NetEase,wikidata_ownership_discovery
+Q62341,Vacheron Constantin,Q62341,Swiss watch company,Switzerland,horology,1755-01-01,Jean-Marc Vacheron,Plan-les-Ouates,,,Richemont,wikidata_ownership_discovery
+Q369089,Google Arts & Culture,Q369089,app and website exploring partner museums,United States,,2011-02-01,,,,,,wikidata_ownership_discovery
+Q431241,Google Labs,Q431241,Google experimental services,,,,,,,,,wikidata_ownership_discovery
+Q494817,Google Scholar,Q494817,academic search service by Google,,,2004-11-01,,,,,,wikidata_ownership_discovery
+Q521550,Google Images,Q521550,image search engine by Google LLC,,,2001-07-12,,,,,,wikidata_ownership_discovery
+Q782242,Odeo,Q782242,website (2005–2017),,,2005-07-01,Noah Glass,,,,,wikidata_ownership_discovery
+Q796504,DesignworksUSA,Q796504,company,,,1972-01-01,Charles Pelly,Thousand Oaks,,,,wikidata_ownership_discovery
+Q816263,Belvedere,Q816263,luxury brand of Polish vodka,,,1993-01-01,,,,,,wikidata_ownership_discovery
+Q963120,Google Developers,Q963120,Google Developers information and code(RDS),,,2005-03-17,,,,,,wikidata_ownership_discovery
+Q1431991,Hyperion Solutions Corporation,Q1431991,company,United States,,1981-01-01,,Santa Clara,,Nasdaq,,wikidata_ownership_discovery
+Q2499854,Office Online,Q2499854,online office suite offered by Microsoft,,,2010-06-07,,,,,,wikidata_ownership_discovery
+Q2855146,Portrait of Professor Benjamin H. Rand,Q2855146,painting by Thomas Eakins,United States,,1874-01-01,,,,,,wikidata_ownership_discovery
+Q3564619,WBBR,Q3564619,clear-channel Bloomberg Radio flagship station in New York City,United States,,1922-01-01,,,,,,wikidata_ownership_discovery
+Q4914152,Bing Videos,Q4914152,Microsoft's video search search via Bing,,,2009-01-01,,,,,,wikidata_ownership_discovery
+Q5063092,Lumen Technologies,Q5063092,technology company,United States,technology company,1930-01-01,,Monroe,,New York Stock Exchange,,wikidata_ownership_discovery
+Q6479764,Aperam,Q6479764,company,Luxembourg,iron and steel industry,2011-01-01,,Luxembourg,9600,Luxembourg Stock Exchange,,wikidata_ownership_discovery
+Q10847349,Google URL Shortener,Q10847349,discontinued URL shortening service,United States,,2009-12-14,,,,,,wikidata_ownership_discovery
+Q16890873,"Edsa Shangri-La, Manila",Q16890873,hotel,Philippines,,,,,,,,wikidata_ownership_discovery
+Q18712205,EPIC TV,Q18712205,Indian Infotainment Channel,India,,2014-01-01,,,,,,wikidata_ownership_discovery
+Q19844314,Star Cinema,Q19844314,,,,,,Atlanta,,,,wikidata_ownership_discovery
+Q19844341,Star Fun,Q19844341,,,,,,Atlanta,,,,wikidata_ownership_discovery
+Q20571303,.bloomberg,Q20571303,top-level Internet domain for use by Bloomberg Philanthropies and Bloomberg L.P.,,,,,,,,,wikidata_ownership_discovery
+Q21490961,Microsoft Translator,Q21490961,multilingual machine translation cloud service provided by Microsoft,,,,,,,,,wikidata_ownership_discovery
+Q23037283,Fox Sports Colombia,Q23037283,Localised Fox Sports channel broadcasting in Colombia.,Colombia,,,,Bogotá,,,,wikidata_ownership_discovery
+Q24282966,MONETA Bank,Q24282966,Czech bank,Czech Republic,economics of banking,1998-01-01,GE Capital,Prague,3074,Prague Stock Exchange,,wikidata_ownership_discovery
+Q28136779,Microsoft Academic,Q28136779,"former online bibliographic database, developed by Microsoft Research, shut down in 2022",United States,,2016-02-22,,,,,,wikidata_ownership_discovery
+Q28854725,ClearBank,Q28854725,UK bank,United Kingdom,financial services,2015-01-01,,London,,,,wikidata_ownership_discovery
+Q37672192,ESPN Premium Argentina,Q37672192,localised ESPN channel broadcasting in Argentina,,,2017-01-01,,,,,,wikidata_ownership_discovery
+Q48791239,Maxar Technologies,Q48791239,former space technology holding company,United States,space industry,2017-10-05,,Westminster,,,,wikidata_ownership_discovery
+Q48817502,Columbia Data Center,Q48817502,"data center in Washington, United States",United States,,2007-01-01,,,,,,wikidata_ownership_discovery
+Q62833385,Starship,Q62833385,SpaceX super heavy-lift reusable launch vehicle,,,2005-01-01,,,,,,wikidata_ownership_discovery
+Q63481268,Alooma,Q63481268,Alooma is part of Google cloud,Israel,,2013-01-01,,Israel,,,,wikidata_ownership_discovery
+Q58508,meebo,Q58508,instant messaging client,United States,,2005-01-01,,Mountain View,,,,wikidata_ownership_discovery
+Q2660350,Q2660350,Q2660350,Irish computer software company,Ireland,software industry,1998-01-01,,Dublin,,,Intel,wikidata_ownership_discovery
+Q51712,Google Voice,Q51712,telecommunications service by Google,United States,,2006-04-01,,Fremont,,,Google,wikidata_ownership_discovery
+Q230051,Alexa Internet,Q230051,former American web traffic analysis company,United States,Internet,1996-04-01,Bruce Gilliat,San Francisco,,,Amazon,wikidata_ownership_discovery
+Q366651,"Audible, Inc.",Q366651,Amazon-owned seller and producer of spoken online audio content,United Kingdom,retail,1997-01-01,,Newark,,,Amazon,wikidata_ownership_discovery
+Q456157,Amazon Web Services,Q456157,subsidiary of Amazon that provides on-demand cloud computing platforms on a metered pay-as-you-go basis,United States,cloud computing,2006-03-01,,Seattle,,,Amazon,wikidata_ownership_discovery
+Q642707,Rare Ltd.,Q642707,British video game developer,United Kingdom,video game industry,1985-01-01,Chris Stamper,Twycross,,,Microsoft,wikidata_ownership_discovery
+Q691029,Pull&Bear,Q691029,multinational clothing retailer from Spain,Spain,retail,1991-01-01,,Arteixo,12000,,Inditex,wikidata_ownership_discovery
+Q157974,Glenmorangie distillery,Q157974,"whisky distillery in Highland, Scotland, UK",United Kingdom,,1843-01-01,,,,,LVMH,wikidata_ownership_discovery
+Q194360,American Express,Q194360,American multinational financial services corporation,United Kingdom,financial services,1850-01-01,John Warren Butterfield,Brookfield Place,64000,New York Stock Exchange,Federal Financial Supervisory Authority,wikidata_ownership_discovery
+Q5275948,Digital Photography Review,Q5275948,website about digital cameras and digital photography,United States,,1998-01-01,,,,,Gear Patrol,wikidata_ownership_discovery
+Q15733006,Google DeepMind,Q15733006,artificial intelligence company owned by Google,United Kingdom,artificial intelligence,2010-01-01,Shane Legg,London,10000,,Alphabet Inc.,wikidata_ownership_discovery
+Q658961,Piaget,Q658961,Swiss luxury watchmaker and jeweller,Switzerland,horology,1874-01-01,Georges Piaget,Geneva,,,Richemont,wikidata_ownership_discovery
+Q4038038,En+ Group,Q4038038,aluminium and power producer,Jersey,asset management,2002-01-01,,Russia,,Moscow Exchange,Basic Element,wikidata_ownership_discovery
+Q116814157,Clarity Media Group,Q116814157,media company,United States,,,,Denver,,,The Anschutz Corporation,wikidata_ownership_discovery
+Q116232,Mini,Q116232,British automotive marque,United Kingdom,automotive industry,1969-01-01,,Germany,,,,wikidata_ownership_discovery
+Q164746,The Wall Street Journal,Q164746,American business-focused daily newspaper,,,1889-07-08,Edward Jones,New York City,,,,wikidata_ownership_discovery
+Q796354,BMW plant Hams Hall,Q796354,factory,United Kingdom,,,,,,,,wikidata_ownership_discovery
+Q1090583,Château Latour,Q1090583,winery,France,,,,,,,,wikidata_ownership_discovery
+Q1119662,Imagination Technologies,Q1119662,British semiconductor and software design company,United Kingdom,,1985-01-01,,Kings Langley,900,London Stock Exchange,,wikidata_ownership_discovery
+Q1256188,Ping An Insurance,Q1256188,Chinese insurance company,People's Republic of China,insurance,1988-01-01,Yuan Geng,Shenzhen,362035,Shanghai Stock Exchange,,wikidata_ownership_discovery
+Q1895661,Suning.com,Q1895661,Chinese retail company,People's Republic of China,retail,1990-01-01,Zhang Jindong,Nanjing,,Shenzhen Stock Exchange,,wikidata_ownership_discovery
+Q1983108,Google Questions and Answers,Q1983108,free knowledge market offered by Google,,,2007-06-28,,,,,,wikidata_ownership_discovery
+Q2380266,Solidcore Resources,Q2380266,"precious metals mining company headquartered in Astana, Kazakhstan",Kazakhstan,mining,2010-01-01,Alexander Nesis,Saint Petersburg,12000,Moscow Exchange,,wikidata_ownership_discovery
+Q2673730,GOOG-411,Q2673730,phone directory search service by Google,,,2007-01-01,,,,,,wikidata_ownership_discovery
+Q3049573,MSN Games,Q3049573,casual gaming web site,,,,,,,,,wikidata_ownership_discovery
+Q3631285,Aardvark,Q3631285,knowledge market,,,2008-01-01,,,,,,wikidata_ownership_discovery
+Q3857021,Microsoft Pinpoint,Q3857021,,,,2008-01-01,,,,,,wikidata_ownership_discovery
+Q4049531,Singapore Post,Q4049531,Singapore domestic and international postal service provider,Singapore,conglomerate,1819-01-01,,Geylang,,,,wikidata_ownership_discovery
+Q5427400,Star Comedy,Q5427400,television channel,Portugal,,2007-01-01,,Lisbon,,,,wikidata_ownership_discovery
+Q5583816,Google Chrome extension,Q5583816,browser extension for Google Chrome and other Chromium-based browsers,,,,,,,,,wikidata_ownership_discovery
+Q5583836,Google Flights,Q5583836,online flight booking service from Google,United States,,2011-09-13,,,,,,wikidata_ownership_discovery
+Q10388504,Utilísima,Q10388504,defunct Argentinian television channel,,,1996-04-08,,,,,,wikidata_ownership_discovery
+Q10854602,Just Do It,Q10854602,trademark of Nike,United States,,1988-01-01,,,,,,wikidata_ownership_discovery
+Q16972647,Google Chrome app,Q16972647,web application that runs on the Google Chrome web browser,,,,,,,,,wikidata_ownership_discovery
+Q19844342,Q19844342,Q19844342,,,,,,,,,,wikidata_ownership_discovery
+Q39086893,BITE Beauty,Q39086893,Canadian cosmetics company,,,,,,,,,wikidata_ownership_discovery
+Q42323573,Amazon HQ2,Q42323573,Amazon.com's future second headquarters in North America,United States,,,,,,,,wikidata_ownership_discovery
+Q55642234,Giga Shanghai,Q55642234,electric vehicle factory,People's Republic of China,,2018-01-01,Tesla,,,,,wikidata_ownership_discovery
+Q84587740,Los Angeles Guerrillas,Q84587740,American professional Call of Duty League esports team,United States,,2019-01-01,,Los Angeles,,,,wikidata_ownership_discovery
+Q115657357,New Jersey Nets,Q115657357,,United States,,,,Newark,,,,wikidata_ownership_discovery
+Q5271745,Diapers.com,Q5271745,Online retailer,,,2005-01-01,Marc Lore,Montclair,,,Amazon,wikidata_ownership_discovery
+Q5204929,DFS Galleria,Q5204929,luxury travel retailer with a network of duty free stores,Hong Kong,duty-free shop,1960-11-07,Robert Warren Miller,Hong Kong,,,LVMH,wikidata_ownership_discovery
+Q7679213,Taleo,Q7679213,"Oracle talent acquisition software suite for sourcing, recruiting, and onboarding",United States,,1996-01-01,Martin Ouellet,Austin,,,Oracle Corporation,wikidata_ownership_discovery
+Q246125,Skype Technologies,Q246125,"subsidiary of Microsoft, which is developing Skype",Luxembourg,software industry,2003-01-01,Jaan Tallinn,Luxembourg,500,,Microsoft,wikidata_ownership_discovery
+Q1139551,Jaiku,Q1139551,company,,Internet,2006-01-01,,Helsinki,,,Google,wikidata_ownership_discovery
+Q100292691,XXVI Holdings,Q100292691,American holding company,United States,,2017-01-01,,,,,Alphabet Inc.,wikidata_ownership_discovery
+Q538587,Cartier,Q538587,French jeweler,France,jewelry industry,1847-01-01,Louis-François Cartier,cité du Retiro,,,Richemont,wikidata_ownership_discovery
+Q116002,200 West Street,Q116002,skyscraper in New York City,United States,,2009-01-01,,,,,,wikidata_ownership_discovery
+Q170438,111 Eighth Avenue,Q170438,"building located in the Chelsea neighborhood of the Manhattan, New York City, USA",United States,,1932-01-01,,,,,,wikidata_ownership_discovery
+Q192527,Q192527,Q192527,media player and media library application by Microsoft,,,1991-01-01,,,,,,wikidata_ownership_discovery
+Q328216,Google Search Console,Q328216,internet service by Google,United States,,2006-01-01,,,,,,wikidata_ownership_discovery
+Q623456,Google Sites,Q623456,structured wiki- and Web page-creation tool,,,2008-02-28,,,,,,wikidata_ownership_discovery
+Q675585,Moody's Corporation,Q675585,company,United States,financial services,1909-01-01,John Moody,New York City,,New York Stock Exchange,,wikidata_ownership_discovery
+Q923193,Les Échos,Q923193,French news website and daily newspaper,France,,1908-01-01,Robert Servan-Schreiber,,,,,wikidata_ownership_discovery
+Q1012004,Google Public DNS,Q1012004,Domain Name System service offered by Google,,,2009-12-03,,,,,,wikidata_ownership_discovery
+Q1047941,Picasa Web Albums,Q1047941,image sharing service from Google,,,2006-01-01,,,,,,wikidata_ownership_discovery
+Q1537691,Google Optimize,Q1537691,freemium tool offered by Google for website A/B testing and personalization,,,,,,,,,wikidata_ownership_discovery
+Q1742118,Kingdom Holding Company,Q1742118,"investment holding company based in Riyadh, Saudi Arabia",Saudi Arabia,holding company,1980-01-01,Alwaleed Bin Talal Bin Abdulaziz Al Saud,Riyadh,,Saudi Stock Exchange,,wikidata_ownership_discovery
+Q2037125,State Street Corporation,Q2037125,US-based international financial services holding company,United States,financial services,1792-01-01,,Boston,33783,New York Stock Exchange,,wikidata_ownership_discovery
+Q2894122,Ms. Dewey,Q2894122,discontinued web search engine by Microsoft,,,,,,,,,wikidata_ownership_discovery
+Q2961234,Charter Communications,Q2961234,American cable services provider,United States,telecommunications,1993-01-01,,Stamford,,Nasdaq,,wikidata_ownership_discovery
+Q3086862,Fred Joaillier,Q3086862,French jewellery brand,France,,1936-01-01,Fred Samuel,,,,,wikidata_ownership_discovery
+Q3737417,FX,Q3737417,Italian television channel,Italy,,2006-01-01,,,,,,wikidata_ownership_discovery
+Q4673224,Aces Studio,Q4673224,former video game company,,video game industry,,Bruce Artwick,,,,,wikidata_ownership_discovery
+Q4740857,Amazon S3 Glacier,Q4740857,Amazon S3 storage class used for archival purposes,,,2012-08-21,,,,,,wikidata_ownership_discovery
+Q4914134,Bing Health,Q4914134,Health service of search engine,,,2010-01-01,,,,,,wikidata_ownership_discovery
+Q4914149,MSN Travel,Q4914149,airfare prediction website in the computer reservations system industry,,,2006-01-01,,,,,,wikidata_ownership_discovery
+Q4998403,Bloomberg Industry Group,Q4998403,"legal, tax and regulatory news company",United States,,1929-01-01,David Lawrence,Arlington County,,,,wikidata_ownership_discovery
+Q5127747,Claro TV+,Q5127747,pay television operator active in Brazil,Brazil,,2008-12-16,,Rio de Janeiro,,,,wikidata_ownership_discovery
+Q5476819,Fox Movies,Q5476819,international movie pay TV channel,,,2007-01-01,,Atlanta,,,,wikidata_ownership_discovery
+Q5476940,Fox Sports Brasil,Q5476940,pay TV sports channel in Brazil,Brazil,,2012-01-01,,Rio de Janeiro,,,,wikidata_ownership_discovery
+Q7333756,RightsFlow,Q7333756,American company,United States,,2007-01-01,,New York City,,,,wikidata_ownership_discovery
+Q15410057,Kinder,Q15410057,brand of chocolate products owned by Ferrero SpA,,,1968-01-01,,,,,,wikidata_ownership_discovery
+Q15897235,Q15897235,Q15897235,intelligent personal assistant,United States,,2014-01-01,,,,,,wikidata_ownership_discovery
+Q16568716,Fox Sports Uruguay,Q16568716,Localised Fox Sports channel broadcasting in Uruguay,Uruguay,,,,Montevideo,,,,wikidata_ownership_discovery
+Q19866742,Realtor.com,Q19866742,American real estate listings website,United States,,1995-09-14,,,,,,wikidata_ownership_discovery
+Q47011664,Treasure Truck,Q47011664,,,,2015-06-25,,,,,,wikidata_ownership_discovery
+Q123485703,OpenAI Holdings,Q123485703,US holding company,United States,,2023-03-17,,,,,,wikidata_ownership_discovery
+Q124734193,OpenAI GP,Q124734193,US company,United States,,2018-10-10,,San Francisco,,,,wikidata_ownership_discovery
+Q30,United States,Q30,country located primarily in North America,United States,,1784-05-12,,,,,,wikidata_ownership_discovery
+Q645984,TAG Heuer,Q645984,Swiss luxury manufacturer,Switzerland,horology,1860-01-01,,Biel/Bienne,,,LVMH,wikidata_ownership_discovery
+Q1553251,Guerlain,Q1553251,"French perfume, cosmetics, and skincare house",France,manufacture of perfumes and toiletries,1828-01-01,Pierre-François-Pascal Guerlain,Levallois-Perret,,,LVMH,wikidata_ownership_discovery
+Q51135597,Fenty Beauty,Q51135597,cosmetics line by Rihanna,United States,cosmetics industry,2018-09-08,Rihanna,425 Market Street,200,,LVMH,wikidata_ownership_discovery
+Q14270642,Bloomberg News,Q14270642,international news agency,United States,news agency,1990-01-01,,New York City,,,Bloomberg L.P.,wikidata_ownership_discovery
+Q2456368,JD Edwards,Q2456368,"ERP software vendor, later purchased by PeopleSoft (now part of Oracle)",United States,software development,1977-03-17,,Denver,,,Oracle Corporation,wikidata_ownership_discovery
+Q14647,Sun Microsystems,Q14647,defunct American computer hardware and software company,United States,software development,1982-02-24,Scott McNealy,Santa Clara,34600,Nasdaq,Oracle Corporation,wikidata_ownership_discovery
+Q68576014,INLT,Q68576014,company,,,,,,,,Amazon,wikidata_ownership_discovery
+Q183480,Google AdSense,Q183480,online platform for targeted advertisements,,,,,,,,,wikidata_ownership_discovery
+Q247498,Fox,Q247498,Finnish TV channel,Finland,,2012-04-16,,,,,,wikidata_ownership_discovery
+Q483551,Q483551,Q483551,U.S. discount retailer based in Arkansas,United States,retail,1962-07-02,Sam Walton,Bentonville,2300000,Nasdaq,,wikidata_ownership_discovery
+Q806673,Bank of America Stadium,Q806673,"football stadium in uptown Charlotte, North Carolina",United States,,,,,,,,wikidata_ownership_discovery
+Q913902,Google Account,Q913902,Google service,,,,,,,,,wikidata_ownership_discovery
+Q1090764,Château d'Yquem,Q1090764,wine,France,wine industry,1800-01-01,,Sauternes,,,,wikidata_ownership_discovery
+Q1195237,Mumbai Indians,Q1195237,IPL franchise,India,,2008-01-01,,,,,,wikidata_ownership_discovery
+Q2273453,STAR World,Q2273453,Asian English-language general entertainment television channel,Hong Kong,,1994-01-01,,Hong Kong,,,,wikidata_ownership_discovery
+Q2737191,Google Mars,Q2737191,,,,2006-03-13,,,,,,wikidata_ownership_discovery
+Q2993404,Connaissance des arts,Q2993404,French art magazine,France,,1952-01-01,,,,,,wikidata_ownership_discovery
+Q3072529,Financière Agache,Q3072529,Family office of the Arnaults,France,holding company activities,,,,,,,wikidata_ownership_discovery
+Q3117322,Agache,Q3117322,,France,,1978-01-01,,avenue Montaigne,,,,wikidata_ownership_discovery
+Q3117475,Groupe Les Echos,Q3117475,,,,1908-01-01,,,,,,wikidata_ownership_discovery
+Q3235742,Google Patents,Q3235742,search engine from Google indexing patents and patent applications,,,,,,,,,wikidata_ownership_discovery
+Q3630161,STAR One,Q3630161,Indian former entertainment television,India,,2004-01-01,,,,,,wikidata_ownership_discovery
+Q3962625,Q3962625,Q3962625,television channel,Italy,,2006-01-01,,,,,,wikidata_ownership_discovery
+Q5476558,Star Channel,Q5476558,Portuguese TV channel,Portugal,,2003-01-01,,Lisbon,,,,wikidata_ownership_discovery
+Q8042672,XYZnetworks,Q8042672,onelevel,,subscription television,,,North Ryde,,,,wikidata_ownership_discovery
+Q10266304,Q10266304,Q10266304,,,,2000-01-01,,Buenos Aires,,,,wikidata_ownership_discovery
+Q15281614,Xbox,Q15281614,Microsoft's video gaming brand,United States,,,,,,,,wikidata_ownership_discovery
+Q15730334,Fox,Q15730334,Hungarian TV channel,Hungary,,2014-01-01,,,,,,wikidata_ownership_discovery
+Q16638513,Google Garage,Q16638513,garage of Google,United States,,,,,,,,wikidata_ownership_discovery
+Q17182894,Giga Nevada,Q17182894,lithium-ion battery factory,United States,,2014-01-01,,,,,,wikidata_ownership_discovery
+Q20007086,Google Photos,Q20007086,photo storage service developed by Google,,,2015-05-28,Larry Page,,,,,wikidata_ownership_discovery
+Q20571273,.bing,Q20571273,generic top-level domain,,,2015-01-01,,,,,,wikidata_ownership_discovery
+Q21175268,Waggoner Ranch,Q21175268,historic ranch in northwest Texas,United States,,1889-01-01,William Thomas Waggoner,,,,,wikidata_ownership_discovery
+Q60969048,Valoria B,Q60969048,ship built in 2018,,,,,,,,,wikidata_ownership_discovery
+Q100711695,eero,Q100711695,Mesh wifi system manufacturer,United States,consumer electronics industry,2015-02-01,Nick Weaver,San Francisco,,,,wikidata_ownership_discovery
+Q112610835,Bloomberg.com,Q112610835,official website of Bloomberg L.P.,,,1993-09-29,,,,,,wikidata_ownership_discovery
+Q918,X,Q918,American social networking service founded in 2006,United States,Internet,2006-03-21,Noah Glass,Bastrop,,,,wikidata_ownership_discovery
+Q7414,The Walt Disney Company,Q7414,American multinational mass media company,United States,animation,1923-10-16,Roy O. Disney,Burbank,201000,New York Stock Exchange,,wikidata_ownership_discovery
+Q9617,Arsenal F.C.,Q9617,"association football club in London, England",United Kingdom,,1886-01-01,David Danskin,London,,,,wikidata_ownership_discovery
