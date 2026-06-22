@@ -5,20 +5,18 @@ Builds a weighted MultiDiGraph from the three CSVs produced by
 01_data_collection_v5.py, runs a full analysis suite, and produces
 Gephi-optimised exports.
 
-What's new in v3
-----------------
-  ★ v5 schema — picks up all new columns:
-      persons : sourcecompany, self_made, philanthropy_score, title,
-                organization, rank, state, city
-      entities: stock_exchange, parent_company, data_source
-  ★ Position-node filter — QIDs that represent roles/positions
+
+ persons : sourcecompany, self_made, philanthropy_score, title,
+        organization, rank, state, city
+    entities: stock_exchange, parent_company, data_source
+  Position-node filter — QIDs that represent roles/positions
     (chairperson, CEO, etc.) are dropped before graph construction
-  ★ Entity reclassifier — keyword-based re-typing of nodes that
+  Entity reclassifier — keyword-based re-typing of nodes that
     Wikidata returned as generic "entity" but are clearly universities,
     schools, companies, etc.
-  ★ Gephi-ready GraphML  — node size, color, community pre-baked
-  ★ Person projection    — billionaires only, edges = shared entities
-  ★ Temporal edges       — start_time / end_time on edges
+  Gephi-ready GraphML  — node size, color, community pre-baked
+  Person projection    — billionaires only, edges = shared entities
+  Temporal edges       — start_time / end_time on edges
 
 Graph model
 -----------
@@ -26,11 +24,6 @@ Graph model
                 MultiDiGraph (multiple edge types per pair)
   Projection  : persons only, undirected, weighted by shared-entity count
 
-Usage
------
-  pip install networkx pandas python-louvain
-  python 02_kg_creation_v3.py --data data/
-  python 02_kg_creation_v3.py --data data/ --path-from "Elon Musk" --path-to "Bill Gates"
 """
 
 import argparse
@@ -148,8 +141,7 @@ def load_data(data_dir: Path):
     persons_df  = pd.read_csv(data_dir / "nodes_persons.csv",  dtype=str).fillna("")
     entities_df = pd.read_csv(data_dir / "nodes_entities.csv", dtype=str).fillna("")
     edges_df    = pd.read_csv(data_dir / "edges.csv",          dtype=str).fillna("")
-    print(f"[✓] Loaded  persons={len(persons_df)}  "
-          f"entities={len(entities_df)}  edges={len(edges_df)}")
+    
     return persons_df, entities_df, edges_df
 
 
@@ -184,8 +176,6 @@ def clean_entities(entities_df: pd.DataFrame) -> pd.DataFrame:
     )
 
     reclassified = (entities_df["node_type"] != "entity").sum()
-    print(f"[✓] Entity cleanup: dropped {dropped_pos} position nodes, "
-          f"reclassified {reclassified} generic → typed")
     return entities_df
 
 
@@ -283,12 +273,6 @@ def build_graph(persons_df, entities_df, edges_df):
             start_time        = row.get("start_time", ""),
             end_time          = row.get("end_time", ""),
         )
-
-    if skipped:
-        print(f"  [!] Skipped {skipped} edges — endpoints not in node set "
-              f"(likely filtered position nodes)")
-    print(f"[✓] Graph   nodes={G.number_of_nodes()}  "
-          f"edges={G.number_of_edges()}  (MultiDiGraph)")
     return G, hub_scores
 
 
@@ -297,9 +281,6 @@ def build_graph(persons_df, entities_df, edges_df):
 # ──────────────────────────────────────────────────────────────
 
 def analysis_basic(G: nx.MultiDiGraph, hub_scores: dict):
-    print("\n" + "═"*60)
-    print("  A. BASIC STATISTICS")
-    print("═"*60)
     print(f"  Nodes   : {G.number_of_nodes():,}")
     print(f"  Edges   : {G.number_of_edges():,}")
 
@@ -331,9 +312,6 @@ def analysis_basic(G: nx.MultiDiGraph, hub_scores: dict):
 
 
 def analysis_centrality(G: nx.MultiDiGraph) -> pd.DataFrame:
-    print("\n" + "═"*60)
-    print("  B. CENTRALITY")
-    print("═"*60)
 
     SG = nx.DiGraph()
     for u, v, data in G.edges(data=True):
@@ -432,9 +410,6 @@ def analysis_communities(G: nx.MultiDiGraph) -> dict:
 
 
 def analysis_paths(G: nx.MultiDiGraph, source_name: str, target_name: str):
-    print("\n" + "═"*60)
-    print("  D. PATH FINDING")
-    print("═"*60)
 
     def find_node(name: str):
         if name in G: return name
@@ -447,10 +422,6 @@ def analysis_paths(G: nx.MultiDiGraph, source_name: str, target_name: str):
 
     src = find_node(source_name)
     tgt = find_node(target_name)
-    if not src:
-        print(f"  [!] Not found: '{source_name}'"); return
-    if not tgt:
-        print(f"  [!] Not found: '{target_name}'"); return
 
     UG = G.to_undirected(as_view=False)
     try:
@@ -524,9 +495,6 @@ def build_person_projection(G: nx.MultiDiGraph) -> nx.Graph:
                     shared_count    = len(shared),
                     shared_entities = "; ".join(shared_labels[:10]),
                 )
-
-    print(f"[✓] Person projection  nodes={P.number_of_nodes()}  "
-          f"edges={P.number_of_edges()}")
     return P
 
 
@@ -612,16 +580,16 @@ def main():
     out_dir  = Path(args.output) if args.output else data_dir
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    print("\n[1/6] Loading data …")
+    
     persons_df, entities_df, edges_df = load_data(data_dir)
 
-    print("\n[2/6] Cleaning & reclassifying entities …")
+   
     entities_df = clean_entities(entities_df)
 
-    print("\n[3/6] Building MultiDiGraph …")
+   
     G, hub_scores = build_graph(persons_df, entities_df, edges_df)
 
-    print("\n[4/6] Running analysis …")
+    
     analysis_basic(G, hub_scores)
     centrality_df = analysis_centrality(G)
     partition     = analysis_communities(G)
@@ -638,10 +606,10 @@ def main():
                            persons_sorted[0][1].get("label", persons_sorted[0][0]),
                            persons_sorted[1][1].get("label", persons_sorted[1][0]))
 
-    print("\n[5/6] Building person-only projection …")
+    
     P = build_person_projection(G)
 
-    print("\n[6/6] Exporting …")
+    
     export_full_graphml(G, out_dir)
     export_projection_graphml(P, out_dir)
     export_summary_csv(G, centrality_df, partition, out_dir)

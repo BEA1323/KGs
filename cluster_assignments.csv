@@ -1,0 +1,2147 @@
+qid,node_type,name,kmeans_cluster,hdbscan_cluster,umap_x,umap_y
+Q32055,person,Bernard Arnault & family,2,17,16.578844,13.004789
+Q317521,person,Elon Musk,2,17,16.492922,12.729939
+Q312556,person,Jeff Bezos,1,-1,-0.9699945,12.423523
+Q92759,person,Larry Ellison,2,17,16.594143,12.685965
+Q47213,person,Warren Buffett,2,17,16.691046,13.093607
+Q5284,person,Bill Gates,2,17,16.595947,13.231602
+Q607,person,Michael Bloomberg,2,17,16.600153,12.672883
+Q170419,person,Carlos Slim Helu & family,2,17,16.563894,12.701553
+Q298547,person,Mukesh Ambani,2,17,16.525454,13.068749
+Q181162,person,Steve Ballmer,2,17,16.58959,13.357768
+Q516720,person,Francoise Bettencourt Meyers & family,1,-1,4.487166,25.406576
+Q4934,person,Larry Page,2,17,16.612265,13.231648
+Q29279,person,Amancio Ortega,2,17,16.691105,12.498016
+Q92764,person,Sergey Brin,2,17,16.630892,13.316272
+Q99312028,person,Zhong Shanshan,2,17,16.493483,12.890364
+Q36215,person,Mark Zuckerberg,2,17,16.50778,12.919028
+Q1066551,person,Charles Koch & family,2,17,16.611307,12.947516
+Q116037165,person,Julia Koch & family,5,-1,16.759481,14.650821
+Q20273945,person,Jim Walton,2,-1,16.64306,12.608754
+Q736477,person,Rob Walton & family,1,-1,-0.643046,15.398353
+Q289571,person,Alice Walton,1,5,4.510961,25.371555
+,person,David Thomson & family,1,-1,7.3729434,26.230762
+,person,Michael Dell,1,-1,-0.991147,12.449827
+,person,Gautam Adani,1,-1,-0.6090723,11.849083
+Q557305,person,Phil Knight & family,2,17,16.653076,13.324985
+Q25252626,person,Zhang Yiming,5,-1,16.717562,14.519027
+Q130769241,person,Dieter Schwarz,1,-1,7.353746,26.198767
+Q1451167,person,François Pinault & family,2,-1,16.65271,12.325323
+Q97739,person,Klaus-Michael Kuehne,2,-1,16.572226,13.2742195
+Q3767222,person,Giovanni Ferrero,2,-1,16.62332,12.464737
+,person,Jacqueline Mars,1,5,4.461453,25.37939
+,person,John Mars,1,-1,-0.81685954,15.191048
+,person,Li Ka-shing,1,-1,-1.4956489,12.077072
+,person,Ma Huateng,1,-1,-0.4241452,12.08982
+,person,Miriam Adelson & family,1,5,4.4642563,25.402437
+,person,Ken Griffin,1,-1,-0.93348575,12.327607
+,person,Mark Mateschitz,1,-1,7.285678,26.212652
+,person,Robin Zeng,1,12,-0.49926102,11.78022
+,person,Tadashi Yanai & family,1,-1,-0.81585056,11.909625
+,person,Len Blavatnik,1,-1,-1.1676545,12.110412
+,person,Gerard Wertheimer,1,-1,-0.50021785,15.549987
+,person,Alain Wertheimer,1,-1,-0.49607095,15.553371
+,person,Gianluigi Aponte,1,-1,-1.553264,12.130985
+,person,Rafaela Aponte-Diamant,1,-1,4.392533,25.335247
+,person,Colin Huang,1,-1,7.1450806,26.476051
+,person,Reinhold Wuerth & family,1,-1,-1.28205,12.148035
+Q716047,person,Lee Shau Kee,2,-1,16.591143,12.438816
+Q6175302,person,Jeff Yass,2,16,16.76167,13.635166
+Q560847,person,Jim Simons,2,16,16.753668,13.611468
+Q552465,person,Stephen Schwarzman,2,17,16.556313,13.28748
+Q289590,person,Susanne Klatten,1,-1,4.506676,25.407433
+Q242982,person,Gina Rinehart,2,-1,16.591845,12.370417
+Q5278137,person,William Ding,2,17,16.617739,12.899325
+Q1395411,person,Germán Larrea Mota Velasco & family,2,-1,16.633074,13.081108
+Q3522726,person,Shiv Nadar,2,17,16.593008,13.341196
+Q1659240,person,Low Tuck Kwong,5,-1,16.642221,14.079392
+Q7793127,person,Thomas Peterffy,2,16,16.764116,13.600436
+Q502071,person,Andrey Melnichenko & family,2,17,16.585318,12.725972
+Q75900,person,Stefan Quandt,1,-1,7.2954726,26.357576
+Q10322797,person,MacKenzie Scott,1,-1,4.425857,25.407207
+Q2156645,person,R. Budi Hartono,5,-1,16.693136,14.576936
+Q739315,person,Vladimir Potanin,2,17,16.65359,12.786611
+Q1137062,person,Jack Ma,2,17,16.488672,13.166921
+Q1515641,person,He Xiangjian & family,2,-1,16.586863,12.47124
+Q19518169,person,Iris Fontbona & family,1,-1,4.4623013,25.449274
+Q106678612,person,Michael Hartono,1,-1,7.3061943,26.205881
+Q1440023,person,James Ratcliffe,2,17,16.621634,12.921379
+,person,Cyrus Poonawalla,1,-1,7.3458457,26.230604
+,person,Masayoshi Son,1,-1,-0.91427994,12.32269
+,person,Vladimir Lisin,1,12,-0.8942849,12.276511
+,person,Emmanuel Besnier,1,-1,7.230507,26.35524
+,person,Leonid Mikhelson & family,1,-1,-0.779262,11.935842
+,person,Abigail Johnson,1,5,4.4395924,25.391682
+,person,Lukas Walton,1,-1,7.237569,26.1334
+,person,Wang Wei,1,-1,-0.42128286,11.958905
+,person,Jensen Huang,1,-1,-0.9791984,12.443228
+,person,Leonard Lauder,1,-1,-0.95830584,15.016414
+,person,Takemitsu Takizaki,1,-1,-0.93700933,11.982863
+,person,Alexey Mordashov & family,1,12,-0.86234903,12.354563
+,person,Vagit Alekperov,1,-1,-0.9782337,11.920827
+,person,"Thomas Frist, Jr. & family",1,-1,-1.7352453,12.024283
+,person,Andrew Forrest,1,12,-0.4657475,11.876604
+,person,Ray Dalio,1,-1,-1.7864256,11.980488
+,person,Wang Wenyin,1,12,-0.42726418,11.867843
+,person,Eric Li,1,12,-0.45267105,11.798664
+,person,Eyal Ofer,1,8,7.181317,26.166374
+,person,Qin Yinglin,1,12,-0.4531048,11.797778
+Q716030,person,Wang Chuanfu,2,17,16.751421,12.454817
+Q1585842,person,Harold Hamm & family,2,16,16.749804,13.619012
+Q459538,person,David Tepper,2,17,16.636122,12.849207
+Q1502398,person,Gennady Timchenko,2,17,16.786465,13.449286
+Q58496258,person,Daniel Gilbert,5,3,16.79069,14.687671
+Q191311,person,Lakshmi Mittal,2,17,16.465597,12.946588
+Q541662,person,Savitri Jindal & family,2,-1,15.612051,11.5413475
+Q512330,person,Steve Cohen,5,3,16.763735,14.642042
+Q981479,person,Carl Icahn,5,3,16.812286,14.720743
+Q554822,person,Donald Bren,5,3,16.81188,14.713819
+Q6248460,person,"John Menard, Jr.",2,16,16.757858,13.63685
+Q53944,person,Rupert Murdoch & family,2,17,16.419903,12.938664
+Q105816537,person,Vicky Safra & family,1,5,4.4179163,25.392914
+Q19602629,person,Renata Kellnerova & family,1,-1,4.5113006,25.406534
+Q18704846,person,"Theo Albrecht, Jr. & family",1,-1,7.218893,26.279947
+Q11979011,person,Li Xiting,5,-1,16.660748,14.009126
+Q92747,person,Eric Schmidt,2,17,16.534094,13.204293
+Q732202,person,Stefan Persson,2,-1,16.666073,13.736877
+Q131765850,person,Michael Platt,1,12,-0.7225877,12.215986
+Q19893905,person,Pang Kang,1,12,-0.5354747,11.796876
+,person,Karl Albrecht Jr. & family,1,8,7.2046285,26.419342
+,person,Beate Heister,1,5,4.447797,25.355766
+,person,Jorge Paulo Lemann & family,1,9,-1.7802747,11.984538
+,person,Peter Woo,1,-1,7.3720136,26.044226
+,person,Dilip Shanghvi,1,12,-0.58887243,11.848035
+,person,Robert Pera,1,-1,-0.8425266,12.520354
+,person,Radhakishan Damani,1,12,-0.55752707,11.821473
+Q111914923,person,Huang Shilin,2,-1,16.741789,13.446765
+Q731705,person,Dhanin Chearavanont,2,17,16.590479,12.488719
+Q5234347,person,David Green & family,5,3,16.804668,14.704628
+Q6658006,person,Charoen Sirivadhanabhakdi,2,-1,16.644617,13.269918
+,person,Charlene de Carvalho-Heineken & family,1,5,4.398137,25.381535
+,person,Xu Hang,1,12,-0.4438022,11.813045
+,person,Wei Jianjun & family,1,12,-0.49324912,11.83279
+,person,Alisher Usmanov,1,9,-1.4999573,12.206066
+,person,Goh Cheng Liang,1,-1,-1.7629402,11.987768
+,person,Kumar Birla,1,8,7.2833138,26.239758
+,person,Aliko Dangote,1,12,-0.6753508,12.10753
+,person,Kwong Siu-hing,1,-1,4.3912935,25.40391
+,person,Idan Ofer,1,8,-0.52681077,15.507001
+,person,Chen Bang,1,12,-0.4430283,11.808269
+,person,Lui Che Woo,1,-1,-1.6980684,11.9026375
+,person,John Fredriksen,1,9,-1.726186,12.031406
+,person,Diane Hendricks,1,-1,4.3555403,25.34557
+,person,Jan Koum,1,-1,-0.83197516,12.515044
+,person,Jerry Jones,1,9,-1.6482596,12.105686
+,person,George Kaiser,1,8,-0.8453306,15.164218
+,person,Joseph Lau,1,12,-0.6333582,11.862109
+,person,Lu Xiangyang,1,12,-0.48031262,11.838764
+,person,Harry Triguboff,1,-1,-0.69214374,11.800721
+,person,Uday Kotak,1,12,-0.5710253,11.865749
+Q945207,person,Stanley Kroenke,2,17,16.606243,13.258226
+Q732142,person,Mikhail Fridman,2,17,16.700396,12.878938
+Q106977260,person,Sarath Ratanavadi,5,3,16.748547,14.635842
+Q111649065,person,Dang Yanbao,2,-1,16.720112,13.354229
+Q108561860,person,Jiang Rensheng & family,1,12,-0.5699307,11.803972
+Q40960510,person,Shahid Khan,5,3,16.782223,14.67386
+Q3133593,person,Laurene Powell Jobs & family,2,-1,16.49109,13.384262
+Q2121595,person,Robert Kuok,2,-1,16.71922,13.383063
+Q531857,person,Stephen Ross,5,3,16.841227,14.740395
+Q149067,person,Pavel Durov,2,17,16.490585,12.831717
+Q4755637,person,Andreas Struengmann & family,1,12,-0.6282828,11.856106
+,person,Thomas Struengmann & family,1,12,-0.57167655,11.811906
+,person,Liu Hanyuan,1,12,-0.47625735,11.797913
+,person,Michael Rubin,1,12,-0.66329825,12.18625
+,person,Israel Englander,1,9,-1.8226136,11.976591
+Q4212677,person,Viatcheslav Kantor,5,-1,16.722515,14.386467
+Q115558766,person,Anthony Pratt,2,-1,16.547672,13.285244
+Q233581,person,Mikhail Prokhorov,2,17,16.83642,13.349077
+Q6216224,person,Johann Rupert & family,2,-1,16.770119,13.530566
+Q157054,person,Giorgio Armani,5,3,16.796148,14.687606
+Q18811132,person,Gong Hongjia & family,2,17,16.769995,13.444734
+Q197344,person,Zhang Zhidong,2,-1,16.437199,13.531908
+Q1133456,person,Philip Anschutz,2,17,16.761642,13.204828
+Q64520830,person,Judy Love & family,5,-1,16.811363,14.719349
+Q664097,person,Ricardo Salinas Pliego & family,2,17,16.469288,13.036087
+Q3036070,person,Donald Newhouse,5,-1,16.741049,14.582309
+Q104254,person,Robert Kraft,1,9,-1.637656,12.1064205
+Q1893048,person,Marcel Herrmann Telles & family,5,3,16.730095,14.632249
+,person,Sky Xu,1,-1,-0.3396629,11.729721
+,person,Changpeng Zhao,1,12,-0.7034812,12.261748
+,person,Suleiman Kerimov & family,1,12,-0.6530477,12.153286
+,person,Andrew Beal,1,9,-1.699959,11.999072
+,person,Christy Walton,1,5,4.396185,25.394985
+,person,Eduardo Saverin,1,-1,-0.78209233,12.479634
+,person,Viktor Rashnikov,1,-1,-0.6813975,12.084526
+,person,Georg Schaeffler,1,-1,7.2579036,26.294878
+,person,David Duffield,1,9,-1.6582018,12.088767
+Q112576626,person,Carl Cook,5,3,16.717127,14.580832
+Q23939846,person,Mike Cannon-Brookes,2,17,16.702953,13.258647
+Q6176049,person,Jeffery Hildebrand,5,3,16.764635,14.645183
+Q23939847,person,Scott Farquhar,2,17,16.697783,13.236786
+Q2122664,person,Quek Leng Chan,1,-1,-0.69478375,15.325532
+Q2594678,person,Wu Yajun,2,-1,16.79025,13.455124
+Q124537944,person,Autry Stephens,5,3,16.81344,14.711865
+Q1719548,person,Liu Yongxing,5,3,16.749609,14.556214
+Q126720250,person,Tanya Saadé Zeenny,1,-1,4.477312,25.357317
+Q3438372,person,Rodolphe Saadé,1,-1,7.3050165,26.260357
+Q1919467,person,Melker Schorling & family,2,-1,16.717249,13.225803
+Q18745021,person,Nicolas Puech,1,8,-0.8456913,15.143555
+Q103991895,person,Vinod Adani,1,-1,-1.8857539,11.940512
+,person,"Jacques Saadé, Jr.",1,-1,7.2977967,26.251434
+,person,Andrei Guryev & family,1,12,-0.6394617,12.145804
+Q57418688,person,Michael Kim,1,12,-0.66278416,12.160152
+,person,Lei Jun,1,-1,-0.5070359,11.838759
+,person,Friedhelm Loh,1,-1,7.289609,26.10438
+,person,Sun Piaoyang,1,12,-0.50378644,11.795815
+,person,Victoria Mars,1,5,4.3836656,25.409346
+,person,Valerie Mars,1,5,4.397103,25.398584
+,person,Pamela Mars,1,5,4.382035,25.396362
+,person,Marijke Mars,1,5,4.3805957,25.385004
+,person,Jin Baofang,1,12,-0.56444746,11.794978
+,person,Rick Cohen & family,1,-1,-2.7524488,11.519173
+Q62009054,person,Alexandre Arnault,1,55,7.2752814,26.34117
+Q105037450,person,Jean Arnault,1,55,7.292473,26.301031
+Q2853612,person,Antoine Arnault,1,55,7.255561,26.397095
+Q105037484,person,Marie Josephe Arnault,1,55,7.271586,26.364185
+Q3021804,person,Delphine Arnault,1,55,7.256975,26.360416
+Q105037449,person,Frédéric Arnault,1,55,7.243977,26.3531
+Q18046005,person,Anne Dewavrin,1,55,7.2938247,26.423042
+Q3144816,person,Hélène Mercier-Arnault,1,55,7.205388,26.45065
+Q105037483,person,Q105037483,1,55,7.116049,26.575806
+Q101674980,person,Vivian Wilson,1,55,7.2142677,26.499676
+Q101675036,person,Saxon Musk,1,55,7.1201935,26.469461
+Q101675234,person,Damian Musk,1,55,7.1361723,26.623087
+Q6409751,person,Kimbal Musk,1,55,7.0795126,26.533249
+Q269309,person,Talulah Riley,1,55,7.0596666,26.568827
+Q6318376,person,Justine Musk,1,55,7.1098385,26.637087
+Q7827568,person,Tosca Musk,1,55,7.020786,26.685804
+Q35723119,person,Errol Musk,1,55,7.015189,26.67134
+Q93418989,person,X Æ A-Ⅻ Musk,1,55,7.074019,26.604172
+Q104721244,person,Elliot Rush Musk,1,55,7.0691805,26.606026
+Q24007468,person,Maye Musk,1,55,6.999727,26.548681
+Q97572429,person,Kai Musk,1,55,7.0971255,26.598171
+Q95724881,person,Griffin Musk,1,55,7.216607,26.63315
+Q111204042,person,Exa Musk,1,55,7.142656,26.322683
+Q139766849,person,Q139766849,1,55,7.036288,26.465408
+Q133206081,person,Seldon Musk,1,55,6.973615,26.399654
+Q111363577,person,Asha Rose Musk,1,55,6.9876347,26.484102
+Q105538968,person,Alexandra Musk,1,55,7.067186,26.497446
+Q109731214,person,Nevada Musk,1,55,6.956707,26.379217
+Q122374054,person,Tau Musk,1,55,7.0125647,26.663841
+Q133456202,person,Arcadia Musk,1,55,7.1114383,26.56556
+Q122374852,person,Azure Musk,1,55,7.0771627,26.528961
+Q122374820,person,Strider Musk,1,55,6.9384375,26.51518
+Q10322797,person,MacKenzie Scott,5,-1,16.81759,14.724124
+Q97749941,person,Ted Jorgensen,1,55,6.986986,26.633064
+Q4407963,person,Lauren Sánchez,1,55,6.9015207,26.575062
+Q23784752,person,Mark Bezos,1,55,7.099365,26.602156
+Q92464290,person,Jackie Bezos,1,55,7.005752,26.483017
+Q102433534,person,Preston Bezos,1,55,6.9978867,26.484821
+Q102433548,person,second son of Jeff Bezos,1,55,6.868795,26.439558
+Q102433555,person,third son of Jeff Bezos,1,55,6.9057417,26.492634
+Q1840340,person,Megan Ellison,2,17,15.076518,11.32739
+Q30302765,person,Florence Spellman,1,55,6.9590764,26.518883
+Q22244566,person,Adda Quinn,1,55,7.0157514,26.569212
+Q22244572,person,Barbara Boothe,1,55,6.8386703,26.516691
+Q22244570,person,Nancy Wheeler Jenkins,1,55,6.9346,26.493135
+Q5233363,person,David Ellison,1,55,6.858683,26.489084
+Q4239903,person,Melanie Craft,1,55,6.7866187,26.494875
+Q56222319,person,Doris Buffett,1,55,6.952469,26.385979
+Q96756817,person,Astrid Menks,1,55,7.0470886,26.494802
+Q102197117,person,Roberta Buffett Elliott,1,55,6.98943,26.599566
+Q7647630,person,Susan Buffett,1,55,6.9186683,26.533943
+Q4079744,person,Howard Graham Buffett,1,56,7.2866893,26.261171
+Q7173047,person,Peter Buffett,1,56,7.3298798,26.383833
+Q7647504,person,Susan Alice Buffett,1,-1,7.189237,26.445898
+Q55979202,person,Leila Stahl Buffett,1,55,6.7547483,26.48131
+Q23011254,person,Jennifer Katherine Gates,1,55,6.8925276,26.47505
+Q23011256,person,Phoebe Adele Gates,1,55,6.925074,26.617609
+Q23011257,person,Rory John Gates,1,55,6.915477,26.44544
+Q463877,person,Melinda Gates,1,55,6.8272567,26.326372
+Q454928,person,Mary Maxwell Gates,1,55,6.740269,26.323439
+Q92466067,person,Kristianne Gates,1,55,6.984518,26.15324
+Q92466304,person,Libby Gates MacPhee,1,55,6.7893043,26.535471
+Q684014,person,Bill Gates Sr.,1,55,6.8204446,26.32822
+Q22339203,person,Charlotte Bloomberg,1,55,6.6515055,26.348768
+Q22339200,person,William Henry Bloomberg,1,55,7.080225,26.526909
+Q980958,person,Georgina Bloomberg,1,55,6.849205,26.394016
+Q17978424,person,Emma Bloomberg,1,55,6.672667,26.441647
+Q22290413,person,Susan Brown,1,55,6.7833195,26.526491
+Q22339052,person,Marjorie Tiven,1,55,6.706351,26.447989
+Q5042663,person,Carlos Slim Domit,1,55,6.7089825,26.286922
+Q101482501,person,Soumaya Domit Gemayel,1,55,6.7143297,26.254396
+Q105855215,person,Linda Helú Atta,1,55,6.8178296,26.348238
+Q105853973,person,Marco Antonio Slim Domit,1,55,6.8379807,26.355103
+Q105855206,person,Julián Slim Haddad,1,55,6.8107424,26.27146
+Q381748,person,Anil Ambani,1,55,6.7903056,26.267452
+Q94524844,person,Anant Ambani,1,55,6.839542,26.27552
+Q468364,person,Dhirubhai Ambani,1,55,6.915596,26.186998
+Q23772157,person,Akash Ambani,1,55,6.800972,26.362015
+Q7041178,person,Nita Ambani,1,55,6.8613243,26.318293
+Q124435495,person,Kokilaben Ambani,1,55,6.844584,26.295483
+Q23799828,person,Isha Ambani,1,55,6.941649,26.230543
+Q3169570,person,Jean-Pierre Meyers,1,55,6.665066,26.226921
+Q297804,person,Liliane Bettencourt,1,55,6.787921,26.291124
+Q3170071,person,Jean-Victor Meyers,1,55,6.768292,26.324255
+Q517072,person,André Bettencourt,1,55,6.7639127,26.379608
+Q105100607,person,"Carl Victor Page, Jr.",1,55,6.893389,26.33281
+Q15791098,person,Carl Victor Page,1,55,6.828004,26.267134
+Q14251045,person,Lucinda Southworth,1,55,6.881107,26.219202
+Q136761400,person,Antonio Ortega Rodríguez,1,55,6.788467,26.240816
+Q103911950,person,Flora Pérez,1,55,6.8004284,26.26435
+Q103256812,person,Marcos Ortega Mer,1,55,6.9575686,26.127455
+Q1086680,person,Rosalía Mera,1,55,6.699335,26.203672
+Q20532802,person,Marta Ortega,1,55,6.7092237,26.26019
+Q136762276,person,Q136762276,1,55,6.8815117,26.111332
+Q136762344,person,Q136762344,1,55,6.665746,26.254326
+Q136762145,person,Antonio Ortega Gaona,1,55,6.8284044,26.076078
+Q136761549,person,Josefina Gaona Hernández,1,55,6.8782578,25.991005
+Q18536851,person,Sandra Ortega Mera,1,55,6.7446094,26.175667
+Q105100797,person,Sam Brin,1,55,6.7587256,26.144545
+Q22442744,person,Benji Wojin,1,55,6.785201,26.159382
+Q22442746,person,Chloe Wojin,1,55,6.8963685,26.276802
+Q15455589,person,Michael Brin,1,55,6.8408394,26.132229
+Q2069573,person,Anne Wojcicki,2,17,15.087563,11.328155
+Q13377792,person,Eugenia Brin,1,55,6.8062835,26.038233
+Q123336416,person,Aurelia Chan Zuckerberg,1,55,6.8603973,26.051445
+Q102400157,person,August Chan Zuckerberg,1,55,6.883302,25.989302
+Q20900226,person,Karen Kempner,1,55,6.9091945,26.145174
+Q20900225,person,Edwardes Zuckerberg,1,55,6.7808256,26.220102
+Q20900227,person,Priscilla Chan,1,55,6.8169627,26.183327
+Q22302383,person,Maxima Chan Zuckerberg,1,55,6.842805,26.060812
+Q292708,person,Randi Zuckerberg,1,55,6.954141,26.075989
+Q22276668,person,Arielle Zuckerberg,1,55,6.9027157,25.904585
+Q22276670,person,Donna Zuckerberg,1,55,7.000242,25.839823
+Q4909771,person,Bill Koch,1,55,6.9716187,26.001493
+Q1174641,person,David Koch,2,17,15.068104,11.369175
+Q25189417,person,Elizabeth Koch,1,55,6.838337,26.13231
+Q104450812,person,Mary Clementine Koch,1,55,6.9587502,25.990849
+Q5498590,person,Frederick R. Koch,1,55,6.8936768,26.137228
+Q338986,person,Fred Chase Koch,1,55,6.913617,26.040905
+Q101567015,person,Melani Lowman-Walton,1,55,7.0281734,26.063976
+Q289571,person,Alice Walton,2,17,16.704353,13.111251
+Q497827,person,Sam Walton,1,55,6.8407793,26.071684
+Q256075,person,Helen Walton,2,17,15.083984,11.37505
+Q484669,person,John T. Walton,2,17,15.076442,11.370682
+Q741784,person,Jim Walton,2,17,15.078661,11.370962
+Q736477,person,S. Robson Walton,2,17,16.676674,13.461509
+Q8019802,person,William W. Knight,1,55,6.8952208,26.046211
+Q107539681,person,Lota Cloy Hatfield,1,55,6.778703,26.042944
+Q107539165,person,Matthew Knight,1,55,6.8299317,26.067469
+wiki_2_daughters,person,2 daughters,1,55,6.938633,25.98053
+Q106578009,person,Dominique Pinault,1,55,6.8828173,25.9688
+Q106577957,person,François Pinault,1,55,6.9012823,25.942461
+Q1371822,person,François-Henri Pinault,1,55,6.843396,26.167332
+Q106577955,person,Eugénie Pinault,1,55,6.9441643,25.827003
+Q106578098,person,Louise Gautier,1,55,7.0014725,26.010561
+Q22001178,person,Alfred Kühne,1,55,6.840226,25.940302
+Q251751,person,Michele Ferrero,1,55,7.0949945,25.716932
+Q515349,person,Pietro Ferrero Jr.,1,55,6.9301124,25.900204
+Q22277798,person,Maria Franca Fissolo,1,55,7.1985354,25.79727
+Q6775988,person,Martin Lee,1,55,7.0869827,25.884949
+Q7175408,person,Peter Lee Ka-kit,1,55,7.0273337,25.85028
+wiki_janine_coslett,person,Janine Coslett,1,55,6.971401,25.87671
+Q14250,person,Barbara Simons,1,55,6.983556,25.989017
+Q30122788,person,Nat Simons,1,55,7.0233283,25.930935
+Q19309867,person,Teddy Schwarzman,1,55,7.1543736,25.859982
+Q97446528,person,Zibby Owens,1,55,7.0464516,25.91849
+Q2561068,person,Werner E. Klatten,1,55,7.0346637,25.810226
+Q75900,person,Stefan Quandt,2,17,16.727205,12.431684
+Q72524,person,Herbert Quandt,1,55,7.2349916,26.008533
+Q75882,person,Johanna Quandt,1,55,6.975595,25.928665
+Q125493364,person,Bianca Rinehart,1,55,6.9088697,25.879337
+Q20684250,person,John Hancock,1,55,7.476061,25.757761
+Q1804844,person,Lang Hancock,1,55,7.1495714,25.773048
+Q52431402,person,Sara Mota de Larrea,2,17,15.0382185,11.38803
+Q17460795,person,S N Balakrishnan,1,55,7.158078,25.841177
+Q105771399,person,Vamasundari Devi,1,55,7.114916,25.909967
+Q7368846,person,Roshni Nadar,1,55,7.230299,25.836575
+Q6414815,person,Kiran Nadar,1,55,7.0886836,25.877895
+Q105771416,person,Sivasubramaniya Nadar,1,55,7.1893086,25.996048
+Q118630449,person,Low Yi Ngo,1,55,7.053901,25.851826
+Q118631177,person,Elaine Low,1,55,7.016097,25.832611
+wiki_dale_mcdonald,person,Dale McDonald,1,55,7.2228975,25.931812
+Q15137788,person,Aleksandra Melnichenko,1,55,7.2463436,25.814526
+Q289590,person,Susanne Klatten,2,17,16.670322,13.001509
+Q312556,person,Jeff Bezos,2,17,16.582968,12.690957
+Q5213754,person,Dan Jewett,1,55,7.126041,25.926455
+Q102433590,person,adoptive daughter of Jeff Bezos,1,55,7.234163,25.867846
+Q100900659,person,Widowati Hartono,1,55,7.273231,25.877073
+Q7078539,person,Oei Wie Gwan,1,55,7.238844,25.933058
+Q93085636,person,Martin Hartono,1,55,7.176157,25.834387
+Q102369983,person,Goei Tjoe Nio,1,55,7.6033554,25.979101
+Q6828395,person,Michael Bambang Hartono,2,17,15.0868435,11.354015
+Q47453423,person,Anastasia Potanina,1,55,7.289687,25.946104
+Q115727797,person,Ivan Potanin,1,55,7.34214,25.830582
+Q105037371,person,Ma Yuanbao,1,55,7.3080072,26.069548
+Q105037369,person,Ma Yuankun,1,55,7.147057,25.978891
+Q105037384,person,Cui Wencai,1,55,7.2653522,25.853989
+Q105037391,person,Ma Laifa,1,55,7.3508506,25.916908
+Q23011253,person,Zhang Ying,1,56,7.0124245,26.343632
+wiki_married,person,Married,1,56,6.9123616,26.22529
+Q525025,person,Andrónico Lukšić,1,55,7.4003696,25.926954
+Q5928591,person,Jean-Paul Luksic Fontbona,1,55,7.4716,25.885157
+wiki_andr_nico_luksic_abaroa,person,Andrónico Luksic Abaroa,1,55,7.5822253,25.942314
+wiki_including_jean_paul_luksic_fontbona,person,including Jean-Paul Luksic Fontbona,1,55,7.372462,25.974506
+Q100604499,person,Ksenia Frank,1,55,7.307325,25.93143
+Q7914953,person,Vanisha Mittal,1,55,7.42373,26.053589
+Q106481567,person,Mohan Lal Mittal,1,55,7.3822136,25.824818
+Q357616,person,Aditya Mittal,1,55,7.45636,25.945032
+Q19561601,person,Pramod Mittal,1,55,7.3196807,26.083618
+Q106481568,person,Geeta Mittal,1,55,7.452948,26.04582
+Q106481572,person,Usha Mittal,1,55,7.627147,25.9674
+Q104541091,person,Seema Mittal,1,55,7.454121,25.927034
+Q7295449,person,Ratan Jindal,1,55,7.621009,25.887856
+Q260004,person,O. P. Jindal,1,55,7.647973,26.002861
+Q7402688,person,Sajjan Jindal,1,55,7.305533,25.959896
+Q7077154,person,Naveen Jindal,1,55,7.4223795,26.13356
+Q16730305,person,Prithviraj Jindal,1,55,7.365033,25.907991
+Q16202347,person,Brett Icahn,1,55,7.675165,25.988852
+Q6861118,person,Milton H. Bren,1,55,7.3797474,25.945948
+Q6765256,person,Marion Jorgensen,1,55,7.6532154,26.03474
+Q2879369,person,Paul Menard,1,55,7.440029,26.1196
+Q76040517,person,Anne Kantor,1,55,7.4709315,25.99963
+Q471851,person,James Murdoch,1,55,7.654284,26.071146
+Q76040516,person,Janet Calvert-Jones,1,55,7.491764,26.027748
+Q23005272,person,Grace Helen Murdoch,1,55,7.422205,26.414246
+Q3215817,person,Lachlan Murdoch,1,55,7.4442263,26.151703
+Q126360949,person,Elena Zhukova,1,55,7.4339695,26.086239
+Q713195,person,Elisabeth Murdoch,1,55,7.419002,26.141077
+Q23005288,person,Chloe Murdoch,1,55,7.503293,26.066029
+Q23002984,person,Patricia Booker,1,55,7.4805546,25.99968
+Q2213516,person,Wendi Murdoch,2,17,15.0739355,11.326957
+Q26924403,person,Prudence Murdoch,1,55,7.419602,26.231932
+Q3051101,person,Elisabeth Murdoch,1,55,7.4148636,26.004349
+Q3132687,person,Keith Murdoch,1,55,7.5091453,26.149271
+Q76061867,person,Helen Handbury,1,55,7.697102,26.16112
+Q239476,person,Jerry Hall,2,17,15.071109,11.330827
+Q15522089,person,Anna Murdoch Mann,1,55,7.553573,26.4425
+Q731621,person,Joseph Safra,2,17,15.067471,11.350465
+wiki_including_alberto_j_safra,person,including Alberto J. Safra,1,55,7.594976,26.159973
+Q1395375,person,Petr Kellner,2,17,15.103535,11.389875
+Q116054063,person,Lara Kellnerová,2,17,15.088736,11.40649
+Q116054091,person,Marie Isabella Kellnerová,2,17,15.064174,11.398641
+Q23072395,person,Anna Kellnerová,2,17,15.057284,11.406467
+Q655637,person,Berthold Albrecht,1,55,7.6559052,26.294294
+Q57771,person,Theo Albrecht,1,55,7.623736,26.152607
+Q59245705,person,Cäcilie Albrecht,1,55,7.6148744,26.375835
+Q71579443,person,Sophie Schmidt,1,55,7.5252614,26.206999
+Q16186882,person,Wendy Schmidt,1,55,7.6463966,26.157059
+Q4982435,person,Lottie Tham,1,-1,7.310721,26.347687
+Q19060216,person,Tom Persson,1,55,7.5281982,26.287682
+Q3544628,person,Erling Persson,1,55,7.478277,26.312468
+Q16596556,person,Charlotte Söderström,1,55,7.585122,26.247625
+Q18934583,person,Sian Persson,1,55,7.482282,26.322386
+Q1719952,person,Karl-Johan Persson,1,55,7.5243845,26.254074
+Q106680338,person,Chia Ek Chor,1,55,7.544034,26.274801
+Q7644370,person,Suphachai Chearavanont,1,55,7.5708795,26.225359
+Q105763245,person,Soopakij Chearavanont,1,55,7.679302,26.470253
+Q85522629,person,Varnnee Chearavanont Ross,1,55,7.5083847,26.325796
+Q105763253,person,Narong Chearavanont,1,55,7.7524886,26.336504
+Q105763290,person,Tipaporn Chearavanont,1,55,7.6136336,26.552637
+wiki_khunying_wanna_sirivadhanabhakdi,person,Khunying Wanna Sirivadhanabhakdi,1,55,7.567709,26.352745
+wiki_including_thapana_sirivadhanabhakdi_and_wallapa_traisorat,person,including Thapana Sirivadhanabhakdi and Wallapa Traisorat,1,55,7.428039,26.333015
+Q4766736,person,Ann Walton Kroenke,2,17,15.035338,11.404045
+Q16731064,person,Whitney Ann Kroenke,1,55,7.4960027,26.247808
+Q16221008,person,Josh Kroenke,2,17,15.034836,11.403804
+Q137798063,person,Nalinee Ratanavadi,1,55,7.432445,26.257631
+Q2983236,person,Lisa Brennan-Jobs,1,55,7.5854063,26.550396
+Q20895866,person,Erin Sienna,1,55,7.46017,26.416021
+Q20895867,person,Eve Jobs,1,55,7.554693,26.419706
+Q20895861,person,Reed Paul,1,55,7.472134,26.329834
+Q19837,person,Steve Jobs,2,17,15.068214,11.362737
+Q106623003,person,Jill Friedman,1,55,7.253841,26.531876
+Q106623033,person,Ruth Kuok,1,55,7.4337525,26.352575
+Q106622976,person,Yen Kuok,1,55,7.3690095,26.237282
+Q105758584,person,Phillip Kuok Hock Khee,1,55,7.41887,26.235348
+Q15304503,person,Kuok Khoon Ean,1,55,7.4804606,26.336601
+Q105758590,person,Tang Kak Ji,1,55,7.5002146,26.392452
+Q8979616,person,Beau Kuok,1,55,7.393529,26.682909
+Q105758631,person,Kuok Hui Kwong,1,55,7.5854034,26.665152
+Q105758656,person,Kuok Khoon Hua,1,55,7.295338,26.597471
+Q105758650,person,Sue Kuok Suon Kwong,1,55,7.407588,26.394775
+Q106622993,person,Joyce Kuok,1,55,7.4887137,26.544226
+Q106622981,person,Pauline Ho,1,55,7.159775,26.507837
+Q105758579,person,Kuok Keng Kang,1,55,7.368787,26.602467
+Q4171104,person,Valery Durov,1,55,7.290146,26.59234
+Q7035781,person,Nikolai Durov,1,55,7.533488,26.463785
+Q7794253,person,Thomas Strüngmann,1,55,7.353849,26.508131
+Q4382195,person,Irina Prokhorova,1,55,7.425561,26.555515
+Q593618,person,Anton Edward Rupert,1,55,7.2325478,26.637201
+Q75471872,person,Rosanna Armani,1,55,7.3255973,26.610401
+Q63258146,person,Wang Yixian,1,55,7.3171473,26.625496
+Q8463075,person,Zhang Renli,1,55,7.329807,26.624834
+Q63254320,person,Q63254320,1,55,7.3855586,26.595062
+Q134726960,person,Q134726960,1,55,7.4122243,26.619783
+Q98068287,person,Zhang Zhiyuan,1,55,7.3836327,26.591784
+Q11068639,person,Zhang Quan,1,55,7.306088,26.574133
+Q133824545,person,Q133824545,1,55,7.25019,26.58837
+Q63258121,person,Q63258121,1,55,7.3602467,26.51746
+Q5970037,person,Zhang Yanqing,1,55,7.4689407,26.688925
+Q26634979,person,Sue Anschutz-Rodgers,1,55,7.3717175,26.673092
+Q19667891,person,Tom Love,1,55,7.185968,26.666435
+Q6043164,person,Ninfa Salinas Sada,1,55,7.3855753,26.602657
+Q16095872,person,Hugo Salinas Price,1,55,7.317451,26.379805
+Q55440077,person,Steven O. Newhouse,1,55,7.35485,26.6673
+Q7411781,person,"Samuel Irving Newhouse, Sr.",1,55,7.396539,26.767416
+Q2204566,person,S. I. Newhouse,1,55,7.243147,26.552229
+Q56668895,person,Mitzi E. Newhouse,1,55,7.276223,26.53875
+wiki_melinda_hildebrand,person,Melinda Hildebrand,1,55,7.1187153,26.511326
+Q106707818,person,Quek Sue Yian,1,55,7.327115,26.630245
+Q106707852,person,Quek Kon Sean,1,55,7.154812,26.713154
+Q106707866,person,Quek Kon Ghee,1,55,7.275035,26.66322
+Q104668516,person,Kwek Hong Lye,1,55,7.1954064,26.65501
+Q106707882,person,Yap Suan Leng,1,55,7.302428,26.677532
+wiki_linda_stephens,person,Linda Stephens,1,55,7.1245365,26.595062
+wiki_liu_shawn,person,Liu Shawn,1,55,7.2196603,26.540413
+Q126720293,person,Jacques Junior Saadé,1,55,6.866581,26.665197
+Q129555919,person,Naila Saadé,1,55,7.145584,26.669075
+Q3438372,person,Q3438372,2,17,16.549906,13.446452
+Q3159949,person,Jacques Saadé,1,55,7.239633,26.424347
+Q129561189,person,Véronique Saadé,1,55,7.129039,26.669758
+Q126720250,person,Tania Saadé,1,55,7.1243887,26.754776
+Q2899655,person,Bertrand Puech,1,55,7.046007,26.64805
+Q121618365,person,Yvonne Hermès,1,55,7.079538,26.810982
+Q105069748,person,Shantaben Adani,1,55,7.037032,26.680422
+Q105069722,person,Krupa Adani,1,55,7.0650926,26.599096
+Q59268431,person,Pranav Adani,1,56,6.656389,26.772348
+Q5527865,person,Gautam Adani,1,56,6.673347,26.02545
+Q105630190,company,Sky Sport Uno,1,35,-5.71048,-3.9488642
+Q126902666,company,"Yammer, Inc.",1,38,-2.352393,-0.28769335
+Q313173,company,Toon Disney,1,51,-3.1360676,1.4530147
+Q3177799,company,Jetix Europe,1,27,-6.892071,-1.4013721
+Q689176,company,Telelogic,1,-1,-5.6686063,-1.5334592
+Q1541079,company,Komerční banka,1,-1,-9.373292,7.557598
+Q2633403,company,J.P. Morgan & Co.,1,-1,-5.8176203,-1.6290159
+Q634019,company,20th Century Animation,1,-1,-4.290755,1.2560078
+Q5476977,company,Star Studio18,1,-1,-3.0938284,-5.3182287
+Q21077,company,Warner Music Group,1,-1,-9.151869,7.5194297
+Q2814799,company,20th Television,1,34,-14.292963,9.945624
+Q14928314,company,The Walt Disney Company Latin America,1,15,-4.545826,-4.001725
+Q191224,company,Walt Disney Pictures,1,-1,-5.717675,-1.579691
+Q154950,company,Shell,1,7,-9.152651,8.032305
+Q181185,company,Disneyland,1,34,-14.4790325,9.946665
+Q219508,company,Citigroup,1,-1,-9.12602,7.998859
+Q303404,company,Österreichische Beteiligungs AG,1,-1,-4.669694,-3.7815015
+Q448532,company,Morgan Stanley Wealth Management,1,24,-5.208462,-0.94374824
+Q539627,company,GIC Private Limited,1,25,-3.9082406,-1.6085067
+Q541451,company,Anglo American plc,1,7,-9.233112,8.073815
+Q635278,company,Disney Cinemagic,1,32,-2.81566,-5.3236165
+Q639709,company,Earl of Leicester,2,-1,15.931713,12.750421
+Q668737,company,Yum! Brands,1,7,-9.404272,8.062362
+Q782242,company,Odeo,2,17,15.439246,12.594201
+Q784022,company,Renren,1,-1,-9.115451,7.4463325
+Q893011,company,Book Off,1,13,-4.6771793,-3.625615
+Q1228987,company,Disney Digital 3-D,1,38,-2.2809958,-0.28132653
+Q2260281,company,Disney Channel Italy,1,32,-2.497345,-5.439404
+Q2767140,company,Government of India,1,32,-3.1822941,-5.8924365
+Q3096216,company,Chemult,1,43,-17.120974,10.078828
+Q5364355,company,Elko,1,43,-17.156002,10.135621
+Q5464048,company,"Glitch, Inc.",1,27,-6.870015,-1.4049147
+Q7181252,company,Banque Saudi Fransi,1,6,-9.421107,7.4976816
+Q7885886,company,Union Pacific West Line,1,43,-17.161057,10.132392
+Q15123994,company,Finitrading,1,15,-4.5517797,-3.932021
+Q18148065,company,Frozen,1,40,-10.155822,18.775501
+Q26721232,company,.vanguard,1,40,-10.122738,18.749416
+Q61056930,company,Q61056930,0,-1,17.150047,1.7276624
+Q110407550,company,FXM,1,40,-10.126796,18.744785
+Q116053726,company,Škoda,1,-1,-2.764389,-5.2792544
+Q136440663,company,ArcelorMittal Holdings,1,-1,-3.479651,-1.2573584
+Q139545806,company,Audible.com,1,43,-17.160374,10.114144
+Q169889,company,American Broadcasting Company,1,34,-14.185837,9.929614
+Q420947,company,Disney Cruise Line,1,27,-7.077398,-1.4766341
+Q738088,company,24Kitchen,1,30,-3.1018426,-1.8948802
+Q3039254,company,Dream Quest Images,1,27,-6.7283792,-1.5188465
+Q216611,company,Lucasfilm Games,1,27,-6.8930526,-1.5307351
+Q11242570,company,SBBM Corporation,1,32,-2.4615924,-5.4214506
+Q3523273,company,The Walt Disney Company India,1,15,-4.5912704,-3.862304
+Q1047410,company,Q1047410,1,-1,-5.6912255,-1.5718315
+Q2625271,company,Rover Group,1,-1,-4.593693,1.1836478
+Q651228,company,FX,1,-1,-3.3245883,1.4934291
+Q3094998,company,Gamestar,1,30,-3.1964996,-1.8633355
+Q116736440,company,Indiawin Sports,2,17,15.325368,12.708446
+Q136469,company,Q136469,0,73,13.242819,-1.2083046
+Q206521,company,Disneyland Paris,1,32,-3.2852998,-5.8347197
+Q334671,company,Disney Channel,1,-1,-3.0211136,0.71487826
+Q463094,company,Foxconn,1,-1,-9.399325,8.123036
+Q643536,company,BahnTower,1,32,-3.1223707,-5.540017
+Q663596,company,Gilead Sciences,1,6,-9.382574,7.403128
+Q742640,company,Q742640,1,38,-2.2752314,-0.29134494
+Q893869,company,Borkum Riffgrund Offshore Wind Farms,1,32,-2.7723863,-5.291539
+Q907311,company,Netflix,1,51,-3.1536279,1.4489052
+Q1079074,company,Christian Broadcasting Network,1,34,-14.59785,9.940417
+Q1433218,company,National Air Service,1,25,-3.867521,-1.6338702
+Q1749785,company,Southeast Financial Center,1,39,-4.6836495,1.5552497
+Q3030429,company,Disney Institute,1,24,-5.4069185,-1.282075
+Q3962625,company,Q3962625,0,-1,18.081799,3.243584
+Q5282427,company,Disney Channel Malaysia,1,-1,-2.3442357,-5.123517
+Q5514670,company,GTCR,1,40,-10.1626835,18.740873
+Q5594703,company,Grand Junction,1,43,-17.191967,10.104686
+Q7072645,company,OLCO Petroleum Group,1,15,-4.6263056,-3.8456755
+Q7227153,company,Q7227153,2,17,15.264368,12.764941
+Q7305615,company,Redding station,1,43,-17.166054,10.121773
+Q7736011,company,The Gazette,1,34,-14.237254,9.941084
+Q7747662,company,Disney's The Little Mermaid,1,40,-10.145272,18.726864
+Q12857502,company,Mondelez International,1,6,-9.48962,7.478163
+Q16606779,company,Sky Sport F1,1,35,-5.6930346,-3.9337158
+Q23837644,company,Endemol Shine Group,1,30,-3.0708811,-1.9181606
+Q85884912,company,OneConnect,1,-1,-9.394909,7.5108247
+Q96379480,company,Gigafactory Texas,0,78,1.3530449,-14.542043
+Q112713117,company,QV Investors,1,32,-3.4096987,-5.4630537
+Q308913,company,Q308913,0,46,16.046425,-0.18755631
+Q1047009,company,Disney Store,1,27,-6.6495094,-1.47801
+Q1233073,company,Walt Disney Motion Pictures Group,1,51,-3.1227138,1.4464098
+Q1348264,company,Hollywood Pictures,1,24,-5.3916235,-1.256315
+Q3030410,company,Disney Consumer Products,1,34,-14.279822,9.966498
+Q3523271,company,The Walt Disney Company CIS,1,-1,-4.9688044,-1.6814305
+Q919514,company,Disney Studios Australia,1,15,-4.499317,-4.0748963
+Q1885456,company,VK,2,-1,15.705058,12.842288
+Q1439011,company,Fortress Investment Group,1,51,-3.1323276,1.454132
+Q58606766,company,Liberty Engineering Products Ostrava,1,32,-3.3664215,-5.603932
+Q3459545,company,SG CIB,1,40,-10.131016,18.734259
+Q101144401,company,Jordan Brand,1,41,-3.9307215,0.7571407
+Q156644,company,Raytheon,1,-1,-9.241879,8.007957
+Q192314,company,JPMorgan Chase,1,-1,-9.36014,8.158475
+Q902959,company,Times Square Studios,1,51,-3.1027224,1.3660972
+Q917192,company,Brilliance Auto,1,-1,-3.8445218,-2.0325732
+Q2046187,company,British Leyland,1,-1,-14.92213,9.927999
+Q2405352,company,ImageMovers Digital,1,52,-2.985452,0.17305008
+Q2937387,company,Capital Disney,1,-1,-3.0220244,0.76791805
+Q2976491,company,Classica,1,32,-3.2214475,-5.577399
+Q3030369,company,Disney Channel,1,-1,-3.4026756,-5.3106227
+Q3030440,company,Disney Jr.,1,30,-3.0869167,-1.9074552
+Q3097664,company,San Luis Obispo station,1,43,-17.173475,10.112885
+Q3314885,company,Q3314885,1,-1,-13.312604,9.658175
+Q3498815,company,Spear Tower,1,43,-17.1528,10.108968
+Q4942911,company,BookFinder.com,1,41,-3.910078,0.7253603
+Q7829920,company,Town Center at Corte Madera,1,43,-17.147194,10.099108
+Q7981650,company,Wells Fargo Building,1,-1,-15.213949,9.928835
+Q20669981,company,Renand family,1,40,-10.134591,18.737787
+Q21683250,company,Kahoot!,1,-1,-9.076237,7.3856535
+Q25435060,company,Oda,1,1,-5.4586134,-2.5775814
+Q30492190,company,Nat Geo Kids,1,-1,-3.0729005,-0.4212695
+Q48902018,company,Fox Movies,1,32,-2.6707335,-5.2708516
+Q55662775,company,PRIMECAP,1,26,-5.9072375,-1.3535632
+Q57650084,company,Lantern Entertainment,1,-1,-5.1453037,-0.8595509
+Q105630326,company,Sky Sport Arena,1,32,-2.482213,-5.3967667
+Q105773164,company,Geode Capital Management,1,1,-5.3872185,-2.6334567
+Q133863363,company,Jeanie,1,44,-15.642003,9.950451
+Q866,company,Q866,0,46,15.960304,-0.13992897
+Q57767,company,Wells Fargo Plaza,1,39,-4.690454,1.5571717
+Q645498,company,Lyxor Asset Management,1,15,-4.496015,-4.0390005
+Q1107048,company,Cognos,1,-1,-4.4915247,-5.012543
+Q3523275,company,The Walt Disney Company Italy,1,-1,-4.889832,-3.613109
+Q116933,company,VK,2,17,16.299074,10.829519
+Q277561,company,A&E,1,39,-4.6511536,1.5579361
+Q684994,company,Super RTL,1,32,-3.2560554,-5.7487273
+Q1023013,company,CBRE Group,1,6,-9.067223,7.7620034
+Q1127887,company,Vivendi,1,-1,-9.46319,7.689654
+Q2912731,company,Disney Channel,1,32,-2.474159,-5.436573
+Q3487098,company,U.S. Bank Center,1,44,-15.347889,9.928486
+Q4947928,company,Boston Harbor Hotel,1,43,-17.132393,10.0898905
+Q5618736,company,Gunfleet Sands Offshore Wind Farm,1,-1,-3.0976374,-0.15509577
+Q7338647,company,Riverside–Rialto,1,43,-17.162445,10.127246
+Q24963168,company,Himalaya Capital,2,17,15.282788,12.739552
+Q104626435,company,Capital Ventures International,2,17,15.284472,12.802181
+Q130397569,company,Bluestar Alliance,1,52,-2.9806566,0.22541393
+Q456157,company,Amazon Web Services,0,77,14.330123,-1.9548804
+Q752515,company,Bulgari,0,19,16.139465,1.9144005
+Q5086126,company,Charlotte Russe,0,-1,16.628595,1.2083247
+Q27230613,company,LEAG,0,-1,14.050399,1.7724192
+Q77625,company,Fox Sports International,0,21,17.380457,1.7713823
+Q185179,company,Knol,0,90,23.103848,-7.5519824
+Q213602,company,Google Street View,0,90,23.090496,-7.550535
+Q521550,company,Google Images,0,-1,15.174993,-3.516632
+Q648625,company,Google Knowledge Graph,0,88,16.328384,-6.0174904
+Q875078,company,731 Lexington Avenue,0,-1,18.020292,2.0894194
+Q1241260,company,Ørsted,0,-1,16.344673,1.9668964
+Q2380266,company,Solidcore Resources,0,-1,16.306984,1.9324368
+Q3117475,company,Groupe Les Echos,2,17,17.160263,11.690443
+Q3427299,company,Repossi,0,67,15.041737,1.951481
+Q5476806,company,FX Life,0,75,13.933887,0.25099215
+Q5583847,company,Google Image Swirl,0,79,17.870598,-15.37628
+Q5769598,company,Hired Gun,0,23,17.775507,1.5410045
+Q10851366,company,LOFTER,0,-1,14.698309,0.8009792
+Q20571303,company,.bloomberg,0,21,17.380806,1.7947826
+Q47011664,company,Treasure Truck,0,77,14.308447,-1.8220387
+Q765389,company,Lionhead Studios,0,23,17.769936,1.5426967
+Q1139551,company,Jaiku,0,-1,23.09331,-7.5474725
+Q5271745,company,Diapers.com,0,77,14.307231,-1.7961297
+Q662902,company,International Watch Company,0,-1,15.833103,1.2831602
+Q18388687,company,Lift London,0,23,17.763855,1.5596775
+Q847115,company,Google Trends,0,87,23.07418,-7.527642
+Q1431991,company,Hyperion Solutions Corporation,0,19,15.065059,-0.2894478
+Q1575434,company,Metaweb,0,-1,14.328385,-2.278523
+Q2067785,company,Google Alerts,0,79,17.881662,-15.387349
+Q3022257,company,Demotix,0,-1,17.63893,1.9130759
+Q3564619,company,WBBR,0,-1,18.355553,1.8322023
+Q4045248,company,NetSuite,0,19,15.068435,-0.27279502
+Q4347948,company,Cloudy Bay Vineyards,0,-1,13.954745,1.6478775
+Q11199711,company,Fox Sports Japan,0,71,18.050146,2.2299745
+Q15730334,company,Fox,0,57,18.258509,3.35384
+Q16338891,company,Fox Sports,0,60,13.764167,1.693808
+Q16950811,company,Starbase,0,-1,18.507154,1.9355152
+Q19871679,company,Bulgari Hotel and Residences,0,-1,14.170195,0.28764457
+Q7414,company,The Walt Disney Company,2,17,16.959667,11.727772
+Q41288,company,The Daily,0,74,14.051814,0.13454787
+Q4116096,company,Banco Safra,3,0,13.468121,10.925085
+Q691958,company,Hublot,0,-1,15.954759,1.0436808
+Q980908,company,Champagne Mercier,0,-1,15.239175,1.8964823
+Q495107,company,Fox Life,0,-1,13.803776,0.6330558
+Q7679213,company,Taleo,0,76,14.176398,-0.9573033
+Q5445249,company,Ferrara Candy Company,0,-1,15.189305,1.269702
+Q522563,company,Windows Live Admin Center,0,78,1.3744738,-14.521039
+Q807966,company,Barclays Center,2,14,16.45001,9.664483
+Q1211075,company,Chrome Web Store,0,88,16.223063,-5.907414
+Q2273453,company,STAR World,0,-1,13.7757,1.712416
+Q2493781,company,Bitbucket,0,-1,14.564906,0.8413335
+Q2617469,company,.free,0,73,13.248504,-1.2078584
+Q4860420,company,Barely Political,0,90,23.08703,-7.5653787
+Q5090112,company,Chelsea Market,0,80,17.764973,-15.269299
+Q6116760,company,Jackling House,3,0,13.4755125,10.927067
+Q6312959,company,junglee.com,0,-1,14.328978,-2.0076632
+Q16568716,company,Fox Sports Uruguay,0,74,14.451644,0.21948601
+Q19844314,company,Star Cinema,0,72,18.507631,1.9682066
+Q60712452,company,Redimco,2,17,15.209434,12.81502
+Q106830328,company,Officine Universelle Buly,0,70,14.743332,0.5114417
+Q1809448,company,Whole Foods Market,0,-1,15.765539,-0.045555424
+Q19758689,company,Google Store,0,46,15.969809,-0.13552526
+Q130744,company,Playground Games,0,-1,16.29119,0.9704383
+Q850324,company,H. J. Heinz Company,0,-1,15.488527,1.437586
+Q953040,company,Searchlight Pictures,0,-1,15.104731,0.2814769
+Q473873,company,Vevo,0,-1,23.05939,-7.520534
+Q796354,company,BMW plant Hams Hall,0,70,14.819197,0.5604988
+Q2377451,company,Star Channel,0,-1,18.528471,2.1674879
+Q3110754,company,Google Catalogs,0,79,17.8814,-15.387103
+Q3943701,company,Sky Brasil,0,-1,16.19408,1.5141203
+Q4673224,company,Aces Studio,0,46,16.054146,-0.15249984
+Q5476561,company,Fox,0,71,18.124731,2.2419274
+Q5583843,company,Google Help Forums,0,-1,15.182756,-3.5092192
+Q21175268,company,Waggoner Ranch,1,-1,-13.357744,9.687418
+Q22906681,company,BebaPay,0,88,16.35968,-6.0524564
+Q56275621,company,Musashi,4,2,18.555134,21.30421
+Q56512593,company,Google Dataset Search,0,-1,16.398043,-6.092053
+Q118623270,company,ASICS,0,-1,14.413432,1.5021247
+Q139746409,company,The Deployment Company,0,22,17.434,1.8020204
+Q274,company,Ardbeg,0,-1,15.382891,1.5843298
+Q1816282,company,On2 Technologies,0,46,16.040222,-0.08771841
+Q22906322,company,Amazon Books,0,45,16.319458,0.018374793
+Q5275948,company,Digital Photography Review,0,77,14.330919,-1.8004261
+Q19757718,company,Paytm,0,-1,13.727052,1.6937954
+Q135622,company,Google Translate,0,79,17.91498,-15.42037
+Q173935,company,TV8,0,-1,18.108936,3.2603562
+Q978096,company,BigPark,0,42,16.247946,1.3053241
+Q1146863,company,Live Search,0,78,1.3394635,-14.556022
+Q1200698,company,Le Bon Marché,0,59,15.770428,1.8732888
+Q1895661,company,Suning.com,0,19,15.336775,-0.061418604
+Q3110761,company,Google Offers,0,88,16.2524,-5.9382358
+Q4545920,company,10//2,0,74,14.380508,0.19770908
+Q4815607,company,Athlone House,2,14,16.428694,9.706358
+Q6479764,company,Aperam,2,-1,16.38007,1.984555
+Q10303178,company,International Meal Company,0,-1,16.39891,1.9626042
+Q25550681,company,.zappos,0,73,13.250719,-1.2211648
+Q46996829,company,Bloomberg London,0,-1,18.223091,1.8816395
+Q48837291,company,Los Angeles Gladiators,0,-1,18.005306,2.192413
+Q123485703,company,OpenAI Holdings,0,22,17.457333,1.8037633
+Q37156,company,IBM,0,19,15.762194,0.18253744
+Q1340362,company,Radio Classique,0,-1,14.245225,1.8529974
+Q1784995,company,Alfred Dunhill,0,31,15.7320175,1.0446789
+Q157974,company,Glenmorangie distillery,0,-1,15.376203,1.6095634
+Q471891,company,De Beers,2,17,15.666049,12.706843
+Q683102,company,Thorntons,0,-1,15.425816,1.3203315
+Q1129295,company,Mojang Studios,0,20,16.239037,0.9177071
+Q3327046,company,OYSHO,0,47,16.059473,0.23020831
+Q182496,company,Microsoft Bing,0,81,12.002376,-7.1563196
+Q796752,company,BMW US Manufacturing Company,0,70,14.67881,0.4517132
+Q863756,company,Bing Maps,0,81,12.007226,-7.103607
+Q1113804,company,Comcast,2,17,15.799188,12.908671
+Q1198691,company,Google Finance,0,87,23.091045,-7.5455637
+Q1256188,company,Ping An Insurance,0,-1,15.841333,0.247315
+Q1775265,company,Arsenal W.F.C.,0,-1,18.319067,1.9836411
+Q2327932,company,Google Moon,0,86,14.797972,-3.8164763
+Q6547045,company,like.com,0,-1,14.36287,-2.2572155
+Q7991386,company,What They Play,0,74,14.101782,0.08023676
+Q19844315,company,Star Classics,0,72,18.517612,1.966069
+Q21614062,company,Google Fi,0,80,17.758886,-15.263409
+Q28000367,company,Lift Labs,0,80,17.73325,-15.237483
+Q3067564,company,New World Pictures,0,-1,14.708408,0.3555096
+Q116814157,company,Clarity Media Group,2,17,15.834246,12.3343725
+Q15330,company,Waymo,0,20,16.219435,0.7069414
+Q206297,company,Colorado Avalanche,0,-1,18.426798,1.8673923
+Q212193,company,Nutella,0,-1,14.292596,1.9386321
+Q306585,company,Channel V,0,57,18.302357,3.390797
+Q1047941,company,Picasa Web Albums,0,87,23.055614,-7.554073
+Q1065154,company,Microsoft Academic Search,0,78,1.3569124,-14.538484
+Q1122325,company,Gears,0,90,23.0862,-7.5482526
+Q1537673,company,Google Contacts,0,79,17.885984,-15.391691
+Q4914149,company,MSN Travel,0,84,11.335993,-7.1297293
+Q4914152,company,Bing Videos,0,84,11.759234,-7.292311
+Q5427400,company,Star Comedy,0,-1,13.748952,0.93333197
+Q7915220,company,Worldpay,2,17,17.191301,11.858718
+Q9303048,company,Microsoft Vine,0,84,11.729605,-7.277772
+Q15281614,company,Xbox,0,78,1.3695041,-14.525901
+Q19945981,company,Fox Africa,0,-1,18.536028,2.22328
+Q60712485,company,Flowervale,2,17,15.195318,12.827786
+Q115564437,company,ChatGPT,0,22,17.343687,1.7887512
+Q51974,company,Hamburger SV,2,17,15.378683,12.552369
+Q230051,company,Alexa Internet,0,77,14.322386,-1.7936286
+Q1126244,company,Dow Jones & Company,2,17,17.148418,11.671468
+Q3114054,company,Zara Home,0,-1,15.794946,0.197872
+Q3749167,company,Fox International Channels Italy,0,60,13.731855,1.6316488
+Q247498,company,Fox,0,57,18.250862,3.365719
+Q306623,company,elgooG,0,-1,15.149159,-3.5396748
+Q476786,company,Google Buzz,0,88,16.191862,-5.876305
+Q703212,company,BMW Museum,0,-1,14.195063,1.9722029
+Q796784,company,BMW i,0,-1,14.240819,0.3316887
+Q974505,company,Indian Wells Open,4,2,18.5726,21.286848
+Q1411292,company,Fidelity Investments,2,17,15.779239,12.780847
+Q1628791,company,Amazon CloudFront,0,77,14.296402,-1.8084388
+Q5144792,company,Colgin Cellars,0,70,14.731939,0.50540835
+Q5427397,company,FX,0,57,18.298805,3.3847532
+Q5476820,company,Fox Movie Channel,0,74,14.180406,0.22077665
+Q12010467,company,Weibo Corporation,0,19,15.049764,-0.3000271
+Q15023900,company,Lifescape,0,79,17.872377,-15.378067
+Q17011854,company,Make Up For Ever,0,66,14.183598,1.9462578
+Q21064707,company,White Pearl,1,-1,-4.3327384,-5.1508517
+Q48817502,company,Columbia Data Center,0,81,12.013961,-7.1181593
+Q171186,company,Blogger,0,-1,13.896713,0.23136845
+Q56348898,company,Microsoft Casual Games,0,46,16.043451,-0.16548663
+Q189601,company,Zenith,0,-1,15.57351,1.5206714
+Q20063955,company,NetEase Cloud Music,0,-1,15.205124,-0.0193502
+Q347187,company,Dom Pérignon,0,67,14.929666,1.9823058
+Q420953,company,Air Jordan,0,-1,14.973105,0.32169425
+Q963120,company,Google Developers,0,86,14.797491,-3.815561
+Q1537675,company,Trimble 3D Warehouse,0,87,23.111053,-7.52509
+Q2045936,company,so.cl,0,84,11.835105,-7.263659
+Q2334242,company,Google Pay Send,0,82,13.957656,-2.859295
+Q2593067,company,Amazon S3,0,77,14.310503,-1.7900245
+Q5127747,company,Claro TV+,0,-1,18.106142,3.2369964
+Q5324991,company,EagleBank,0,19,15.227413,-0.19891146
+Q20573011,company,.gle,0,88,16.401703,-6.096941
+Q22079686,company,L1 Energy,0,-1,18.118645,3.0601342
+Q24282966,company,MONETA Bank,0,19,16.272856,1.9172161
+Q43774968,company,Fox Sports Peru,0,-1,18.435387,2.5256553
+Q84587740,company,Los Angeles Guerrillas,0,-1,18.004047,2.1782482
+Q85727717,company,One Medical,0,19,15.219023,-0.23024501
+Q104481392,company,Petroineos Trading,0,57,18.214918,3.3556983
+Q610350,company,Veuve Clicquot,0,-1,15.334062,1.8359202
+Q16937124,company,Fox Lab,0,74,14.215798,0.15674932
+Q164203,company,VirusTotal,0,-1,14.197235,-2.5034716
+Q4038038,company,En+ Group,2,17,15.948609,12.683507
+Q164746,company,The Wall Street Journal,0,-1,15.3926,1.5354078
+Q187063,company,Lanai,0,14,16.441605,9.694583
+Q201653,company,SoftBank Group,2,17,15.806854,12.786045
+Q300311,company,A,1,40,-10.126478,18.746355
+Q478214,company,Tesla,2,17,16.78686,11.862215
+Q1138257,company,Google Map Maker,0,89,23.108736,-7.564382
+Q1340361,company,State Bank of India,2,-1,15.848072,12.844692
+Q2737191,company,Google Mars,0,87,23.103937,-7.55869
+Q3235742,company,Google Patents,0,79,17.87085,-15.376814
+Q5072376,company,Channel 9,0,78,1.3528575,-14.542391
+Q6738851,company,Makati Shangri-La,0,54,14.46803,1.2142607
+Q6994244,company,Neotonic Software,0,-1,15.184344,-3.5109782
+Q7333756,company,RightsFlow,0,82,13.932714,-3.2418964
+Q7493603,company,Shelfari,0,77,14.31731,-1.7971509
+Q9035455,company,Star Premium,0,57,18.256563,3.3691537
+Q10854602,company,Just Do It,0,74,14.238554,0.19314599
+Q8043371,company,Launchworks,0,46,16.018646,-0.17506297
+Q18643672,company,Jio,2,17,17.104908,12.015493
+Q142348,company,Le Parisien,0,-1,14.637033,1.9373465
+Q231396,company,Orkut,0,86,14.828429,-3.7885823
+Q240638,company,CodePlex,0,84,11.326238,-7.118662
+Q337377,company,Los Angeles Rams,0,-1,18.350231,1.8204681
+Q369089,company,Google Arts & Culture,0,82,13.958023,-2.875032
+Q694178,company,Googleplex,0,17,16.490328,10.67409
+Q864889,company,Microsoft OneDrive,0,84,11.365827,-7.1422925
+Q2275601,company,30 Hudson Street,0,-1,13.970888,0.27753803
+Q2673730,company,GOOG-411,0,90,23.093493,-7.548518
+Q3336878,company,National Geographic,0,71,18.1194,2.1903274
+Q3400976,company,Microsoft PowerToys,0,78,1.3468326,-14.548667
+Q4745956,company,Amevi,4,2,18.551588,21.307428
+Q5287259,company,docs.com,0,78,1.3596942,-14.53584
+Q5583816,company,Google Chrome extension,0,79,17.92983,-15.435813
+Q7093962,company,Onitsuka Tiger,0,-1,15.872759,1.9015236
+Q26196912,company,Cheval Blanc St-Barth Isle de France,0,66,14.258341,1.9633739
+Q60969048,company,Valoria B,4,2,18.58843,21.271143
+Q918,company,X,2,14,16.454384,9.653298
+Q224599,company,Powerset,0,81,12.008921,-7.09326
+Q246125,company,Skype Technologies,0,20,16.23633,0.94387805
+Q21019111,company,SoftBank Robotics Group,0,60,13.787646,1.6613419
+Q330120,company,Carolina Panthers,2,17,15.792494,12.356054
+Q334204,company,Morgan Stanley,2,17,16.936531,11.731563
+Q688755,company,A1 Telekom Austria Group,0,-1,16.341696,1.9831134
+Q841814,company,Windows Live,0,78,1.348126,-14.547441
+Q848618,company,Google Notebook,0,87,23.11388,-7.5680585
+Q1011979,company,Google Latitude,0,80,17.76176,-15.266324
+Q1196231,company,Government Pension Fund Global,2,17,15.183095,12.840041
+Q2855146,company,Portrait of Professor Benjamin H. Rand,4,-1,15.719863,10.811806
+Q3306902,company,Google Blog Search,0,86,14.801394,-3.829077
+Q4605228,company,Google Cloud Storage,0,79,17.934175,-15.440146
+Q4928189,company,Bloomberg Law,0,-1,18.019396,2.126684
+Q5063092,company,Lumen Technologies,2,17,15.77947,12.900511
+Q6146488,company,Shangri-La Hotel Singapore,0,-1,14.519871,1.1678088
+Q16972647,company,Google Chrome app,0,79,17.94681,-15.452879
+Q18351488,company,Magic Leap,0,-1,15.343737,-0.11155724
+Q18859887,company,Project Zero,0,88,16.391407,-6.0868406
+Q37672192,company,ESPN Premium Argentina,0,71,18.054306,2.2145321
+Q1189112,company,Nat Geo Music,0,-1,13.802925,0.6539529
+Q1686544,company,Loro Piana,0,59,15.944156,1.8629429
+Q3365049,company,Parfums Givenchy,0,66,14.476689,1.9659594
+Q30922503,company,SB Cloud,0,63,13.653415,1.3803548
+Q79564,company,Google Now,0,88,16.341705,-6.031245
+Q328216,company,Google Search Console,0,83,13.918785,-3.3121352
+Q371973,company,Bill Gates's house,4,2,18.558462,21.300997
+Q653927,company,Swoosh,0,74,14.497407,0.2128769
+Q1656230,company,Phillips 66,0,-1,15.615025,0.22858734
+Q2359213,company,Goodreads,0,77,14.308254,-1.7854832
+Q3121017,company,Stadionul Oțelul,0,-1,13.728829,1.2373703
+Q3238742,company,Google Bookmarks,0,86,14.798722,-3.8167233
+Q3630161,company,STAR One,0,60,13.744479,1.6795485
+Q3631285,company,Aardvark,0,89,23.085058,-7.5405912
+Q8042672,company,XYZnetworks,0,-1,16.0389,0.40555564
+Q28854725,company,ClearBank,0,-1,14.526653,0.33845913
+Q124434213,company,Netmeds,0,-1,14.510954,1.7917281
+Q132225810,company,Amalar Holding,2,17,15.213031,12.819078
+Q137710657,company,Dragonfly,4,2,18.574423,21.285103
+Q58508,company,meebo,0,83,13.908251,-3.3384523
+Q166561,company,Google Fiber,0,82,13.953769,-2.907937
+Q1075391,company,Chloé,0,-1,14.584252,1.8161923
+Q642408,company,Colorado Rapids,0,-1,18.12148,2.0636377
+Q2456368,company,JD Edwards,0,-1,16.128847,0.3818728
+Q509284,company,Google Workspace,0,46,15.977835,-0.13418438
+Q923193,company,Les Échos,2,17,17.19498,11.709856
+Q1059233,company,Kinder Chocolate,0,-1,14.3357115,1.9333626
+Q1537691,company,Google Optimize,0,79,17.911533,-15.417502
+Q1583780,company,La Samaritaine,0,59,15.83302,1.8640476
+Q4807249,company,Askville,0,77,14.307301,-1.7875481
+Q4879682,company,Beechwood,4,-1,18.54564,21.313284
+Q5476940,company,Fox Sports Brasil,0,57,18.263088,3.4271004
+Q6972876,company,National Geographic Channel,0,57,18.235876,3.336938
+Q10847349,company,Google URL Shortener,0,82,13.96444,-2.944809
+Q18275458,company,Google Directory,0,79,17.909643,-15.415618
+Q39086893,company,BITE Beauty,0,70,14.742984,0.49212834
+Q42323573,company,Amazon HQ2,0,73,13.254441,-1.2077209
+Q100711695,company,eero,0,77,14.331546,-2.0077958
+Q364,company,GitHub,0,81,12.015275,-7.0772085
+Q12020,company,Google News,0,-1,13.912961,-3.3420947
+Q642707,company,Rare Ltd.,0,23,17.77434,1.5490682
+Q658961,company,Piaget,0,31,15.666936,1.3409094
+Q62341,company,Vacheron Constantin,0,31,15.570229,1.4187527
+Q1928814,company,PeopleSoft,0,-1,16.154612,0.32516488
+Q3322945,company,Stradivarius,0,47,16.048605,0.37400755
+Q2408041,company,Sephora,0,59,16.015368,1.7896549
+Q51135597,company,Fenty Beauty,0,20,15.967531,1.0051768
+Q1642605,company,Rusal,2,17,16.90687,11.71484
+Q192845,company,MSN,0,85,10.741809,-6.918705
+Q596588,company,Clos des Lambrays,0,66,14.179037,1.936179
+Q725793,company,Union Pacific Railroad,2,-1,15.807586,12.900402
+Q744149,company,Wells Fargo,0,19,15.68924,0.19275151
+Q4796642,company,Artsy,3,0,13.498971,10.917775
+Q5583801,company,Google Workspace Marketplace,0,79,17.893908,-15.399886
+Q7736010,company,The Gazette,0,21,17.422693,1.8004817
+Q15930736,company,NetEase Mail,0,54,14.627039,0.8070642
+Q20671898,company,Google Link Graph,0,79,17.938892,-15.444862
+Q21190510,company,DiDi,0,42,16.084553,0.48347694
+Q28136779,company,Microsoft Academic,0,-1,11.971547,-7.215517
+Q41793761,company,BMW factory,0,70,14.758892,0.526515
+Q17081187,company,Terra Bella,0,82,13.964357,-2.9529846
+Q68576014,company,INLT,0,73,13.248312,-1.2052094
+Q11079561,company,Damai Entertainment,0,19,15.094993,-0.25901857
+Q538587,company,Cartier,0,-1,15.675906,1.7250023
+Q645984,company,TAG Heuer,0,-1,15.600365,1.5345429
+Q219136,company,Outlook.com,0,85,10.742194,-6.9187417
+Q246157,company,Corbel,0,78,1.3561076,-14.539441
+Q246962,company,Colorado Mammoth,0,-1,18.077005,2.1538677
+Q307468,company,bTV,0,-1,16.233978,1.4661492
+Q715030,company,STAR Chinese Channel,0,57,18.340796,3.415996
+Q715035,company,STAR Chinese Movies,0,57,18.317928,3.4083378
+Q715045,company,Star Movies,0,71,18.298038,2.1272745
+Q1806967,company,Ruinart,0,-1,15.382309,1.806223
+Q2932911,company,Caffè Cova,0,66,14.142602,1.9144088
+Q5476558,company,Star Channel,0,-1,18.29385,2.646121
+Q7488584,company,"Shangri-La Hotel, Tokyo",0,54,14.393477,1.413454
+Q15524972,company,Bloomberg TV Indonesia Jakarta,0,-1,18.249859,3.3600273
+Q18357313,company,Inbox by Gmail,0,-1,13.943864,-2.8853202
+Q19844313,company,Star Comedy,0,72,18.548254,1.9801286
+Q21490961,company,Microsoft Translator,0,78,1.3412308,-14.554331
+Q2961620,company,Chaumet,0,-1,15.402223,1.7814716
+Q5204929,company,DFS Galleria,0,-1,15.541247,2.0115964
+Q378698,company,Jaeger-LeCoultre,0,31,15.6620655,1.3778096
+Q170438,company,111 Eighth Avenue,0,-1,14.554334,0.26388946
+Q216272,company,23andMe,3,0,13.479268,10.926191
+Q526963,company,BMW Headquarters,0,-1,14.201467,1.9507829
+Q1023871,company,CMC Markets,0,-1,15.329945,0.35649705
+Q1119662,company,Imagination Technologies,0,-1,14.957274,-0.20654726
+Q1424622,company,Google Answers,0,-1,15.1473675,-3.5390093
+Q1983108,company,Google Questions and Answers,0,90,23.080263,-7.5357733
+Q2499854,company,Office Online,0,84,11.775642,-7.3125486
+Q3630287,company,Google Image Labeler,0,79,17.950373,-15.456359
+Q3835206,company,Live Search Academic,0,78,1.3556713,-14.539736
+Q3835210,company,Live Search Books,0,78,1.3690963,-14.526463
+Q6840240,company,Microsoft Update Catalog,0,78,1.3373821,-14.558178
+Q16658878,company,Murdoch family,2,17,15.31808,12.729152
+Q18199129,company,Sway,0,84,11.879565,-7.254638
+Q39048411,company,Shangri-La Hotel,0,-1,14.471532,0.9741011
+Q48796826,company,Terrazas de los Andes,0,-1,14.285387,1.9473993
+Q124734193,company,OpenAI GP,0,22,17.409424,1.7919445
+Q285161,company,iRobot,0,19,15.333191,-0.15342595
+Q4042525,company,Amazon Lab126,0,77,14.347992,-1.7693374
+Q194360,company,American Express,0,19,15.662395,0.22063155
+Q1234590,company,Dofasco,0,-1,15.785733,1.9121723
+Q60712119,company,PPF TMT Holdco 1,0,-1,14.10475,1.8686105
+Q131910,company,Viva Engage,0,81,12.0159235,-7.121884
+Q371060,company,Google Reader,0,86,14.795138,-3.824343
+Q1137991,company,Thomas Pink,0,-1,14.770583,0.43983215
+Q2736257,company,Google Voice Search,0,79,17.92053,-15.426473
+Q3086862,company,Fred Joaillier,0,67,14.845284,1.9844569
+Q3295867,company,The Coca-Cola Company,0,19,15.688128,0.20817737
+Q3700309,company,DCT,0,21,17.599865,1.827533
+Q4044236,company,Microsoft Popfly,0,84,11.376653,-7.147145
+Q4759462,company,Android sculptures,0,80,17.78723,-15.291654
+Q6435059,company,Kowloon Shangri-La,0,-1,14.466003,1.5576068
+Q7663628,company,System Center Advisor,0,78,1.34781,-14.547786
+Q23037283,company,Fox Sports Colombia,0,57,18.297794,3.3957431
+Q23957588,company,Visual China Group,2,17,15.747093,12.864358
+Q9617,company,Arsenal F.C.,2,-1,16.56346,10.815135
+Q50008,company,The Times,0,31,15.5988245,1.3692234
+Q6784797,company,Massive Incorporated,0,84,11.258977,-7.0896964
+Q27676067,company,Amazon Go,0,45,16.306953,0.0270661
+Q98081129,company,Twitch Interactive,0,45,16.324211,0.02179662
+Q2665841,company,Double Helix Games,0,20,16.182985,0.9196675
+Q2708181,company,Van Cleef & Arpels,0,-1,15.1062355,1.9150614
+Q183480,company,Google AdSense,0,79,17.854963,-15.360875
+Q206033,company,Google Books,0,83,13.896894,-3.3437138
+Q664672,company,Google Code Search,0,87,23.092787,-7.5673704
+Q675585,company,Moody's Corporation,0,19,15.467835,0.053292
+Q947870,company,Torre Latinoamericana,1,-1,-5.539917,-3.7647684
+Q2037125,company,State Street Corporation,2,17,15.854494,12.8712635
+Q2233943,company,Google Programmable Search Engine,0,79,17.927551,-15.433501
+Q3737417,company,FX,0,57,18.275484,3.3363023
+Q5476545,company,Fox,0,57,18.291601,3.3801694
+Q5476840,company,Fox Movies Premium,0,75,13.935203,0.24346551
+Q5583854,company,Google Moderator,0,79,17.947199,-15.453158
+Q6715783,company,MGS Mobile Gaming,0,46,16.005785,-0.17142506
+Q7249173,company,Project Kenai,0,76,14.184283,-1.0001235
+Q17994474,company,FOX Life,0,-1,18.548847,2.177572
+Q96745556,company,Olderfrey Holdings,2,17,15.811814,12.355237
+Q948531,company,Celine,0,59,15.863936,1.8858956
+Q1330945,company,Champagne Krug,0,59,15.529083,1.8944798
+Q4045977,company,Belmond,0,19,15.292776,-0.12492517
+Q15733006,company,Google DeepMind,0,-1,13.979769,-3.1414716
+Q7719162,company,Book Depository,0,77,14.318421,-1.8722486
+Q12391713,company,Lefties,0,47,16.035837,0.42247042
+Q572134,company,Brooklyn Nets,4,2,18.58818,21.271654
+Q806626,company,Bank Central Asia,2,-1,16.704317,1.9218676
+Q840820,company,Google Groups,0,79,17.887953,-15.393896
+Q913902,company,Google Account,0,79,17.923157,-15.429086
+Q958338,company,Microsoft TechNet,0,85,10.779355,-6.928838
+Q1158883,company,D-2,0,21,17.560776,1.8149314
+Q2297653,company,Kinder Bueno,0,-1,14.877398,0.67245054
+Q2547997,company,Windows Live Call,0,78,1.4057747,-14.489822
+Q2679822,company,FX,0,-1,18.273428,2.7165213
+Q4904867,company,BigQuery,0,79,17.922838,-15.42899
+Q16049689,company,.みんな,0,88,16.399555,-6.09283
+Q18712205,company,EPIC TV,4,2,18.5703,21.288961
+Q19844347,company,Star Series,0,72,18.536743,1.9689907
+Q24033137,company,.yamaxun,0,73,13.231819,-1.2038606
+Q4048134,company,Reflexive Entertainment,0,45,16.380861,0.066408664
+Q142691,company,Montblanc International GmbH,0,-1,15.857747,1.7998114
+Q2895769,company,Benefit Cosmetics,0,-1,14.791578,0.40816367
+Q308993,company,NeXT,3,0,13.470795,10.9248295
+Q623456,company,Google Sites,0,89,23.076801,-7.5323424
+Q658148,company,Hotmail Calendar,0,78,1.3718579,-14.523747
+Q1143917,company,Meizu,0,-1,13.8341675,1.1141162
+Q2889043,company,Bing Webmaster Center,0,84,11.733527,-7.2693224
+Q3153914,company,Investir,0,-1,15.683463,0.7149936
+Q3173864,company,Patou,0,67,15.04682,1.9553553
+Q7838011,company,Trello,0,54,14.543881,0.8442409
+Q8007810,company,Huayi Brothers,0,19,15.135963,-0.25336972
+Q16851797,company,Cape Mentelle Vineyards,0,-1,14.333838,1.9269007
+Q17385422,company,Google Domains,0,79,17.92251,-15.428438
+Q20007086,company,Google Photos,0,17,16.51133,10.702352
+Q24063850,company,.NET My Services,0,78,1.3500717,-14.545539
+Q25352517,company,FX,0,57,18.33868,3.3904006
+Q30321616,company,Altaba,2,17,15.8524065,12.869423
+Q135682958,company,WP Company,0,21,17.412348,1.7974415
+Q356,company,Google+,0,82,13.955756,-2.8758793
+Q136716113,company,OpenAI Group PBC,0,-1,13.927379,0.16668098
+Q173339,company,BMW M,0,-1,14.217648,1.9656136
+Q691029,company,Pull&Bear,0,47,16.10538,0.4411084
+Q2056628,company,Acqua di Parma,0,-1,15.525518,1.9709815
+Q220577,company,Google Analytics,0,80,17.74424,-15.248615
+Q494817,company,Google Scholar,0,86,14.786121,-3.7969456
+Q505275,company,Capital Group Companies,2,17,15.485364,12.69403
+Q641542,company,Microsoft account,0,78,1.3818748,-14.513736
+Q655286,company,Gates Foundation,2,17,16.514744,11.161485
+Q976396,company,Los Angeles Clippers,2,14,16.450424,9.691585
+Q1174202,company,Sky TG24,0,-1,18.041412,3.2171822
+Q1427761,company,Indian Wells Tennis Garden,4,2,18.56574,21.2935
+Q1803765,company,Yogurette,0,-1,14.907065,0.7268721
+Q5427403,company,FX Australia,0,57,18.264368,3.3785708
+Q5476721,company,Nat Geo/Fox HD,0,57,18.316545,3.416531
+Q7953259,company,WNBP,0,-1,18.295856,1.8462806
+Q11775280,company,Google Tag Manager,0,80,17.746334,-15.250622
+Q17023100,company,Koubei,0,63,13.659568,1.1947904
+Q17265718,company,Fox,0,-1,18.122705,2.3254292
+Q25422520,company,Google Nearline,0,79,17.89854,-15.404462
+Q3735740,company,Fox Business,0,75,14.160258,0.29399726
+Q116053737,company,PPF Industrial Holding,0,-1,13.969931,1.6596967
+Q14270642,company,Bloomberg News,0,23,17.762075,1.5625925
+Q18654938,company,Espérance-Longdoz,0,-1,15.740399,1.9390954
+Q1663991,company,Woot,0,45,16.316122,0.047509957
+Q270363,company,Société Générale,2,17,15.839195,12.859539
+Q352773,company,AddThis,0,76,14.174782,-0.96278846
+Q683814,company,Codex Leicester,0,14,16.450052,9.690229
+Q848985,company,Microsoft Developer Network,0,85,10.737562,-6.918179
+Q1012004,company,Google Public DNS,0,89,23.082146,-7.539411
+Q1433417,company,Google Shopping,0,-1,14.357238,-2.232137
+Q2971305,company,Château de la Mormaire,1,36,-4.659603,-5.173662
+Q4039596,company,google.by,0,-1,13.644715,1.5836608
+Q4710305,company,NOW,0,75,13.919906,0.3067151
+Q4740857,company,Amazon S3 Glacier,0,77,14.286662,-1.8556798
+Q6717831,company,MSN China,0,-1,13.653348,1.2996148
+Q16638513,company,Google Garage,0,80,17.7229,-15.227142
+Q63481268,company,Alooma,0,-1,13.605492,1.4292724
+Q64023431,company,Ramsbury Invest,2,17,15.827717,12.345903
+Q41574,company,PL/SQL,0,76,14.089765,-0.9444962
+Q4048220,company,Revolution Analytics,0,-1,15.791456,-0.10659825
+Q30338593,company,Deutsche Bank,2,17,15.375016,12.639519
+Q1229287,company,Hennessy,0,-1,15.368516,1.8120565
+Q116002,company,200 West Street,0,-1,13.972326,0.26041028
+Q116232,company,Mini,0,70,14.758018,0.51602215
+Q211374,company,New York Post,0,-1,15.436277,1.5336564
+Q239516,company,Panoramio,0,-1,13.964027,-2.8324187
+Q288567,company,iPlanet,0,-1,13.881475,-0.97343296
+Q841959,company,"Island Shangri-La, Hong Kong",0,-1,14.445327,1.5360147
+Q2118736,company,MSN Groups,0,85,10.736121,-6.9163256
+Q2993404,company,Connaissance des arts,0,-1,14.508002,1.9318293
+Q3481407,company,Shangri-La Hotel Paris,0,-1,15.200277,1.9164968
+Q4914134,company,Bing Health,0,84,11.792728,-7.2762513
+Q4998403,company,Bloomberg Industry Group,0,-1,18.380507,1.7630988
+Q5583830,company,Google Dictionary,0,89,23.079325,-7.5366144
+Q7948665,company,WDYL,0,88,16.25526,-5.9415464
+Q10388504,company,Utilísima,0,71,18.155409,2.2118654
+Q20571273,company,.bing,0,84,11.891705,-7.237843
+Q22032185,company,ValueAct Capital,2,17,15.54511,12.699382
+Q106466453,company,Chelton Properties,3,0,13.467424,10.926606
+Q318128,company,AbeBooks,0,-1,13.696354,1.6317452
+Q6717838,company,MSN Internet Access,0,78,1.2914304,-14.604109
+Q699529,company,Moët & Chandon,2,17,17.21556,11.676756
+Q319515,company,Converse,0,-1,15.801553,0.7883526
+Q41750199,company,Google Italy,0,-1,13.603429,1.4250283
+Q1000428,company,MySQL AB,0,20,16.209324,0.9542928
+Q2014847,company,BabyTV,0,75,13.944231,0.2650393
+Q649632,company,Dharavi,4,2,18.571245,21.288042
+Q1062711,company,Games for Windows,0,81,12.009305,-7.10935
+Q1742118,company,Kingdom Holding Company,2,17,15.725722,12.896858
+Q2452519,company,Google Friend Connect,0,79,17.954811,-15.461048
+Q5151724,company,ComiXology,0,77,14.320552,-1.8031625
+Q5476678,company,Fox Crime Asia,0,-1,13.788517,0.65284944
+Q5477218,company,Foxstar Productions,0,-1,16.073528,0.3912241
+Q5583836,company,Google Flights,0,82,13.95047,-2.8542726
+Q6717849,company,MSN Music,0,78,1.3664687,-14.52914
+Q20712437,company,Microsoft Garage,0,78,1.3795538,-14.516025
+Q46845259,company,Elon Musk's Tesla Roadster,4,2,18.590315,21.269712
+Q112610835,company,Bloomberg.com,0,-1,18.022793,2.0015137
+Q136461484,company,Vantor,0,22,17.461586,1.8177048
+Q1011981,company,Google China,0,63,13.60612,1.2463508
+Q138109,company,Baume et Mercier,0,31,15.680121,1.3267187
+Q3073996,company,Xamarin,0,46,16.00853,-0.19612211
+Q207656,company,Apache Wave,0,79,17.887579,-15.393495
+Q219635,company,BlackRock,2,17,17.033236,11.775899
+Q219885,company,Google Videos,0,86,14.779467,-3.8380349
+Q431241,company,Google Labs,0,79,17.901594,-15.407572
+Q540202,company,Google Cloud Print,0,88,16.223717,-5.9083424
+Q699614,company,BMW Welt,0,-1,14.137943,1.9576
+Q739084,company,U.S. Bancorp,0,19,15.66822,0.12720521
+Q844992,company,Dodgeball,0,-1,15.185231,-3.5068333
+Q966905,company,Loewe,0,-1,15.684729,1.5563849
+Q2878637,company,Bing News,0,84,11.73077,-7.282071
+Q4836736,company,bTV Comedy,0,60,13.748068,1.6950288
+Q5289839,company,Domaine Chandon,0,-1,14.858751,0.72084606
+Q13197861,company,Sky Sport,0,-1,18.100464,3.2569597
+Q19520501,company,SoFi Stadium,0,-1,18.406107,1.9041413
+Q39080697,company,Uno TV,0,-1,18.074535,3.2813814
+Q48596158,company,Amazon Spheres,0,73,13.253732,-1.2077063
+Q124993733,company,Microsoft,0,78,1.4006473,-14.494974
+Q1553251,company,Guerlain,0,59,15.667489,1.8797475
+Q3365053,company,Parfums Christian Dior,0,-1,15.863748,1.9237337
+Q51712,company,Google Voice,0,83,13.909242,-3.339949
+Q100292691,company,XXVI Holdings,2,17,17.175726,11.684855
+Q332268,company,Ciao,0,-1,13.706053,1.5526791
+Q1195237,company,Mumbai Indians,2,14,16.457924,9.698212
+Q1827543,company,Google Chrome Experiments,0,79,17.955738,-15.461654
+Q2095955,company,The Courier-Mail,0,-1,15.152942,1.95815
+Q2605933,company,Google Hacking Database,0,79,17.912941,-15.418927
+Q2611367,company,Windows Live Web Messenger,0,78,1.3452761,-14.550306
+Q2737647,company,Pyra Labs,2,17,17.156801,11.679461
+Q3857021,company,Microsoft Pinpoint,0,84,11.667278,-7.2451105
+Q5209205,company,DailyFill,0,74,14.072698,0.15270044
+Q5476819,company,Fox Movies,0,71,18.105827,2.203799
+Q5582926,company,Good Science Studio,0,46,16.033735,-0.19174452
+Q7488588,company,"Shangri-La Mactan, Cebu",0,54,14.460653,1.2528201
+Q19866742,company,Realtor.com,0,-1,14.231844,0.37713814
+Q21015906,company,Day 1,0,73,13.2519,-1.2075043
+Q21015905,company,Amazon Tower I,0,73,13.253355,-1.2078238
+Q62833385,company,Starship,0,-1,18.09038,2.1847675
+Q53472173,company,Off-White,0,-1,16.210426,1.3196636
+Q271982,company,Google Ads,0,-1,15.187574,-3.507737
+Q11822675,company,ArcelorMittal Poland,0,-1,13.681355,1.180352
+Q14647,company,Sun Microsystems,0,19,15.2013855,-0.26930183
+Q186068,company,Fox News,0,-1,15.936769,0.42975348
+Q16967691,company,Press Play,0,42,16.254946,1.2934861
+Q926575,company,Fendi,0,-1,15.63149,1.9847976
+Q305910,company,iGoogle,0,79,17.902891,-15.408842
+Q816263,company,Belvedere,0,70,14.674069,0.44556516
+Q1090405,company,Château Cheval Blanc,0,66,14.231577,1.9602928
+Q1090764,company,Château d'Yquem,0,59,15.802076,1.8678769
+Q1156115,company,Windows Live Home,0,78,1.3090852,-14.586511
+Q1287437,company,Rimowa,0,67,15.127,1.8986561
+Q3049573,company,MSN Games,0,78,1.341175,-14.5543995
+Q3749166,company,Fox Life,0,57,18.283386,3.3444607
+Q5376156,company,endless.com,0,45,16.309029,0.042680014
+Q16927802,company,Google Express,0,79,17.94264,-15.448729
+Q17625342,company,Claro Sports,0,-1,18.133928,3.281668
+Q19844341,company,Star Fun,0,72,18.546972,1.9661633
+Q115657357,company,New Jersey Nets,4,2,18.602499,21.25734
+Q75776,company,Fox Sports,0,-1,14.109824,0.32824454
+Q191485,company,Louis Vuitton,0,59,15.8640785,1.8588935
+Q908662,company,Dimension Films,0,74,14.199755,0.19628319
+Q3600483,company,ABC Family Worldwide,0,-1,14.290285,0.19737524
+Q278880,company,A. Lange & Söhne,0,-1,15.21225,1.9278353
+Q7603552,company,State Street Global Advisors,2,17,15.424054,12.679557
+Q974700,company,Google Sky,0,90,23.099474,-7.5376883
+Q1018081,company,Butterfinger,0,-1,15.222623,1.2305099
+Q3117322,company,Agache,2,17,15.267953,12.79108
+Q3244518,company,Fox,0,-1,18.266825,2.7519681
+Q3373076,company,Pavillon de Muire,0,-1,15.3494,1.8035713
+Q5476691,company,Fox Family Movies,0,57,18.255585,3.3568053
+Q16241516,company,China World Hotel,0,54,14.454147,1.2644186
+Q16338095,company,Financière Pinault,2,17,15.254128,12.8268585
+Q16927666,company,Google Traffic,0,79,17.89014,-15.396111
+Q19840749,company,"Shangri-La Hotel, Bangkok",0,54,14.536947,1.0161496
+Q22079560,company,YourTV,0,75,13.965451,0.2519134
+Q25245121,company,Bloomberg Radio,0,-1,17.959167,1.9641001
+Q110544181,company,Google Bus,0,80,17.762295,-15.266742
+Q123485668,company,OpenAI Global,0,-1,12.003192,-7.1990137
+Q130729,company,Turn 10 Studios,0,46,16.075542,-0.20199074
+Q366651,company,"Audible, Inc.",0,45,16.319592,0.04843044
+Q4922077,company,The Coalition,0,42,16.258924,1.3273473
+Q13975,company,Bloomberg Television,0,14,16.499563,9.630365
+Q213660,company,LinkedIn,0,81,11.867272,-7.052105
+Q796603,company,BMW Motorrad World Endurance,0,-1,14.077361,1.8963093
+Q821969,company,Berluti,0,59,15.630947,1.963639
+Q849363,company,The Vanguard Group,2,17,15.660541,12.714004
+Q1090583,company,Château Latour,1,36,-4.657356,-5.1714063
+Q1148579,company,MyNetworkTV,0,75,13.947929,0.26730755
+Q1296464,company,Google Health,0,89,23.085514,-7.5408154
+Q2894122,company,Ms. Dewey,0,78,1.3562695,-14.539322
+Q2961234,company,Charter Communications,0,19,15.366751,-0.1426154
+Q4049531,company,Singapore Post,0,-1,15.421207,1.5842482
+Q4385596,company,java.net,0,76,14.184065,-0.97140396
+Q4640570,company,555 17th Street,0,72,18.56512,1.9993808
+Q15410057,company,Kinder,0,-1,14.909668,0.7788406
+Q17111283,company,Newton Vineyard,0,70,14.768066,0.48890427
+Q24838019,company,Ele.me,0,-1,13.894162,1.0763248
+Q60712354,company,PPF Holdings,2,17,15.243266,11.423737
+Q10854950,company,Liberty Ostrava,0,19,16.261293,1.9349333
+Q481464,company,LoveFilm,0,42,16.26969,1.3151569
+Q776845,company,FeedBurner,0,-1,14.937555,-3.6997
+Q788231,company,Massimo Dutti,0,47,16.070879,0.41577962
+Q102279854,company,Times Media,0,-1,14.522223,0.2793973
+Q162954,company,Denver Nuggets,0,-1,18.383204,1.8627162
+Q796504,company,DesignworksUSA,0,70,14.821909,0.5888698
+Q876646,company,Windows Live Spaces,0,84,11.296493,-7.106927
+Q2274634,company,Getlink,0,19,16.317183,1.948904
+Q3072529,company,Financière Agache,2,17,15.288521,12.776895
+Q3773423,company,Google Public Data Explorer,0,79,17.912958,-15.418883
+Q4836021,company,BMW Brilliance,0,-1,15.42888,0.86972773
+Q7390014,company,SF Broadcasting,0,-1,16.050718,0.38901627
+Q16890873,company,"Edsa Shangri-La, Manila",0,54,14.449532,1.2479427
+Q17994472,company,Template:Fhwuicon,0,72,18.544907,1.974956
+Q20548134,company,Pazo de Anceis,4,2,18.596697,21.263134
+Q20573262,company,.google,0,88,16.409832,-6.1060915
+Q48791239,company,Maxar Technologies,0,-1,17.5691,1.6873009
+Q110553619,company,Apple corporate shuttle,0,-1,17.723278,-15.224798
+Q42274,company,Google Earth,0,-1,15.183967,-3.5040343
+Q31327320,company,Microsoft s.r.o.,0,20,16.23251,0.96205205
+Q2300682,company,Cambria,0,84,11.293035,-7.0980854
+Q3020072,company,De Beers LV,2,-1,16.413816,10.730226
+Q504998,company,LVMH,2,17,16.939693,11.804649
+Q542767,company,Christian Dior,2,17,16.902304,12.1941
+Q193701,company,SpaceX,2,17,16.300165,12.583958
+Q21708200,company,OpenAI,2,17,16.359594,12.210439
+Q28874479,company,The Boring Company,2,17,16.561302,11.007078
+Q29043471,company,Neuralink,2,-1,16.267897,11.29731
+Q7555824,company,SolarCity,2,-1,16.481058,11.319048
+Q30686532,company,X.com,2,18,15.69447,10.647785
+Q7156556,company,PayPal Mafia,1,40,-10.134605,18.749067
+Q112626243,company,"X Holdings I, Inc.",2,17,15.741955,12.357393
+Q112626244,company,"X Holdings II, Inc.",2,14,16.439947,9.71434
+Q112626245,company,"X Holdings III, LLC",4,2,18.576838,21.282703
+Q117617480,company,X Corp.,2,17,17.21656,11.996069
+Q138921124,company,Xale AI,2,-1,15.543037,10.800129
+Q117705742,company,X Holdings Corp,2,17,17.030138,12.094132
+Q28222602,company,Zip2,2,11,14.727424,9.289369
+Q115815194,company,Thud,2,11,14.694377,9.323828
+Q120599684,company,SpaceXAI,2,17,17.067125,12.077791
+Q1390577,company,Twitter,2,17,16.911142,12.059549
+Q3884,company,Amazon,2,17,16.78466,12.141875
+Q166032,company,The Washington Post,4,-1,15.723624,10.796786
+Q5453113,company,First International Telecom,0,-1,16.293081,11.437966
+Q806739,company,Bankers Trust,2,-1,16.433857,11.323548
+Q21680767,company,Nash Holdings,2,17,16.327198,12.242829
+Q885836,company,Blue Origin,2,-1,14.7635145,9.240032
+Q85746831,company,Bezos Earth Fund,2,-1,14.815191,9.258892
+Q19900,company,Oracle Corporation,2,17,16.787382,12.306434
+Q261952,company,Ampex,2,17,16.552912,11.776846
+Q2842504,company,Amdahl Corporation,0,-1,16.279505,11.455407
+Q16242963,company,Annapurna Pictures,2,-1,15.393038,11.151714
+Q1288534,company,VistaDB,2,-1,15.546159,10.756054
+Q111425252,company,F50 League LLC,2,11,14.8414,9.285385
+Q217583,company,Berkshire Hathaway,2,17,16.878517,11.857597
+Q56284740,company,biBERK Business Insurance,2,11,14.727529,9.288251
+Q390285,company,Branded Entertainment Network,2,17,16.822498,12.233751
+Q2283,company,Microsoft,2,17,16.874678,11.941024
+Q2632842,company,Traf-O-Data,2,-1,14.971218,9.374285
+Q4050859,company,TerraPower,2,11,14.8985405,9.266592
+Q73801,company,Xbox Game Studios,2,17,17.214302,11.802327
+Q15064314,company,FWD.us,2,11,14.969312,9.358452
+Q1144725,company,Microsoft Research,2,11,14.702374,9.316193
+Q4206709,company,Cascade Investment,2,18,15.729881,10.754965
+Q1050976,company,bgC3,2,11,14.803256,9.274354
+Q2034767,company,Salomon Brothers,2,-1,16.294693,11.432457
+Q13977,company,Bloomberg L.P.,2,17,16.590914,12.3607
+Q42393368,company,Willett Advisors,2,11,14.917159,9.305759
+Q31122925,company,Bloomberg IP Holdings LLC,2,17,16.371954,12.262401
+Q2529982,company,The New York Times Company,1,7,-9.017619,7.817505
+Q482267,company,América Móvil,2,17,16.51079,12.178383
+Q1420164,company,Telmex,2,-1,16.556374,11.524035
+Q1770208,company,Claro,1,27,-7.092053,-1.4187633
+Q1396455,company,Grupo Carso,2,-1,16.29824,11.4761715
+Q3517255,company,Telcel,2,17,16.53756,10.73046
+Q2919781,company,Claro TV,2,17,16.512438,10.722506
+Q908931,company,Reliance Industries Limited,2,17,16.976889,12.0618
+Q122189669,company,Jio Financial,2,4,14.447507,9.495683
+Q7311028,company,Reliance Retail,2,17,16.385128,12.243024
+Q51752119,company,Jio Payments Bank Limited,2,17,16.513514,10.725755
+Q18393981,company,Reliance Foundation,2,17,17.26722,11.918053
+Q96418672,company,Jio Platforms,2,-1,15.692597,10.685805
+Q24589909,company,LYF,2,-1,14.741531,9.221172
+Q95,company,Google,2,17,17.067629,11.881256
+Q20800404,company,Alphabet Inc.,2,17,16.825384,12.057345
+Q9366,company,Google Search,2,17,16.546734,10.733437
+Q90921713,company,"H211, LLC",2,11,14.650848,9.348163
+Q147662,company,Zara,2,18,15.726361,10.709142
+Q44504,company,Inditex,2,17,16.45446,12.485001
+Q827258,company,Bershka,0,17,16.551172,10.761624
+Q61388253,company,Q61388253,2,-1,14.804475,9.2446995
+Q3328552,company,Uterqüe,0,17,16.573929,10.775818
+Q61390081,company,Pontegadea,2,11,14.80486,9.323635
+Q112958228,company,Lighter Than Air Research,2,11,14.839371,9.287096
+Q10895089,company,Nongfu Spring,2,-1,15.300035,10.23686
+Q380,company,Meta,2,17,16.528778,11.3661785
+Q1496384,company,"Koch, Inc.",2,-1,15.529319,11.248997
+Q709066,company,Arthur D. Little,2,-1,16.24993,11.464753
+Q17343056,company,Walton Enterprises,2,17,15.453339,11.657965
+Q23777930,company,Llama Company,2,-1,14.852398,9.274283
+Q327247,company,ASICS,2,-1,16.36411,11.9376745
+Q483915,company,Nike,2,17,16.472967,12.379159
+Q931207,company,Kering,2,-1,16.516113,10.690639
+Q2866000,company,Groupe Artémis,2,17,17.217505,11.975222
+Q2278052,company,Pinault Collection,2,11,14.920074,9.377399
+Q671267,company,Kuehne + Nagel,2,-1,16.20832,11.464839
+Q42419453,company,HSV Fußball AG,0,-1,15.935155,1.1227956
+Q269792,company,Ferrero SpA,2,17,16.384699,12.217315
+Q1604969,company,KOLOUR,2,17,16.357565,10.769462
+Q7638341,company,Sun Hung Kai & Co.,2,4,14.538531,9.469107
+Q1789188,company,Sun Hung Kai Properties,2,4,14.510821,9.463943
+Q5713273,company,Henderson China Holdings Ltd.,2,-1,14.814392,9.302387
+Q7649307,company,Susquehanna International Group,2,11,14.99559,9.395096
+Q3424738,company,Renaissance Technologies,2,-1,15.13141,9.539278
+Q880942,company,Blackstone Inc.,2,-1,14.933558,9.836616
+Q320207,company,SGL Carbon SE,0,-1,15.598138,10.857687
+Q5647056,company,Hancock Prospecting,2,-1,15.8846245,11.711715
+Q196259,company,NetEase,2,17,16.277847,12.322492
+Q135991992,company,Q135991992,1,29,-3.979039,-2.2087023
+Q623591,company,Grupo México,2,17,15.355484,11.354049
+Q977145,company,Ferromex,0,17,16.410032,10.67012
+Q5629103,company,HCL Technologies,2,-1,15.003615,9.397893
+Q5629100,company,HCL Infosystems,2,11,14.748846,9.330598
+Q1418936,company,HCL Enterprise,2,11,14.898322,9.375294
+Q20011294,company,Interactive Brokers,2,-1,14.5169525,9.454404
+Q4418250,company,Siberian Coal Energy Company,2,-1,14.923521,9.380823
+Q905159,company,EuroChem,2,18,15.577711,10.551107
+Q26678,company,BMW,2,17,16.91341,11.78287
+Q55264501,company,Djarum Group,2,17,15.36656,11.434651
+Q1534233,company,Interros,2,17,16.346445,12.672274
+Q16947973,company,Cainiao,2,11,14.933544,9.316586
+Q513307,company,alibaba.com,2,17,16.535448,10.69603
+Q1359568,company,Alibaba Group,2,17,16.943247,12.049861
+Q21979415,company,Ant Group,2,-1,14.869014,9.283898
+Q2609533,company,Midea,2,-1,14.944429,9.371607
+Q673231,company,Ineos,2,17,16.357698,12.36148
+Q379801,company,Advent International,2,17,16.866882,11.670775
+Q2608329,company,Q2608329,2,17,16.895811,11.848384
+Q27423,company,BYD Auto,2,18,15.633469,10.619354
+Q5165314,company,Continental Resources,2,-1,14.514521,9.453635
+Q193326,company,Goldman Sachs,2,17,16.773367,11.7659
+Q4780897,company,Appaloosa Management,2,18,15.695946,10.692679
+Q15910944,company,Volga Group,4,2,18.555843,21.303944
+Q665870,company,Gunvor,2,-1,14.814946,9.271688
+Q27893,company,ArcelorMittal,2,17,16.80365,12.273815
+Q50810093,company,Value Holdings II,2,17,15.827553,12.286413
+Q27879,company,Mittal Steel Company,2,-1,15.872907,11.010937
+Q132402972,company,ArcelorMittal Temirtau,2,-1,14.908285,9.237272
+Q1509905,company,Jindal Steel,0,-1,15.654504,11.112505
+Q1639897,company,Menards,2,-1,14.969575,9.385705
+Q386442,company,Fox Networks Group,2,17,17.255451,11.78661
+Q925249,company,Fox Entertainment Group,2,17,17.237381,11.843208
+Q23012801,company,Fox Networks Group Latin America,2,11,14.83724,9.2542925
+Q185278,company,News Corporation,2,17,16.39253,12.274111
+Q60238941,company,Fox Corporation,2,17,17.193993,11.974405
+Q918390,company,Sky Group,2,17,17.210165,11.911936
+Q166419,company,Fox Broadcasting Company,2,17,16.388153,12.265132
+Q16606776,company,Sky Italia (company),2,17,17.276415,11.898216
+Q14289857,company,News Corp,2,17,16.406815,12.320346
+Q5476713,company,21st Century Fox,2,17,17.182951,11.958379
+Q5476982,company,Fox Television Stations,2,17,17.234074,11.824632
+Q796719,company,Sky Italia,2,17,17.285969,11.854128
+Q110565573,company,FX Networks,0,17,16.547144,10.711718
+Q961065,company,NDS Group,2,11,14.735111,9.228529
+Q60712251,company,PPF Holdings,2,17,17.090746,11.855306
+Q1979720,company,PPF Group,2,17,16.934418,11.767884
+Q312,company,Apple Inc.,2,17,16.67448,11.664832
+Q63344709,company,Steering Committee of the Bilderberg Meetings,1,40,-10.13922,18.74483
+Q188326,company,H&M,2,-1,16.471035,9.669049
+Q18653563,company,Contemporary Amperex Technology Co. Limited,2,-1,16.178753,11.492078
+Q611064,company,Charoen Pokphand,2,17,15.967212,12.49348
+Q3268422,company,True Corporation,2,-1,14.608626,9.423197
+Q1067634,company,Charoen Pokphand Foods,2,-1,14.538763,9.44487
+Q15304350,company,ThaiBev,2,-1,14.477345,9.483485
+Q77761013,company,Frasers Property,5,-1,16.818834,14.741895
+Q29438842,company,Kroenke Sports & Entertainment,2,17,16.429626,12.128368
+Q137227294,company,Winecup Gamble Ranch,1,43,-17.197107,10.08483
+Q20182134,company,LetterOne,2,17,16.346184,12.451947
+Q1377835,company,Alfa-Bank,4,2,18.598661,21.261305
+Q2004123,company,Alfa Group,2,18,15.478119,10.443883
+Q105976216,company,"Ningxia Baofeng Energy Group Co., Ltd.",2,-1,16.167116,11.548491
+Q766546,company,Udacity,1,27,-6.494596,-1.2880105
+Q837244,company,Shangri-La Hotels and Resorts,2,17,16.354797,12.365291
+Q43386,company,Perlis Plantations Bhd,2,4,14.466239,9.447003
+Q16530750,company,Q16530750,2,-1,14.771612,9.307255
+Q14883323,company,Digital Fortress LLC,2,11,14.728341,9.393708
+Q1284261,company,Nornickel,2,-1,16.42596,11.372913
+Q4328957,company,ONEXIM Group,2,-1,15.624949,10.600509
+Q689240,company,Richemont,2,17,16.416328,12.323846
+Q5760704,company,Hikvision,2,-1,16.47514,13.035866
+wiki_hikvision,company,Hikvision,5,-1,16.809427,14.720646
+Q20183163,company,Union Pacific Corporation,2,-1,16.285994,11.432744
+Q255700,company,Washington Examiner,2,17,16.448809,10.692836
+Q765680,company,Qwest,2,17,17.13908,11.850227
+Q4854076,company,Banco Azteca,1,-1,-4.4319997,-3.8805218
+Q5612254,company,Grupo Salinas,2,-1,16.246548,11.490249
+Q1281055,company,TV Azteca,2,4,14.554267,9.424869
+Q6093543,company,Italika,2,-1,14.910703,9.246082
+Q1142753,company,Grupo Elektra,2,-1,15.688487,10.973681
+Q757307,company,Atlassian,2,17,16.340336,12.479369
+Q11180568,company,Longfor Properties,2,-1,14.5011835,9.448941
+Q1799045,company,La Provence,2,-1,16.42313,10.723999
+Q1537811,company,Skanska,2,-1,15.512409,10.779954
+Q662174,company,Securitas,2,-1,15.487815,10.699757
+Q3523272,company,The Walt Disney Company Southeast Asia,1,41,-3.9990442,0.85401845
+Q17085515,company,"ESPN, LLC",1,27,-6.7985296,-1.5343084
+Q287149,company,Freeform,1,44,-15.653094,9.951654
+Q14932155,company,Calico,1,-1,-3.588675,-0.13563077
+Q17639984,company,The Walt Disney Company Limited,1,34,-14.336764,9.958478
+Q19758675,company,JioHotstar,1,35,-5.67274,-3.9761963
+Q3488360,company,General Society Ivory Coast,1,-1,-5.6132593,-3.8428617
+Q5476817,company,Q5476817,0,60,13.755619,1.7263896
+Q127552,company,Pixar,1,1,-5.4302783,-2.5951016
+Q3030499,company,"Disneyland, Inc.",1,34,-14.462758,9.945752
+Q95991081,company,Boston Partners,1,51,-3.0331328,0.83642435
+Q116374474,company,OpenAI OpCo,1,1,-5.3587747,-2.6187956
+Q29015971,company,Disney Streaming,1,-1,-3.0538,-0.47420877
+Q206859,company,Walt Disney World Resort,1,-1,-15.26714,9.926389
+Q622329,company,FYI,1,51,-3.1483214,1.469089
+Q656165,company,Halliburton,1,7,-9.21614,8.066145
+Q739000,company,Geely,1,1,-5.3568735,-2.6531782
+Q1066028,company,Charles Schwab Corporation,1,6,-9.438608,7.4447374
+Q1424786,company,Four Seasons Hotels and Resorts,1,-1,-4.5360794,-3.9872198
+Q1659713,company,"Manor Ground, Plumstead",1,-1,-13.382552,9.709911
+Q2274089,company,Wynn Resorts,1,6,-9.613009,7.4713216
+Q3046171,company,ESPN Zone,1,51,-3.1362681,1.4690211
+Q3146319,company,Hotels of The Walt Disney Company,1,40,-10.108713,18.762781
+Q3628946,company,Star Sports,1,40,-10.162727,18.781559
+Q3903488,company,Q3903488,0,85,10.71615,-6.899
+Q4745959,company,Amex House,1,-1,-15.726815,9.969207
+Q4863797,company,Barron's,1,33,-13.427575,9.734703
+Q5449626,company,Financial News,1,-1,-6.0689683,-1.6407701
+Q5476702,company,Fox Filipino,1,30,-3.1084392,-1.8633069
+Q5969004,company,IBM Rochester,1,43,-17.162361,10.121007
+Q6866937,company,Ministry of Finance of the Czech Republic,1,-1,-4.637236,-5.171463
+Q7394684,company,STAR World Philippines,1,-1,-3.5261025,-1.8664758
+Q10279075,company,Fox Movies,1,30,-3.1127632,-1.8606896
+Q12334259,company,Andel Energy,1,32,-3.026488,-5.382016
+Q16679850,company,The Walt Disney Company Germany,1,40,-10.120627,18.754747
+Q17014745,company,BabyZone.com,1,40,-10.160007,18.770151
+Q32854807,company,Banijay Iberia,1,-1,-3.219242,-1.5413183
+Q54939612,company,STEELTRADE,1,32,-3.378579,-5.6195407
+Q105635633,company,Sky Sport Tennis,1,35,-5.752075,-3.9921505
+Q139556071,company,Q139556071,2,17,15.366706,12.672746
+Q2660350,company,Q2660350,0,42,16.27437,1.272752
+Q28771536,company,Q28771536,1,28,-4.3673162,0.10270075
+Q3497261,company,Starwave,1,27,-7.0653706,-1.4710523
+Q5282435,company,Disney Character Voices International,1,43,-17.165266,10.114281
+Q6739276,company,Disney Digital Network,1,49,-3.0539615,-0.21010508
+Q465449,company,Miramax,1,24,-5.4458203,-1.3241227
+Q1169075,company,Lucasfilm Animation,1,24,-5.201519,-0.9489736
+Q2298325,company,Boston Dynamics,1,1,-5.481485,-2.561397
+Q2777866,company,DisneyQuest,1,51,-3.1185646,1.4416294
+Q3327964,company,The Muppets Studio,1,24,-5.1715083,-0.9369004
+Q11283532,company,Česká průmyslová zdravotní pojišťovna,1,15,-4.518973,-3.9987988
+Q926555,company,A1 Hrvatska,1,13,-4.6631746,-3.6708884
+Q1415262,company,Wachovia,1,-1,-9.18083,8.050874
+Q74050,company,Roomba,1,51,-3.0281606,0.7853249
+Q614283,company,Grupo Globo,1,-1,-6.3570833,-1.6110119
+Q666483,company,Tour Granite,1,32,-2.8688772,-5.3007092
+Q1516562,company,Liberty Media,1,6,-9.411953,7.4178762
+Q1810787,company,Q1810787,4,2,18.570932,21.288595
+Q2110465,company,Boursorama,1,15,-4.6158123,-3.8426938
+Q3030511,company,Disneyland Railroad,1,43,-17.144245,10.104374
+Q3135425,company,Highbury Square,1,-1,-13.77997,9.836477
+Q3195479,company,Kerpoof,1,40,-10.10032,18.783354
+Q3299645,company,Disney Jr.,1,-1,-3.2783656,-5.312427
+Q3470125,company,Salon des entrepreneurs,1,36,-4.6689563,-5.1839175
+Q3734920,company,IBM Somers Office Complex,1,39,-4.3861246,1.4287194
+Q5468821,company,Forest City Realty Trust,2,17,15.833312,12.949126
+Q5569491,company,Glenwood Springs,1,43,-17.226355,10.201622
+Q5628306,company,"H. J. Heinz, Wigan",1,-1,-17.008348,10.163647
+Q5968862,company,IBM Information Management Software,1,40,-10.102487,18.71337
+Q17054505,company,Google Cloud Platform,1,28,-4.439596,0.059678823
+Q17183023,company,"Radio Disney Group, LLC",1,27,-6.5996666,-1.3135337
+Q17239559,company,Obvious Corporation,2,17,15.424084,12.60532
+Q18149304,company,Disney Tsum Tsum,1,-1,-2.9709945,-0.33934253
+Q19840382,company,Lufax,1,-1,-9.432634,7.482012
+Q19868095,company,Disney XD,1,38,-2.9333258,-0.2575939
+Q27146006,company,Empire State Realty Trust,1,6,-9.611005,7.540401
+Q32049814,company,Telegram FZ-LLC,2,-1,15.390149,12.619901
+Q75327597,company,Gigafactory Berlin-Brandenburg,0,-1,13.616194,1.5393844
+Q106457791,company,AutoStore,1,-1,-9.03556,7.3773084
+Q125181634,company,Chengxin Lithium Group,0,19,15.224576,-0.21110599
+Q130532857,company,"Goodreads, Inc.",1,40,-10.211544,18.643206
+Q3565607,company,Disney Educational Productions,1,-1,-15.23013,9.929039
+Q1118859,company,Fox Crime,1,30,-3.2022407,-1.846491
+Q3492330,company,Endemol Australia,1,-1,-4.5300837,-4.1000876
+Q5376047,company,Banijay UK,1,1,-5.491429,-2.5504272
+Q83723,company,A+E Global Media,1,26,-5.9597187,-1.3629344
+Q138709,company,Nat Geo Wild,1,-1,-2.9217174,-0.26164162
+Q1104787,company,Coty,1,-1,-9.131433,7.784341
+Q2734852,company,GMTV,1,27,-6.931052,-1.4524693
+Q242446,company,Lucasfilm,1,24,-5.4708924,-1.3646036
+Q2737435,company,Disney–ABC Domestic Television,1,-1,-4.6239467,0.9741506
+Q156238,company,ExxonMobil,1,7,-9.108075,7.9800563
+Q169339,company,Glencore,1,7,-9.384777,8.052158
+Q390223,company,Club Penguin,1,40,-10.125603,18.743902
+Q483551,company,Q483551,0,-1,15.82408,0.06430599
+Q570473,company,McKesson Corporation,1,7,-9.030156,7.9757047
+Q864923,company,Singtel,1,-1,-9.078027,7.743107
+Q969695,company,Mickey Mouse,1,34,-14.216715,9.935017
+Q1204077,company,ImageMovers,1,51,-3.1554477,1.4638448
+Q1374135,company,Prudential plc,1,7,-9.029946,7.8549247
+Q3564732,company,WMVP,1,33,-13.466801,9.757932
+Q4740860,company,Q4740860,0,77,14.318375,-1.7544274
+Q4822943,company,Austin,1,34,-14.23617,9.95245
+Q4837590,company,babble.com,1,52,-2.9758108,0.21088986
+Q5968771,company,"IBM Building, Johannesburg",1,25,-3.8855622,-1.6132171
+Q6008783,company,InMobi,1,32,-2.6728065,-5.310015
+Q6148912,company,Toon Disney,1,25,-3.8824496,-1.5881685
+Q7252770,company,Provo,1,43,-17.174898,10.130523
+Q7280765,company,Radio Disney Brasil,1,-1,-3.1937838,-5.266844
+Q7340286,company,Rob Kidd,1,40,-10.144193,18.763386
+Q16155122,company,Beauty and the Beast,1,40,-10.108506,18.768154
+Q16928019,company,Mark sense,1,40,-10.131539,18.716578
+Q18207757,company,STAR Sports 2,1,30,-3.0806084,-1.9077299
+Q22127780,company,ZETA,1,-1,-9.416367,7.5730352
+Q23022746,company,Star Utsav Movies,1,-1,-2.5851834,-5.229352
+Q45001184,company,National Geographic Kids Abu Dhabi,1,-1,-3.0553691,-0.49652058
+Q55642234,company,Giga Shanghai,0,63,13.60921,1.2059705
+Q116814172,company,The Denver Gazette,1,-1,-3.0227895,-0.4613513
+Q137655783,company,TTAM Research Institute,1,-1,-3.0452175,-0.48297262
+Q30,company,United States,2,-1,15.568342,12.621148
+Q1146428,company,Yahoo Japan,1,-1,-9.334503,7.455494
+Q20045377,company,SoftBank Robotics Corp.,1,-1,-2.4129028,-5.2123914
+Q65930262,company,Liberty Ostrava Limited,1,-1,-3.0472329,-0.5115328
+Q2214105,company,SoftBank Mobile,1,-1,-9.2326,7.499499
+Q54857,company,Radio Disney,1,28,-4.452607,0.54994565
+Q16840677,company,Berkshire Hathaway Energy,2,17,15.665699,12.767002
+Q2882903,company,Banque Française Commerciale Océan Indien,1,-1,-4.763825,-3.7222674
+Q3030405,company,Disney Direct,1,26,-5.921571,-1.3560923
+Q12022160,company,J&T Banka,1,-1,-5.3377256,-2.6742954
+Q97211586,company,BCA Sekuritas,1,13,-4.669547,-3.5881429
+Q192527,company,Q192527,0,-1,10.752709,-6.9207764
+Q212405,company,Procter & Gamble,1,-1,-9.0472975,7.9498215
+Q741707,company,Wabtec,1,6,-9.385304,7.3613687
+Q1302944,company,Eiffage,1,-1,-4.5396194,-3.925541
+Q1621107,company,History,1,51,-3.268061,1.4947339
+Q2037777,company,Blip,1,38,-2.282147,-0.28041157
+Q2074091,company,200 Vesey Street,1,39,-4.5963883,1.5488169
+Q2369313,company,Justin.tv,1,52,-2.980821,0.18774205
+Q2915959,company,Disney's River Country,1,43,-17.225344,10.055854
+Q3041087,company,Duke Energy Center,1,49,-3.0442264,-0.25466472
+Q3100510,company,Hong Kong International Theme Parks,1,27,-7.03064,-1.4126328
+Q3362362,company,Ministry of Finance of Denmark,1,-1,-5.394412,-3.6206484
+Q3366991,company,Partners Federal Credit Union,1,24,-5.479361,-1.3824319
+Q3591845,company,French State,1,36,-4.679555,-5.194997
+Q4115940,company,Abu Dhabi Media,1,1,-5.4779816,-2.5797088
+Q4848455,company,Baillie Gifford,2,17,15.533001,12.75136
+Q5594172,company,Granby,1,39,-4.4912558,1.4809499
+Q7570276,company,Southern Pacific Building,1,33,-13.41985,9.733003
+Q7797911,company,Three Wells Fargo Center,1,43,-17.16322,10.110559
+Q7958765,company,Wells Fargo Tower,1,39,-4.594049,1.5400008
+Q8025572,company,Winnemucca station,1,43,-17.178709,10.095746
+Q12220298,company,Public Investment Fund,1,25,-3.8946247,-1.6411775
+Q15897235,company,Q15897235,0,81,12.011515,-7.1682363
+Q20056333,company,Q20056333,1,-1,-3.3450716,-1.137499
+Q23022864,company,Viceland,1,-1,-6.460166,-1.2896932
+Q24273005,company,thewaltdisneycompany.com,1,40,-10.108643,18.794683
+Q30317819,company,Komerční pojišťovna,1,15,-4.4988093,-4.0271816
+Q41567683,company,První Signální,1,32,-3.207424,-5.486221
+Q55830205,company,Jetix CEE,1,38,-2.2784762,-0.2863903
+Q105095016,company,government of Botswana,1,-1,-4.485539,-5.10236
+Q178837,company,Disney Channel,1,39,-4.6929903,1.5659863
+Q2216535,company,Walt Disney Studios,1,-1,-6.27628,-1.6091012
+Q2340292,company,Euro Disney S.C.A.,1,32,-3.289204,-5.8292556
+Q15070400,company,Mind's Eye Productions,1,27,-7.0775905,-1.4749442
+Q1119857,company,Rosbank,1,6,-9.555994,7.553806
+Q3082458,company,Franfinance,1,32,-3.2829282,-5.8152404
+Q27543458,company,ArcelorMittal Tubular Products Ostrava,1,32,-2.999238,-5.34023
+Q672664,company,Black Rock Studio,1,27,-7.0924597,-1.4682268
+Q1105124,company,News UK,1,26,-5.937374,-1.3754716
+Q7201983,company,Plasmon,1,-1,-13.401498,9.720779
+Q157118,company,National Geographic,1,51,-3.0386026,0.82302755
+Q19681433,company,Kraft Heinz,1,-1,-9.534772,7.8087277
+Q56760250,company,Sony Music,1,-1,-6.858587,-1.4123197
+Q26912024,company,Google Ireland Holdings Unlimited Company,1,32,-2.5250971,-5.3886366
+Q371901,company,Royal Unibrew,1,-1,-9.382823,7.599787
+Q609766,company,3G Capital,1,51,-3.003229,0.53639054
+Q821293,company,Rio Tinto Group,1,-1,-9.137893,7.6694975
+Q849284,company,El Capitan Theatre,1,33,-13.466223,9.750274
+Q1093541,company,IBM Cloud Video,1,52,-2.9642713,0.19613838
+Q1192211,company,Strategy,1,-1,-9.536876,7.5398283
+Q2297063,company,Trimble,1,6,-9.579618,7.502847
+Q3030399,company,Disney Cinemagic,1,25,-3.885761,-1.5888952
+Q3189915,company,Cartoon Pizza,1,-1,-3.9564066,0.6956828
+Q3488352,company,Saham Bank,1,-1,-5.2056837,-3.4333622
+Q3565635,company,Walt Disney World Casting Center,1,43,-17.144814,10.076124
+Q3630152,company,STAR Utsav,1,32,-2.6215436,-5.4580326
+Q4132097,company,Military History,1,52,-2.9797287,0.28983864
+Q5282418,company,Disney Channel,1,-1,-3.1625805,1.4697305
+Q5282458,company,Disney Junior,1,-1,-3.299806,-5.3030744
+Q5603114,company,Green River,1,43,-17.164976,10.078627
+Q10266304,company,Q10266304,0,-1,18.203987,2.2607775
+Q12070013,company,Steel Bridge,1,43,-17.102009,10.17473
+Q15616276,company,Q15616276,2,17,16.364729,10.827416
+Q16606782,company,Sky Sport MotoGP,1,35,-5.699821,-3.9388337
+Q16991842,company,Disney Jr.,1,-1,-3.127355,-0.40345803
+Q17082860,company,spoonful.com,1,40,-10.138926,18.721256
+Q17625387,company,Playhouse Disney,1,25,-3.8852317,-1.5838463
+Q89432362,company,Disney Media Networks Latin America,1,-1,-3.865929,0.7190605
+Q104711449,company,Custody Bank of Japan,1,35,-5.6747856,-3.9008641
+Q9334,company,Q9334,0,83,13.903598,-3.3646972
+Q3030447,company,Disney Media Networks,1,38,-2.2449174,-0.26088077
+Q3177801,company,Jetix International,1,41,-4.1325593,1.0281246
+Q3497756,company,Steamboat Ventures,1,24,-5.2593055,-1.0074936
+Q3523270,company,The Walt Disney Company France,1,-1,-4.7878466,-3.697547
+Q25377492,company,The Walt Disney Company Australia,1,41,-4.1364684,1.0323147
+Q25384903,company,The Walt Disney Company (China),1,40,-10.231889,18.649343
+Q835847,company,Q835847,0,46,15.985485,-0.22862962
+Q746676,company,Industrial Light & Magic,1,-1,-5.4288797,-1.2971152
+Q16140550,company,Wireless City Planning,1,-1,-2.3987908,-5.217425
+Q3282004,company,Tiger Aspect Productions,1,41,-4.1497383,1.046839
+Q3565623,company,"Walt Disney Music Company, Inc.",1,34,-14.3219385,9.975119
+Q28457298,company,FoxNext,1,27,-7.0963297,-1.4193932
+Q56034693,company,PT Dwimuria Investama Andalan,1,40,-10.102974,18.743517
+Q136440708,company,Harvton Investments,1,32,-3.0637338,-5.3909717
+Q2819236,company,Ayvens,1,-1,-9.396914,7.615238
+Q7552914,company,OTP banka Srbija,1,-1,-5.227509,-1.6198317
+Q182477,company,Nvidia,1,6,-9.357859,7.3294935
+Q193199,company,UBS,1,7,-9.00173,7.8282695
+Q415598,company,Akamai Technologies,1,6,-9.607071,7.4798875
+Q487907,company,Bank of America,1,-1,-9.3689375,8.103804
+Q1159256,company,Danaher Corporation,1,6,-9.53671,7.5040565
+Q1330226,company,Walney Wind Farm,1,-1,-3.1236215,-0.32301214
+Q1608810,company,Morgan Stanley Building,1,39,-4.256564,1.3504208
+Q1976628,company,Foxtel,1,-1,-4.630711,-3.7969048
+Q2378052,company,Disney Channel,1,-1,-3.67043,-1.5584142
+Q2471216,company,Thomas Jefferson University,1,-1,-5.8020587,-1.8315758
+Q2813838,company,"20,000 Leagues Under the Sea: Submarine Voyage",1,43,-17.127972,10.082582
+Q3355804,company,Ore-Ida,1,34,-14.355665,9.940452
+Q3962636,company,Sky Sport 24,1,35,-5.702389,-3.925628
+Q5842736,company,Corning Inc.,1,-1,-9.071764,7.886434
+Q11282071,company,Česká konsolidační agentura,1,32,-3.1646566,-5.4588623
+Q16496444,company,Banco Cacique,1,-1,-3.6484334,-5.334425
+Q17511049,company,Alice in Wonderland,1,34,-14.298058,9.95966
+Q19844342,company,Q19844342,0,72,18.5712,1.9829975
+Q47481944,company,Endemol Shine Israel,1,13,-4.658743,-3.6139073
+Q48817537,company,Q48817537,0,88,16.391668,-6.087295
+Q107270531,company,Q107270531,3,0,13.482967,10.925894
+Q113152979,company,Didi Chuxing (Beijing) Network Platform Technology,1,30,-3.0577362,-1.9183817
+Q9340,company,Q9340,0,88,16.334461,-6.0240116
+Q58024,company,Q58024,1,6,-9.396677,7.35317
+Q1141129,company,CrossGen,1,27,-6.5796027,-1.3268312
+Q1200552,company,Marvel Entertainment,1,1,-5.376721,-2.6338267
+Q3150870,company,Infoseek,1,-1,-3.3411667,1.5180331
+Q21175455,company,Oracle America,1,43,-17.163565,10.143651
+Q969390,company,GE Capital,1,-1,-5.690458,-1.557717
+Q7848207,company,Trusteer,1,28,-4.4626,0.0610588
+Q97368576,company,Treezor,1,-1,-4.4776015,-4.184375
+Q100292504,company,Waymo Holding,1,-1,-3.0179517,-0.5160329
+Q313621,company,Disney Jr.,1,-1,-3.1402519,-0.4503051
+Q497155,company,Touchstone Pictures,1,24,-5.425571,-1.280624
+Q826186,company,A1 Srbija,1,-1,-7.1100726,-1.4574385
+Q2084961,company,20th Century Studios Home Entertainment,1,-1,-5.5465784,-1.3626496
+Q3030485,company,Disney Vacation Club,1,27,-6.9723606,-1.4919894
+Q121783,company,Los Angeles Lakers,2,17,15.498083,12.606194
+Q130809,company,Disney Networks Group Asia Pacific,1,32,-3.2054596,-5.8842516
+Q502940,company,General Dynamics,1,7,-9.324761,8.060845
+Q854003,company,Mezzo TV,1,32,-3.2940123,-5.8085737
+Q1411295,company,Fidelity National Information Services,1,6,-9.459555,7.472497
+Q3030406,company,Disney Development Company,1,27,-6.5848746,-1.4650891
+Q4797466,company,Artemis,1,24,-5.2957573,-1.0510552
+Q4849276,company,Bakersfield statiob,1,43,-17.189404,10.1465225
+Q4947547,company,Bossa Studios,1,27,-7.0980897,-1.4191449
+Q5060657,company,Central Corridor,1,43,-17.172104,10.170548
+Q5270612,company,Fox Life India,1,32,-2.6193385,-5.29564
+Q5700576,company,Heinz Baked Beans,1,-1,-13.382346,9.705924
+Q6419635,company,Klamath Falls station,1,43,-17.161648,10.113704
+Q7098165,company,OpinionJournal.com,1,40,-10.141131,18.739656
+Q7394683,company,STAR World India,1,32,-3.1602697,-5.8923697
+Q16835471,company,Disney Junior,1,32,-2.7200656,-5.262261
+Q17066824,company,suning.com,1,29,-3.8689907,-2.0669944
+Q17085620,company,Planet Labs,1,-1,-9.066646,7.382823
+Q17145072,company,STAR World Premiere,1,41,-3.98781,0.8460249
+Q17182894,company,Giga Nevada,0,-1,12.039933,-7.16175
+Q22079532,company,The Walt Disney Company Argentina,1,-1,-3.525086,-5.3414283
+Q28221306,company,Giga New York,0,-1,12.107421,-7.123559
+Q39058665,company,Star Bharat,1,35,-5.68048,-4.0176377
+Q67814942,company,"Moravia Banka, a.s. v likvidaci",1,32,-3.369485,-5.6694694
+Q105630284,company,Sky Sport Serie A,1,35,-5.68176,-3.9430163
+Q130624258,company,Fifth Third Bancorp,1,6,-9.662258,7.5288386
+Q136441031,company,Družstevní holding,1,32,-3.2756348,-5.538524
+Q3030432,company,Disney Games,1,27,-7.067517,-1.4915789
+Q3565621,company,The Walt Disney Company (Japan),1,-1,-5.5914297,-3.8283498
+Q3565642,company,Walt Disney Television,1,27,-6.765762,-1.5330479
+Q6145466,company,The Walt Disney Company Iberia,1,-1,-7.1167483,-1.4435785
+Q28129037,company,Q28129037,0,45,16.356861,0.036396585
+Q30924785,company,SoftBank Group Japan GK,1,32,-2.4735649,-5.4026203
+Q3189994,company,Junction Point Studios,1,27,-7.075209,-1.398279
+Q28015715,company,Vrio,1,27,-6.961554,-1.4507781
+Q113215,company,Carlsberg Group,1,-1,-9.063552,7.860531
+Q885885,company,Blue Sky Studios,1,24,-5.385725,-1.2498249
+Q18700766,company,Terras Energy,1,-1,-2.395341,-5.199487
+Q970769,company,Norges Bank,1,-1,-5.302294,-3.11616
+Q60712029,company,PPF TMT Holdco 2,1,30,-3.066766,-1.9218602
+Q2501552,company,Disneynature,1,27,-6.4647503,-1.2836288
+Q1229035,company,Disney Interactive Studios,1,27,-7.052139,-1.4936124
+Q1319610,company,Lifetime,1,39,-4.654231,1.5528144
+Q3030460,company,Disney Press,1,-1,-4.1085,1.0049781
+Q654073,company,Disney Entertainment Television,1,26,-5.9186087,-1.3607192
+Q27016988,company,Cocoro SB,1,-1,-2.3862555,-5.194817
+Q476208,company,IBM Thomas J. Watson Research Center,1,43,-17.145475,10.098167
+Q596139,company,Mattel,1,6,-9.348477,7.5182524
+Q756243,company,Mundys,1,-1,-9.233028,7.529998
+Q2945643,company,Skechers,1,6,-9.592845,7.4783454
+Q3030368,company,Disney Channel,1,-1,-3.4573956,-5.350294
+Q3030506,company,Disneytown,1,29,-3.859804,-2.0622978
+Q3488359,company,Société générale  Sénégal,1,25,-3.843553,-1.6267989
+Q3564667,company,WEPN,1,33,-13.434435,9.73826
+Q3631491,company,STAR Gold,1,32,-3.1707902,-5.8748193
+Q5629392,company,Home Depot Supply,1,6,-9.57811,7.501471
+Q6545534,company,LMN,1,51,-3.1502342,1.4753032
+Q16663973,company,medici.tv,1,13,-4.6717997,-3.6190693
+Q17749878,company,Q17749878,1,36,-4.685497,-5.196459
+Q19580709,company,Harvard Subdivision,1,43,-17.140905,10.131809
+Q29324544,company,TAMEH Holding,1,30,-3.10585,-1.8917264
+Q96405817,company,SkyRail Bahia,0,-1,16.232939,1.3882266
+Q99832312,company,Shenzhen Investment Holdings,1,29,-3.8874648,-2.1050324
+Q106466447,company,Sundown Farms Limited,1,32,-2.9208894,-5.295485
+Q123485684,company,OAI Corporation,1,-1,-3.0256064,-0.5111068
+Q136440835,company,Mittal Steel Holdings,1,29,-3.8809848,-2.100799
+Q2005,company,Q2005,0,76,14.157276,-0.9537889
+Q1858139,company,Disney XD,1,49,-3.0611534,-0.2175067
+Q3565637,company,Walt Disney Parks and Resorts U.S.,1,-1,-14.949449,9.932168
+Q5282441,company,Disney D23,1,49,-3.0766032,-0.23683433
+Q54958626,company,Walt Disney Direct-to-Consumer & International,1,40,-10.1183605,18.759697
+Q434841,company,20th Century Studios,1,-1,-5.46025,-2.5373886
+Q3030411,company,Disney Editions,1,27,-6.552051,-1.3687346
+Q6157881,company,Japan Trustee Services Bank,1,13,-4.66218,-3.584609
+Q1769416,company,Ministry of Finance of Norway,1,-1,-5.3420224,-2.8769486
+Q21515527,company,Q21515527,0,46,15.986767,-0.18360353
+Q77712208,company,Ping An Asset Management Company,1,30,-3.1553438,-1.8719909
+Q163995,company,Emirates Stadium,1,-1,-3.036174,0.14818552
+Q212599,company,Accor,1,-1,-9.296525,7.591327
+Q289642,company,Societe Generale bank Montenegro,1,-1,-5.465562,-3.6995268
+Q333718,company,Johnson & Johnson,1,7,-9.186345,8.040588
+Q334800,company,PepsiCo,1,-1,-9.327242,7.9347167
+Q637164,company,Baby Einstein,1,41,-3.9520512,0.7765691
+Q806673,company,Bank of America Stadium,0,21,17.350176,1.8203797
+Q1126518,company,Conoco,1,-1,-6.0482054,-1.6670976
+Q1358859,company,Q1358859,0,84,11.33314,-7.1238546
+Q2968952,company,Q2968952,1,36,-4.6796875,-5.2081957
+Q2994210,company,STAR Sports 3,1,40,-10.093606,18.79277
+Q3030385,company,Disney Channel,1,-1,-3.0224593,0.18637715
+Q3150108,company,Indiana Jones Adventure,1,51,-3.037593,0.8208815
+Q3511946,company,T. Rowe Price,2,17,15.886834,12.880104
+Q3631478,company,Star Plus,1,32,-3.177218,-5.920138
+Q4649096,company,A2SEA,1,-1,-5.338705,-2.6457632
+Q7426030,company,Satellite Business Systems,1,44,-15.500299,9.936251
+Q19751474,company,CT Corpora,1,32,-3.2088342,-5.925161
+Q19753095,company,Fort Chabrol,1,36,-4.6754994,-5.207751
+Q28854746,company,Clearwater Fine Foods,1,-1,-4.491315,-5.1476884
+Q29054158,company,One Market Plaza,1,44,-15.533463,9.938722
+Q47813586,company,Alliance Gravity,1,32,-2.7491977,-5.2628417
+Q113143893,company,Colorado Politics,1,40,-10.168372,18.70933
+Q116544943,company,British Columbia Investment Management Corporation,1,-1,-4.495465,-5.1470037
+Q123485718,company,Aestas,1,-1,-3.0538747,-0.52853525
+Q12013,company,Q12013,0,83,13.926097,-3.3183444
+Q14646,company,Solaris,1,40,-10.104684,18.714958
+Q251,company,Java,1,41,-3.9898036,0.8457178
+Q248,company,Intel,1,-1,-9.393778,8.082408
+Q38903,company,Universal Music Group,1,-1,-9.215115,7.5316014
+Q1542175,company,Mitsubishi UFJ Financial Group,1,-1,-9.384042,7.978502
+Q1431781,company,Disney Experiences,1,-1,-15.296279,9.932739
+Q3565606,company,Q3565606,1,41,-4.144112,1.0427794
+Q105758747,company,SB New Coronavirus Testing Center,1,35,-5.730447,-3.934036
+Q796927,company,BRD - Société Générale,1,-1,-5.275044,-3.1036909
+Q2703822,company,Skywalker Sound,1,24,-5.477872,-1.3386688
+Q3006209,company,Credit du Nord,1,-1,-5.2978954,-3.5128896
+Q3030445,company,Disney Platform Distribution,1,41,-3.958163,0.780136
+Q2412772,company,The Master Trust Bank of Japan,1,-1,-4.4998894,-3.9223173
+Q2944409,company,Central Huijin Investment,1,30,-3.236137,-1.8226484
+Q3030351,company,Disney-ABC Cable Network Group,1,28,-4.363544,0.19203019
+Q4132994,company,Disney Theatrical Group,1,27,-7.0302525,-1.401494
+Q217776,company,ESPN,1,43,-17.230946,10.066236
+Q3100842,company,Mediapro,1,-1,-3.8860645,-1.6369174
+Q112119449,company,Fox News Media,1,40,-10.142357,18.703878
+Q190461,company,Zentrales Verzeichnis Antiquarischer Bücher,1,-1,-10.076929,18.677374
+Q467752,company,Verizon,1,7,-9.335371,8.063298
+Q776616,company,PowerVR,1,39,-4.6055293,1.5515176
+Q1208460,company,SunOS,1,40,-10.191208,18.786388
+Q1551864,company,Suez,1,-1,-13.347126,9.681868
+Q2125296,company,Disney Springs,1,44,-15.4892025,9.93509
+Q2605613,company,Ultimate Play the Game,1,27,-6.952245,-1.5298668
+Q3030374,company,Disney Channel,1,32,-3.1530356,-5.588743
+Q3191359,company,KESN,1,39,-4.688155,1.5628328
+Q4555537,company,Twitch,1,49,-3.0691266,-0.3530829
+Q5476837,company,Fox News Talk,1,38,-2.3167892,-0.28737622
+Q5926896,company,Hubbard Woods,1,43,-17.187185,10.173168
+Q5930877,company,Jetix Spain,1,25,-3.8668485,-1.6067616
+Q7705509,company,Tesla Fremont Factory,0,-1,12.134935,-7.153435
+Q7885922,company,Union Pacific Missouri River Bridge,1,33,-13.421034,9.732029
+Q12016748,company,National Property Fund,1,32,-3.3981414,-5.6565237
+Q13567332,company,Heart of Eternity Diamond,1,25,-3.89406,-1.5814039
+Q14799884,company,Q14799884,0,88,16.219913,-5.904411
+Q16683129,company,Walt Disney Internet Group,1,-1,-3.8917904,0.7144977
+Q17068426,company,MarketWatch,1,26,-5.862881,-1.3744136
+Q105630324,company,Sky Sport Football,1,35,-5.7087684,-3.943385
+Q110908576,company,Richmond station,1,43,-17.116793,10.129138
+Q116972580,company,Gigafactory Mexico,0,63,13.608354,1.2669376
+Q118630370,company,BCA Finance Limited,1,-1,-5.685728,-3.9613647
+Q136440938,company,Credit Suisse First Boston (Praha),1,15,-4.4864545,-4.0745764
+Q249173,company,BMW Motorrad,1,-1,-5.4562907,-3.7559164
+Q3561108,company,Vista Federal Credit Union,1,34,-14.626049,9.940812
+Q909169,company,Lotus Software,1,27,-6.734659,-1.5180057
+Q27186707,company,Jumbo Pictures,1,39,-4.2660356,1.3478051
+Q539206,company,Debswana,1,-1,-5.933172,-1.423482
+Q2104471,company,Disney Music Group,1,27,-6.4027433,-1.2763153
+Q2717612,company,20th Century Fox Television,1,-1,-6.5352483,-1.5770032
+Q3064766,company,Fall Line Studios,1,27,-7.09739,-1.4015206
+Q1794766,company,Kuwait Investment Authority,1,-1,-5.5662217,-3.8031394
+Q3030458,company,Disney Mobile,1,-1,-3.0357802,0.86517704
+Q3500121,company,Třinec Iron and Steel Works,1,-1,-5.1554675,-3.39731
+Q46996011,company,ESPN+,1,-1,-6.985516,-1.3851357
+Q724613,company,Buena Vista International Television,1,41,-4.172535,1.0887126
+Q973987,company,Shanghai Disney Resort,1,30,-3.0948894,-1.8918327
+Q1142334,company,Crystal Bridges Museum of American Art,2,-1,14.8085,9.224939
+Q1699945,company,Anholt Offshore Wind Farm,1,36,-4.6382504,-5.175786
+Q2376669,company,Disney Jr.,1,-1,-3.104004,-0.3748373
+Q2377604,company,Disney XD,1,25,-3.8676076,-1.593439
+Q2592540,company,Disney Channel,1,30,-3.0940924,-1.9131597
+Q3044742,company,Department of Health and Social Care,2,17,15.428819,12.578105
+Q3121014,company,Graham Holdings Company,1,7,-9.024639,7.8219957
+Q3556742,company,Viajar,1,-1,-3.7488859,-1.6010295
+Q3565612,company,Walt Disney International,1,41,-4.083962,0.95846564
+Q3565620,company,Walt Disney Publications,1,34,-14.308623,9.960966
+Q5009716,company,Coded Character Set Identifier,1,40,-10.167678,18.732903
+Q5710204,company,Helper,1,43,-17.184443,10.108249
+Q7854718,company,Q7854718,0,88,16.357372,-6.050616
+Q7885883,company,Union Pacific / North Line,1,43,-17.0821,10.035169
+Q9004339,company,History en Español,1,40,-10.122676,18.753843
+Q11681754,company,FXX,1,-1,-3.0932002,-0.46981835
+Q12473003,company,BCA Syariah,1,-1,-3.2057064,-5.8204427
+Q16271976,company,Movies OK,1,32,-2.6005876,-5.260292
+Q18712957,company,Farfetch,1,6,-9.5185795,7.498334
+Q28937641,company,Q28937641,1,26,-5.972007,-1.3533573
+Q47513975,company,BMW Group Plant Spartanburg,1,43,-17.204243,10.075528
+Q48966427,company,Ruangguru,1,-1,-3.2089572,-5.25317
+Q50991720,company,MovieCo,1,27,-7.03801,-1.4207579
+Q67814108,company,Ocelářská unie,1,32,-3.4180949,-5.656315
+Q478214,organization,Tesla,1,-1,-2.992264,14.152138
+Q123885,organization,Royal Society,1,-1,-2.9815314,14.195216
+Q131158869,organization,Department of Government Efficiency,1,68,-2.95489,14.137713
+Q127790371,organization,America PAC,1,68,-2.9528608,14.141969
+Q1938003,organization,Phi Beta Kappa Society,1,-1,-2.9715233,14.170241
+Q2534525,organization,chairman of the executive board,1,-1,-2.874869,14.298932
+Q2824523,organization,board member,1,-1,-2.9587462,14.205027
+Q5366056,organization,Ellison Medical Foundation,1,68,-2.9465303,14.183943
+Q16254414,organization,New York Institute of Finance,1,68,-2.9706097,14.131498
+Q65062758,organization,Goalkeepers (Gates Foundation),1,68,-2.975565,14.137804
+Q22317498,organization,Breakthrough Energy Coalition,1,-1,-2.9559305,14.153247
+Q1181663,organization,DATA,1,-1,-2.976353,14.15194
+Q49126,organization,Harvard Business School,1,68,-2.981005,14.19198
+Q6367005,organization,Kappa Beta Phi,1,-1,-3.0022147,14.123953
+Q18152059,organization,Perelman Performing Arts Center,1,-1,-2.9645765,14.186711
+Q16987920,organization,Bloomberg Philanthropies,1,68,-2.983345,14.172752
+Q1413558,organization,Stanford Graduate School of Business,1,68,-3.0137107,14.203478
+Q21623039,organization,Chan Zuckerberg Initiative,1,68,-2.9130228,14.21283
+Q26234446,organization,Charles Koch Institute,1,-1,-3.0298612,14.149518
+Q86754306,organization,The Seminar Network,1,-1,-2.9194882,14.110176
+Q2980182,organization,Club des Trente,1,-1,-2.9416478,14.123298
+Q309988,organization,Karlsruhe Institute of Technology,1,61,-3.4700527,13.914034
+Q130426051,organization,Yield Giving,1,68,-2.9394202,14.163931
+Q19865877,organization,Bystander Revolution,1,68,-2.9805408,14.205804
+Q330120,organization,Carolina Panthers,1,68,-2.9885013,14.185946
+Q7592175,organization,"St. Xavier's College, Kolkata",1,61,-3.449212,13.954048
+Q2500495,organization,co-ownership,1,-1,-3.0338507,14.245521
+Q6020723,organization,Indian Institute of Social Welfare and Business Management,1,61,-3.3979278,13.99948
+Q994779,organization,delegate,1,-1,-2.9786325,14.193722
+Q3100195,organization,Grossman School of Medicine,1,68,-3.000307,14.215403
+Q12040282,organization,Nadace Educa,1,61,-3.5865943,13.817543
+Q7744076,organization,The Kellner Family Foundation,1,61,-3.5750751,13.834157
+Q5583845,organization,Jigsaw,1,68,-2.9678285,14.197054
+Q133190183,organization,Schmidt Sciences,1,68,-3.0595136,14.248765
+Q326044,organization,Francis Crick Institute,1,-1,-3.0747447,14.1761875
+Q39086631,organization,Emerson Collective,1,68,-3.0013723,14.185944
+Q111170551,organization,XQ Institute,1,68,-2.964168,14.193918
+Q4288338,organization,International Luxembourg Forum on Preventing Nuclear Catastrophe,1,-1,-2.9405313,14.193861
+Q191582,organization,COMECON,1,-1,-2.9631202,14.145764
+Q15904002,organization,Ziqiang Institute,1,61,-3.1725204,14.122416
+Q113934140,organization,The Anschutz Foundation,1,68,-3.0381708,14.185751
+Q117481197,organization,Boundless Earth,1,61,-3.5935829,13.843332
+Q126720148,organization,Merit France SAS,1,61,-3.5603607,13.862996
+Q1023867,organization,CMA CGM,1,-1,-3.5236213,13.899558
+Q273626,university,École polytechnique,1,-1,-2.9567828,12.423237
+Q1329269,university,The Wharton School,1,-1,-2.8418055,12.27585
+Q49117,university,University of Pennsylvania,1,-1,-2.8511446,12.293121
+Q1420038,university,Queen's University,1,-1,-3.4928093,8.809553
+Q604444,university,University of Pretoria,1,-1,-3.4778562,8.80834
+Q41506,university,Stanford University,1,53,-3.0106091,12.316597
+Q109332244,university,Texas Institute of Technology & Science,1,58,-2.5969303,10.481199
+Q21578,university,Princeton University,1,-1,-3.2124145,12.238561
+Q457281,university,University of Illinois Urbana-Champaign,1,53,-3.4336896,11.237343
+Q131252,university,University of Chicago,1,53,-3.4357567,11.230214
+Q1353679,university,University of Nebraska–Lincoln,1,-1,-3.2802398,11.356967
+Q49123,university,Harvard College,1,53,-3.470168,11.415735
+Q16972891,university,commencement at the Harvard University,1,58,-2.5770137,10.50508
+Q99999126,university,commencement at the Stanford University,1,58,-2.5769088,10.507715
+Q193727,university,Johns Hopkins University,1,53,-3.4041452,11.254047
+Q222738,university,National Autonomous University of Mexico,1,-1,-3.4391491,11.151154
+Q6040089,university,Institute of Chemical Technology,1,-1,-2.9980564,12.572215
+Q406402,university,University of Mumbai,1,-1,-2.999569,12.565874
+Q13371,university,Harvard University,1,53,-3.2496114,11.854967
+Q6504630,university,Lawrence Technological University,1,53,-3.4579766,11.397773
+Q230492,university,University of Michigan,1,53,-3.490084,11.595692
+Q503415,university,University of Maryland,1,53,-3.5127292,11.62009
+Q1540301,university,Hong Kong Metropolitan University,1,-1,-3.4963298,8.741841
+Q1426464,university,Phillips Exeter Academy,1,53,-3.5316281,11.701846
+Q16951582,university,Mercy University,1,53,-3.5271072,11.6849375
+Q16955,university,Tsinghua University,1,-1,-3.5200267,8.733198
+Q4115972,university,New York Medical College,1,53,-3.5262375,11.677631
+Q49108,university,Massachusetts Institute of Technology,1,-1,-2.7724118,11.703776
+Q4897282,university,Beta Theta Pi,1,58,-2.5753882,10.5059
+wiki_university_of_central_arkansas,university,University of Central Arkansas,1,-1,-2.732846,12.139571
+Q1070333,university,University of Arkansas,1,-1,-3.5250068,12.6646805
+Q1149089,university,Columbia Law School,1,-1,-3.5281847,12.66969
+Q1311379,university,Trinity University,1,-1,-3.5279567,12.681805
+Q861888,university,Oregon State University,1,-1,-2.7182062,11.681479
+Q766145,university,University of Oregon,1,-1,-2.7788723,11.728774
+Q19866455,university,Charles H. Lundquist College of Business,1,-1,-2.811527,11.72217
+wiki_nankai_university,university,Nankai University,1,-1,-2.3586721,12.021234
+wiki_binghamton_university,university,Binghamton University,1,48,-2.5588255,11.733349
+wiki_new_york_university,university,New York University,1,48,-2.583688,11.746104
+Q168756,university,"University of California, Berkeley",1,50,-3.1131675,12.091009
+Q262854,university,University of Lancaster,1,58,-2.5841625,10.482645
+Q49112,university,Yale University,1,48,-2.7008913,11.8191805
+Q2599077,university,Yale College,1,48,-2.7531419,11.757505
+Q5230230,university,Davenport College,1,48,-2.7539783,11.77549
+Q2010561,university,University of Buckingham,1,-1,-3.5261507,12.681746
+Q667972,university,International Institute for Management Development,1,-1,-3.5512068,12.653835
+Q5971900,university,University of Electronic Science and Technology of China,1,-1,-2.9520795,13.702532
+Q7894232,university,Universidad Anáhuac,1,-1,-2.7185092,11.612158
+Q7120651,university,PSG College of Technology,1,-1,-3.181671,11.392682
+Q4743438,university,"American College, Madurai",1,-1,-3.1241262,11.332807
+Q3276104,university,Madurai Kamaraj University,1,-1,-3.159411,11.374719
+Q2004114,university,Plekhanov Russian Economic University,1,-1,-2.8292823,11.831098
+Q13164,university,Lomonosov Moscow State University,1,-1,-2.8987536,11.863072
+Q4200627,university,Diponegoro University,1,-1,-2.6601322,11.508805
+Q322964,university,Moscow State Institute of International Relations,1,-1,-3.064178,11.779161
+Q5648125,university,Hangzhou Normal University,1,-1,-3.019081,13.044883
+Q223429,university,University of Birmingham,1,50,-3.1101608,12.0711155
+Q1481050,university,London Business School,1,50,-3.1115673,12.071588
+Q5061828,university,Central South University,1,-1,-2.8105292,12.271913
+Q7185942,university,Phillips University,1,48,-2.4876792,11.763014
+Q235034,university,University of Pittsburgh,1,50,-3.0790124,12.123581
+Q7701381,university,Tepper School of Business,1,50,-3.0736306,12.157265
+Q1628544,university,Baltic State Technical University,1,48,-2.4063475,11.826927
+Q1634522,university,Université du Québec à Montréal,1,48,-2.2679927,11.79096
+Q829449,university,Marie and Louis Pasteur University,1,-1,-3.5274851,8.726135
+Q1145306,university,University of Calcutta,1,-1,-3.4492772,12.083432
+Q29052,university,Vanderbilt University,1,48,-2.2362683,11.753252
+Q2094177,university,University of Memphis,1,48,-2.232492,11.787038
+Q219563,university,University of Washington,1,48,-2.0456128,11.795748
+Q5473751,university,University of Washington Michael G. Foster School of Business,1,48,-2.087407,11.814174
+Q3551771,university,University of Wisconsin–Eau Claire,1,48,-2.3373296,11.789635
+Q34433,university,University of Oxford,1,-1,-2.5927203,11.294762
+Q780745,university,Worcester College,1,-1,-2.5858843,11.31693
+wiki_university_of_science_and_technology_of_china,university,University of Science and Technology of China,1,48,-2.308028,12.00473
+Q221645,university,Stockholm University,1,-1,-2.6449802,11.533511
+Q3499600,university,Stockholm Business School,1,-1,-2.6314616,11.576744
+Q5698213,university,Hefei University of Technology,1,48,-2.3503516,11.988943
+Q5338120,university,PennWest Edinboro,1,48,-2.1152136,11.810401
+Q579968,university,University of Missouri,1,-1,-3.1018803,12.04164
+Q913611,university,Trulaske College of Business,1,-1,-3.1697645,12.028984
+Q4315005,university,National University of Science and Technology,1,-1,-2.5650196,11.9585905
+Q4614,university,University of Southern California,1,48,-2.3170564,11.900263
+Q855730,university,Chulalongkorn University,1,48,-2.249357,11.91554
+Q16952,university,Peking University,1,-1,-2.3800693,12.06873
+Q35794,university,University of Cambridge,1,48,-2.1312613,11.799703
+Q156598,university,Leiden University,1,-1,-3.5305138,8.734743
+Q1732774,university,National Institute for Medical Research,1,58,-2.5574467,10.490377
+Q142740,university,MIT Sloan School of Management,1,58,-2.5777645,10.502715
+Q161562,university,California Institute of Technology,1,48,-2.0613837,11.814432
+Q1282089,university,Econometric Society,1,58,-2.5765686,10.502807
+Q3064300,university,Faculty of Philology of Saint Petersburg State University,1,-1,-2.6949093,12.081262
+Q1719898,university,Moscow Aviation Institute,1,48,-2.331935,11.970739
+Q1416632,university,Finance University under the Government of the Russian Federation,1,-1,-2.598521,12.018134
+Q1066492,university,Stellenbosch University,1,-1,-2.5742257,11.780397
+Q46210,university,University of Milan,1,48,-2.0839891,11.850754
+Q1711196,university,Huazhong University of Science and Technology,1,-1,-2.4244802,12.018669
+Q52413,university,University of Kansas,1,-1,-3.146496,12.457373
+Q3275637,university,University of Central Oklahoma,1,-1,-2.1098583,11.825391
+Q1193547,university,Tulane University of Louisiana,1,-1,-3.0720193,12.804063
+Q14691627,university,Freeman School of Business,1,-1,-3.049786,12.819253
+Q617433,university,Syracuse University,1,-1,-2.5592768,11.276626
+Q7387536,university,S.I. Newhouse School of Public Communications,1,-1,-2.574857,11.342754
+wiki_federal_university_of_rio_de_janeiro,university,Federal University of Rio de Janeiro,1,48,-2.3527927,12.0368395
+wiki_purdue_university,university,Purdue University,1,-1,-2.658201,11.865581
+wiki_university_of_iowa,university,University of Iowa,1,-1,-2.595318,11.917782
+Q734764,university,University of New South Wales,1,-1,-2.9280865,13.761577
+wiki_university_of_texas_at_austin_bs,university,University of Texas at Austin (BS,1,48,-2.1022894,11.836107
+wiki_ms,university,MS,1,48,-2.0951197,11.846209
+Q832550,university,Northwestern Polytechnical University,1,-1,-2.483345,12.119938
+wiki_xihua_university,university,Xihua University,1,48,-2.3094668,12.018801
+Q326342,university,Concordia University,1,-1,-3.568578,12.598566
+Q371522,university,University of Gothenburg,1,48,-2.1115618,11.880893
+Q1064735,university,"School of Business, Economics and Law",1,48,-2.152252,11.882476
+Q5184029,university,Creighton University School of Medicine,1,58,-2.5762048,10.516502
+Q918,entity,X,1,69,-3.465351,8.672158
+Q46845259,entity,Elon Musk's Tesla Roadster,1,62,-0.27789748,15.773322
+Q483959,entity,PayPal,1,69,-3.4325142,8.626204
+Q17521923,entity,Ice Bucket Challenge,1,10,6.5932093,15.565671
+Q114714069,entity,B20 Bali 2022,1,10,6.5253587,15.496432
+Q134513950,entity,Network of the Department of Government Efficiency,1,62,-0.2624685,15.789366
+Q1151402,entity,D.E. Shaw,1,69,-3.4362087,8.641204
+Q974505,entity,Indian Wells Open,1,69,-3.48111,8.651107
+Q187063,entity,Lanai,1,69,-3.4825525,8.645297
+Q1810787,entity,Q1810787,1,62,-0.27288195,15.779054
+Q203807,entity,The Giving Pledge,1,69,-3.4652045,8.671636
+Q4879682,entity,Beechwood,1,69,-3.459011,8.634713
+Q56275621,entity,Musashi,1,62,-0.24855244,15.803338
+Q1427761,entity,Indian Wells Tennis Garden,1,69,-3.5227869,8.671174
+Q43401211,entity,Oracle Cloud,1,62,-0.23063114,15.821586
+Q74108059,entity,SailGP,1,62,-0.23326951,15.817974
+Q48977048,entity,Oracle Cloud Platform,1,62,-0.29332685,15.758933
+Q371973,entity,Bill Gates's house,1,69,-3.4608872,8.614282
+Q114717230,entity,World Economic Forum Annual Meeting 2014,1,10,6.52481,15.49832
+Q114717231,entity,World Economic Forum Annual Meeting 2015,1,10,6.5001802,15.473842
+Q114717229,entity,World Economic Forum Annual Meeting 2013,1,10,6.5445805,15.517505
+Q114717235,entity,World Economic Forum Annual Meeting 2019,1,10,6.536918,15.5098915
+Q114717232,entity,World Economic Forum Annual Meeting 2016,1,10,6.516973,15.490515
+Q114717233,entity,World Economic Forum Annual Meeting 2017,1,10,6.5354805,15.509008
+Q114717238,entity,World Economic Forum Annual Meeting 2022,1,10,6.569463,15.541971
+Q683814,entity,Codex Leicester,1,62,-0.25849488,15.794015
+Q785304,entity,Mayor of New York City,1,-1,-3.4781294,8.656758
+Q947870,entity,Torre Latinoamericana,1,64,-1.5101113,14.233118
+Q2097646,entity,Museo Soumaya,1,64,-1.5166206,14.235507
+Q18712205,entity,EPIC TV,1,65,-1.1611258,14.726731
+Q1195237,entity,Mumbai Indians,1,65,-1.1765468,14.717997
+Q18643672,entity,Jio,1,65,-1.1750598,14.714258
+Q114717220,entity,World Economic Forum Annual Meeting 2004,1,10,6.584712,15.557685
+Q114717234,entity,World Economic Forum Annual Meeting 2018,1,10,6.549575,15.522892
+Q649632,entity,Dharavi,1,65,-1.1693966,14.724102
+Q114867875,entity,FII 6th Edition in Riyadh,1,10,6.4827867,15.4603405
+Q114874094,entity,FII 3rd Edition in Riyadh,1,10,6.482637,15.460172
+Q114874095,entity,FII 4th Edition in Riyadh,1,10,6.494991,15.472056
+Q976396,entity,Los Angeles Clippers,1,69,-3.4458652,8.651406
+Q116813846,entity,Global Conference 2022,1,10,6.5113664,15.485101
+Q125499816,entity,Google Photos,1,62,-0.24413145,15.808767
+Q1324301,entity,Google Summer of Code,1,62,-0.25595376,15.796707
+Q694178,entity,Googleplex,1,69,-3.4505782,8.6235285
+Q20007086,entity,Google Photos,1,62,-0.25540408,15.806961
+Q20548134,entity,Pazo de Anceis,1,-1,-3.8184977,9.02669
+Q60969048,entity,Valoria B,1,62,-0.29118937,15.761858
+Q137710657,entity,Dragonfly,1,62,-0.25973243,15.792948
+Q5059890,entity,Johns Hopkins Center for Talented Youth,1,69,-3.451002,8.616332
+Q17278380,entity,Breakthrough Prize in Mathematics,1,-1,-3.8800812,9.132856
+Q45310290,entity,New Horizons in Mathematics Prize,1,62,-0.24589628,15.805641
+Q355,entity,Q355,1,62,-0.25476903,15.802113
+Q1142334,entity,Crystal Bridges Museum of American Art,1,69,-3.4903169,8.657279
+Q1314323,entity,Laika,1,69,-3.4453995,8.630447
+Q2968952,entity,Q2968952,1,65,-1.1203719,14.761858
+Q1090583,entity,Château Latour,1,65,-1.1459517,14.756802
+Q2971305,entity,Château de la Mormaire,1,65,-1.1540314,14.751086
+Q114717236,entity,World Economic Forum Annual Meeting 2020,1,10,6.518037,15.489262
+Q116813843,entity,Global Conference 2019,1,10,6.548844,15.522489
+Q114874096,entity,FII 5th Edition in Riyadh,1,10,6.4492574,15.427494
+Q118630569,entity,PT Bara Tabang,1,-1,-1.5231068,14.570683
+Q21064707,entity,White Pearl,1,65,-1.1756182,14.7377205
+Q300311,entity,A,1,62,-0.21693759,15.836375
+Q4330221,entity,fourth Civic Chamber of the Russian Federation,1,62,-0.28629524,15.766941
+Q4330218,entity,first Civic Chamber of the Russian Federation,1,-1,-3.8800528,9.133499
+Q4330219,entity,third Civic Chamber of the Russian Federation,1,62,-0.24955595,15.8040085
+Q4330217,entity,second Civic Chamber of the Russian Federation,1,-1,-3.872625,9.124391
+Q37226,entity,teacher,1,-1,-1.3271801,14.619671
+Q116672235,entity,IMF 2018 Annual Meetings,1,10,6.510972,15.484981
+Q110700815,entity,Navalny 35,1,62,-0.25619647,15.797302
+Q4745956,entity,Amevi,1,64,-1.3906454,14.285316
+Q115725302,entity,ABLF alumni network,1,-1,-3.840025,9.037326
+Q1125994,entity,Congressional Progressive Caucus,1,69,-3.4632232,8.612556
+Q3496935,entity,Star,1,62,-0.22688973,15.826353
+Q51381461,entity,Sky España,1,-1,-3.8182945,9.025954
+Q125054,entity,Aldi,1,69,-3.433922,8.606325
+Q1144278,entity,diocesan bishop,1,-1,-1.5399382,14.566763
+Q66087960,entity,National Security Commission on Artificial Intelligence,1,69,-3.4436393,8.643083
+Q111146691,entity,Schmidt Futures,1,69,-3.4391053,8.629141
+Q54263821,entity,Relativity Space,1,-1,-1.240143,14.646137
+Q60197108,entity,Q60197108,1,-1,-3.4861908,8.710738
+Q21175268,entity,Waggoner Ranch,1,69,-3.4569428,8.640507
+Q4736735,entity,Altitude Sports and Entertainment,1,69,-3.4119906,8.586155
+Q4815607,entity,Athlone House,1,-1,-3.670817,8.849776
+Q124618897,entity,Steve Jobs Archive,1,62,-0.26299644,15.790585
+Q116933,entity,VK,1,37,-1.4481812,14.618548
+Q15616276,entity,Q15616276,1,37,-1.3913976,14.63646
+Q41137028,entity,Telegraph,1,62,-0.22388856,15.829713
+Q53263815,entity,Gram,1,62,-0.26465467,15.788668
+Q116813845,entity,Global Conference 2021,1,-1,6.50118,15.47616
+Q572134,entity,Brooklyn Nets,1,69,-3.4729078,8.615898
+Q115657357,entity,New Jersey Nets,1,69,-3.5234606,8.5679865
+Q807966,entity,Barclays Center,1,69,-3.4995053,8.6568985
+Q635484,entity,Giorgio Armani,1,64,-1.2496895,14.550258
+Q11563236,entity,viceroy of Huguang,1,37,-1.5070438,14.599247
+Q10895045,entity,Junji dachen,1,37,-1.4830228,14.612657
+Q47176277,entity,Q47176277,1,37,-1.5288024,14.592291
+Q838102,entity,Viceroy of Liangjiang,1,37,-1.5443708,14.585059
+Q1872496,entity,Love's Travel Stops & Country Stores,1,69,-3.4381933,8.607851
+Q493078,entity,The World's Billionaires,1,62,-0.26582426,15.785712
+Q20013307,entity,TV Azteca Internacional TV de Paga,1,64,-1.4814537,14.199274

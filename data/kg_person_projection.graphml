@@ -33,7 +33,7 @@
   <data key="d10">0</data>
   <data key="d11">0</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.00017483157067590719</data>
+  <data key="d13">0.0001248796933399337</data>
   <data key="d14">60.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -51,7 +51,7 @@
   <data key="d10">0</data>
   <data key="d11">1</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.05105029411215722</data>
+  <data key="d13">0.055060231383127635</data>
   <data key="d14">60.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -69,7 +69,7 @@
   <data key="d10">0</data>
   <data key="d11">10</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.024367394890558735</data>
+  <data key="d13">0.023663077994469258</data>
   <data key="d14">58.873072007507346</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -87,7 +87,7 @@
   <data key="d10">0</data>
   <data key="d11">5</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.023349172529411873</data>
+  <data key="d13">0.02243831925845091</data>
   <data key="d14">57.58167874181269</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -105,7 +105,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.02308788342994152</data>
+  <data key="d13">0.02088284197294343</data>
   <data key="d14">57.39275240217432</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -123,7 +123,7 @@
   <data key="d10">0</data>
   <data key="d11">3</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.05599232258826062</data>
+  <data key="d13">0.05441490680029373</data>
   <data key="d14">57.01139512586825</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -141,7 +141,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.013384541491305715</data>
+  <data key="d13">0.017567691013851597</data>
   <data key="d14">55.13166810009876</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -159,7 +159,7 @@
   <data key="d10">0</data>
   <data key="d11">8</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.00018828015303559234</data>
+  <data key="d13">0.00024207448247433303</data>
   <data key="d14">54.82378706201645</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -177,7 +177,7 @@
   <data key="d10">0</data>
   <data key="d11">6</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.03004518280434332</data>
+  <data key="d13">0.026866461697330146</data>
   <data key="d14">52.77255457857757</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -195,7 +195,7 @@
   <data key="d10">0</data>
   <data key="d11">3</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.01154489241690967</data>
+  <data key="d13">0.01230204226702092</data>
   <data key="d14">52.16818618267679</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -231,7 +231,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.008254163484559339</data>
+  <data key="d13">0.010018329306242324</data>
   <data key="d14">51.8267306682326</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -249,7 +249,7 @@
   <data key="d10">0</data>
   <data key="d11">11</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.00024207448247433303</data>
+  <data key="d13">0.00048414896494866606</data>
   <data key="d14">51.38813103607608</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -267,7 +267,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.01582593187218851</data>
+  <data key="d13">0.01263233041197259</data>
   <data key="d14">51.0839836587392</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -303,7 +303,7 @@
   <data key="d10">0</data>
   <data key="d11">3</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.02622566391674439</data>
+  <data key="d13">0.026380012320625663</data>
   <data key="d14">48.206994239487024</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -321,7 +321,7 @@
   <data key="d10">0</data>
   <data key="d11">13</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.022194003345583295</data>
+  <data key="d13">0.02390773698341746</data>
   <data key="d14">46.75178575676081</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -375,7 +375,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.004572518002292957</data>
+  <data key="d13">0.0018251647488144156</data>
   <data key="d14">46.36047416637804</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -393,7 +393,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.01609987431059453</data>
+  <data key="d13">0.009888550486471366</data>
   <data key="d14">46.105641666627406</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -465,7 +465,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.008151377890810317</data>
+  <data key="d13">0.009041289797811198</data>
   <data key="d14">42.556096954068536</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -519,7 +519,7 @@
   <data key="d10">0</data>
   <data key="d11">17</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">9.990375467194696e-05</data>
+  <data key="d13">0.00017483157067590719</data>
   <data key="d14">40.841391497911225</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -555,7 +555,7 @@
   <data key="d10">0</data>
   <data key="d11">18</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">2.3054712616603144e-05</data>
+  <data key="d13">7.684904205534382e-06</data>
   <data key="d14">40.40939612845976</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -879,7 +879,7 @@
   <data key="d10">0</data>
   <data key="d11">13</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.005902006429850405</data>
+  <data key="d13">0.007686825431585766</data>
   <data key="d14">36.240626849247825</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -897,7 +897,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.013252319553991048</data>
+  <data key="d13">0.014088196978296766</data>
   <data key="d14">36.0617843501901</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -915,7 +915,7 @@
   <data key="d10">0</data>
   <data key="d11">6</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.04126193327709164</data>
+  <data key="d13">0.04140478558270746</data>
   <data key="d14">35.92656359501546</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -933,7 +933,7 @@
   <data key="d10">0</data>
   <data key="d11">20</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.0001671466664703728</data>
+  <data key="d13">0.00011719478913439932</data>
   <data key="d14">35.74478564191125</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -951,7 +951,7 @@
   <data key="d10">0</data>
   <data key="d11">21</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.5369808411068764e-05</data>
+  <data key="d13">7.684904205534382e-06</data>
   <data key="d14">35.561274496779234</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -987,7 +987,7 @@
   <data key="d10">0</data>
   <data key="d11">23</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.0</data>
+  <data key="d13">3.073961682213753e-05</data>
   <data key="d14">35.37598758494837</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1005,7 +1005,7 @@
   <data key="d10">0</data>
   <data key="d11">6</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.009936581137755956</data>
+  <data key="d13">0.009037447345708433</data>
   <data key="d14">34.90470628408384</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1041,7 +1041,7 @@
   <data key="d10">0</data>
   <data key="d11">13</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.000906818696253057</data>
+  <data key="d13">0.0018213222967116485</data>
   <data key="d14">34.760993654985874</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1059,7 +1059,7 @@
   <data key="d10">0</data>
   <data key="d11">25</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">4.610942523320629e-05</data>
+  <data key="d13">3.458206892490472e-05</data>
   <data key="d14">34.71284341565171</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1077,7 +1077,7 @@
   <data key="d10">0</data>
   <data key="d11">20</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">9.798252862056336e-05</data>
+  <data key="d13">9.990375467194696e-05</data>
   <data key="d14">34.42130150981742</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1095,7 +1095,7 @@
   <data key="d10">0</data>
   <data key="d11">10</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.006713815923514801</data>
+  <data key="d13">0.0050270709373548324</data>
   <data key="d14">34.32309475088438</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1113,7 +1113,7 @@
   <data key="d10">0</data>
   <data key="d11">26</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">2.3054712616603144e-05</data>
+  <data key="d13">4.610942523320629e-05</data>
   <data key="d14">34.22436335507798</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1131,7 +1131,7 @@
   <data key="d10">0</data>
   <data key="d11">27</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.000441881991818227</data>
+  <data key="d13">0.0005494706506957083</data>
   <data key="d14">33.97519211068303</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1149,7 +1149,7 @@
   <data key="d10">0</data>
   <data key="d11">6</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.01284192321352661</data>
+  <data key="d13">0.012784817056323103</data>
   <data key="d14">33.87456693956572</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1167,7 +1167,7 @@
   <data key="d10">0</data>
   <data key="d11">29</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">3.842452102767191e-06</data>
+  <data key="d13">0.0</data>
   <data key="d14">33.824045519801594</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1185,7 +1185,7 @@
   <data key="d10">0</data>
   <data key="d11">30</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.1527356308301572e-05</data>
+  <data key="d13">5.763678154150786e-06</data>
   <data key="d14">33.671634065137155</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1599,7 +1599,7 @@
   <data key="d10">0</data>
   <data key="d11">32</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.0</data>
+  <data key="d13">3.842452102767191e-06</data>
   <data key="d14">31.27120108891908</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1635,7 +1635,7 @@
   <data key="d10">0</data>
   <data key="d11">34</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.005917376238261474</data>
+  <data key="d13">0.0049951877335973486</data>
   <data key="d14">31.153733820390098</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1689,7 +1689,7 @@
   <data key="d10">0</data>
   <data key="d11">6</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.02464409947260925</data>
+  <data key="d13">0.027416376059756765</data>
   <data key="d14">30.675428867096166</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1707,7 +1707,7 @@
   <data key="d10">0</data>
   <data key="d11">37</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">3.842452102767191e-05</data>
+  <data key="d13">9.606130256917978e-06</data>
   <data key="d14">30.553665314097135</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1725,7 +1725,7 @@
   <data key="d10">0</data>
   <data key="d11">38</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">4.034574707905551e-05</data>
+  <data key="d13">5.379432943874067e-05</data>
   <data key="d14">30.553665314097135</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1743,7 +1743,7 @@
   <data key="d10">0</data>
   <data key="d11">10</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.0031988413755536863</data>
+  <data key="d13">0.003187314019245385</data>
   <data key="d14">30.553665314097135</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1761,7 +1761,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.0027281409929647057</data>
+  <data key="d13">0.004549463289676354</data>
   <data key="d14">30.492444140403173</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1779,7 +1779,7 @@
   <data key="d10">0</data>
   <data key="d11">39</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">5.763678154150786e-06</data>
+  <data key="d13">0.0</data>
   <data key="d14">30.492444140403173</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1797,7 +1797,7 @@
   <data key="d10">0</data>
   <data key="d11">40</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.0012411120291938027</data>
+  <data key="d13">0.001371755400687887</data>
   <data key="d14">30.30739705266388</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1815,7 +1815,7 @@
   <data key="d10">0</data>
   <data key="d11">41</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.0</data>
+  <data key="d13">1.9212260513835955e-06</data>
   <data key="d14">30.057355290761965</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1833,7 +1833,7 @@
   <data key="d10">0</data>
   <data key="d11">42</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">6.724291179842584e-05</data>
+  <data key="d13">5.379432943874067e-05</data>
   <data key="d14">29.93087274448023</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1851,7 +1851,7 @@
   <data key="d10">0</data>
   <data key="d11">43</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.1527356308301572e-05</data>
+  <data key="d13">5.763678154150786e-06</data>
   <data key="d14">29.93087274448023</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1869,7 +1869,7 @@
   <data key="d10">0</data>
   <data key="d11">44</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.9212260513835955e-06</data>
+  <data key="d13">3.842452102767191e-06</data>
   <data key="d14">29.8033897004036</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1887,7 +1887,7 @@
   <data key="d10">0</data>
   <data key="d11">6</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.03699473073857242</data>
+  <data key="d13">0.036055986144649624</data>
   <data key="d14">29.739266662133556</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -1905,7 +1905,7 @@
   <data key="d10">0</data>
   <data key="d11">45</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.00023054712616603145</data>
+  <data key="d13">0.00019212260513835953</data>
   <data key="d14">29.739266662133556</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2121,7 +2121,7 @@
   <data key="d10">0</data>
   <data key="d11">48</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.9212260513835955e-06</data>
+  <data key="d13">0.0</data>
   <data key="d14">28.88119733625264</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2517,7 +2517,7 @@
   <data key="d10">0</data>
   <data key="d11">50</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">9.606130256917977e-05</data>
+  <data key="d13">0.00015369808411068764</data>
   <data key="d14">27.46037088502461</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2535,7 +2535,7 @@
   <data key="d10">0</data>
   <data key="d11">27</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.00020172873539527753</data>
+  <data key="d13">0.00019212260513835953</data>
   <data key="d14">27.235144936700262</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2553,7 +2553,7 @@
   <data key="d10">0</data>
   <data key="d11">51</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">7.684904205534382e-06</data>
+  <data key="d13">3.842452102767191e-06</data>
   <data key="d14">27.006405793512165</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2571,7 +2571,7 @@
   <data key="d10">0</data>
   <data key="d11">52</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">3.842452102767191e-06</data>
+  <data key="d13">1.9212260513835955e-06</data>
   <data key="d14">26.929354332147323</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2607,7 +2607,7 @@
   <data key="d10">0</data>
   <data key="d11">53</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.1527356308301572e-05</data>
+  <data key="d13">5.763678154150786e-06</data>
   <data key="d14">26.851891249034473</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2625,7 +2625,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.02437894969295349</data>
+  <data key="d13">0.024090861846548524</data>
   <data key="d14">26.774010915918435</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2661,7 +2661,7 @@
   <data key="d10">0</data>
   <data key="d11">2</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.026521021094793408</data>
+  <data key="d13">0.025998820418158</data>
   <data key="d14">26.458200074640956</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2679,7 +2679,7 @@
   <data key="d10">0</data>
   <data key="d11">55</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">9.606130256917977e-05</data>
+  <data key="d13">5.763678154150786e-05</data>
   <data key="d14">26.37814456817143</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2787,7 +2787,7 @@
   <data key="d10">0</data>
   <data key="d11">57</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.0</data>
+  <data key="d13">3.842452102767191e-06</data>
   <data key="d14">26.216665639208617</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2805,7 +2805,7 @@
   <data key="d10">0</data>
   <data key="d11">6</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.00045533057417791213</data>
+  <data key="d13">0.001373951087603754</data>
   <data key="d14">26.216665639208617</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2823,7 +2823,7 @@
   <data key="d10">0</data>
   <data key="d11">27</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.000422669731304391</data>
+  <data key="d13">0.0004803065128458989</data>
   <data key="d14">26.216665639208617</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2841,7 +2841,7 @@
   <data key="d10">0</data>
   <data key="d11">58</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.1527356308301572e-05</data>
+  <data key="d13">5.763678154150786e-06</data>
   <data key="d14">26.053318130924175</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2859,7 +2859,7 @@
   <data key="d10">0</data>
   <data key="d11">59</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.1527356308301572e-05</data>
+  <data key="d13">7.684904205534382e-06</data>
   <data key="d14">26.053318130924175</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2877,7 +2877,7 @@
   <data key="d10">0</data>
   <data key="d11">60</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">7.684904205534382e-06</data>
+  <data key="d13">3.842452102767191e-06</data>
   <data key="d14">25.97092630015736</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2895,7 +2895,7 @@
   <data key="d10">0</data>
   <data key="d11">61</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.00011527356308301573</data>
+  <data key="d13">0.00014409195385376965</data>
   <data key="d14">25.97092630015736</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2913,7 +2913,7 @@
   <data key="d10">0</data>
   <data key="d11">62</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">4.610942523320629e-05</data>
+  <data key="d13">3.458206892490472e-05</data>
   <data key="d14">25.88804615834388</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2949,7 +2949,7 @@
   <data key="d10">0</data>
   <data key="d11">6</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.011735329028363847</data>
+  <data key="d13">0.012634943126924215</data>
   <data key="d14">25.88804615834388</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -2967,7 +2967,7 @@
   <data key="d10">0</data>
   <data key="d11">64</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">3.842452102767191e-05</data>
+  <data key="d13">2.881839077075393e-05</data>
   <data key="d14">25.720791102475644</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3183,7 +3183,7 @@
   <data key="d10">0</data>
   <data key="d11">66</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">7.684904205534382e-06</data>
+  <data key="d13">3.842452102767191e-06</data>
   <data key="d14">25.293565864782785</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3219,7 +3219,7 @@
   <data key="d10">0</data>
   <data key="d11">68</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">4.803065128458989e-06</data>
+  <data key="d13">1.8251647488144158e-05</data>
   <data key="d14">25.293565864782785</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3237,7 +3237,7 @@
   <data key="d10">0</data>
   <data key="d11">67</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.633042143676056e-05</data>
+  <data key="d13">1.8251647488144158e-05</data>
   <data key="d14">25.206496174280232</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3273,7 +3273,7 @@
   <data key="d10">0</data>
   <data key="d11">28</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.000906818696253057</data>
+  <data key="d13">0.0009029762441502898</data>
   <data key="d14">25.206496174280232</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3291,7 +3291,7 @@
   <data key="d10">0</data>
   <data key="d11">68</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">4.803065128458989e-06</data>
+  <data key="d13">1.633042143676056e-05</data>
   <data key="d14">25.118864315095795</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3309,7 +3309,7 @@
   <data key="d10">0</data>
   <data key="d11">70</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.9212260513835955e-06</data>
+  <data key="d13">3.842452102767191e-06</data>
   <data key="d14">25.03066098092465</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3327,7 +3327,7 @@
   <data key="d10">0</data>
   <data key="d11">7</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.004121029880217812</data>
+  <data key="d13">0.0031930776973995356</data>
   <data key="d14">24.941876615522943</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3345,7 +3345,7 @@
   <data key="d10">0</data>
   <data key="d11">7</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.011761553763965232</data>
+  <data key="d13">0.012570774176808004</data>
   <data key="d14">24.941876615522943</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3363,7 +3363,7 @@
   <data key="d10">0</data>
   <data key="d11">45</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">0.00014024950175100246</data>
+  <data key="d13">0.00010374620677471415</data>
   <data key="d14">24.941876615522943</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3381,7 +3381,7 @@
   <data key="d10">0</data>
   <data key="d11">71</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">3.842452102767191e-06</data>
+  <data key="d13">1.9212260513835955e-06</data>
   <data key="d14">24.941876615522943</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -3399,7 +3399,7 @@
   <data key="d10">0</data>
   <data key="d11">72</data>
   <data key="d12">0.0008823706940004372</data>
-  <data key="d13">1.1527356308301572e-05</data>
+  <data key="d13">5.763678154150786e-06</data>
   <data key="d14">24.941876615522943</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -4299,7 +4299,7 @@
   <data key="d10">2</data>
   <data key="d11">10</data>
   <data key="d12">0.001006819787905462</data>
-  <data key="d13">0.0013759500775667424</data>
+  <data key="d13">0.0008744460372872406</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -4317,7 +4317,7 @@
   <data key="d10">2</data>
   <data key="d11">10</data>
   <data key="d12">0.001006819787905462</data>
-  <data key="d13">0.0013759500775667424</data>
+  <data key="d13">0.0008744460372872406</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -4335,7 +4335,7 @@
   <data key="d10">2</data>
   <data key="d11">10</data>
   <data key="d12">0.001006819787905462</data>
-  <data key="d13">0.0013759500775667424</data>
+  <data key="d13">0.0008744460372872406</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -5811,7 +5811,7 @@
   <data key="d10">2</data>
   <data key="d11">2</data>
   <data key="d12">0.0010451827279639337</data>
-  <data key="d13">0.001165415722769289</data>
+  <data key="d13">0.00044764566997237775</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -5829,7 +5829,7 @@
   <data key="d10">2</data>
   <data key="d11">2</data>
   <data key="d12">0.0010451827279639337</data>
-  <data key="d13">0.001165415722769289</data>
+  <data key="d13">0.00044764566997237775</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -5847,7 +5847,7 @@
   <data key="d10">2</data>
   <data key="d11">2</data>
   <data key="d12">0.0010451827279639337</data>
-  <data key="d13">0.001165415722769289</data>
+  <data key="d13">0.00044764566997237775</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -5865,7 +5865,7 @@
   <data key="d10">2</data>
   <data key="d11">2</data>
   <data key="d12">0.0010451827279639337</data>
-  <data key="d13">0.001165415722769289</data>
+  <data key="d13">0.00044764566997237775</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -6297,7 +6297,7 @@
   <data key="d10">2</data>
   <data key="d11">20</data>
   <data key="d12">0.0011742410475691445</data>
-  <data key="d13">2.6256756035575806e-05</data>
+  <data key="d13">2.369512130039768e-05</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -6315,7 +6315,7 @@
   <data key="d10">2</data>
   <data key="d11">20</data>
   <data key="d12">0.0011742410475691445</data>
-  <data key="d13">2.6256756035575806e-05</data>
+  <data key="d13">2.369512130039768e-05</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -6855,7 +6855,7 @@
   <data key="d10">2</data>
   <data key="d11">29</data>
   <data key="d12">0.0021332436378663257</data>
-  <data key="d13">3.842452102767191e-06</data>
+  <data key="d13">1.9212260513835955e-06</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -8943,7 +8943,7 @@
   <data key="d10">2</data>
   <data key="d11">7</data>
   <data key="d12">0.0010978320623218343</data>
-  <data key="d13">0.0011287203051878623</data>
+  <data key="d13">0.0011267990791364788</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -8961,7 +8961,7 @@
   <data key="d10">2</data>
   <data key="d11">7</data>
   <data key="d12">0.0010978320623218343</data>
-  <data key="d13">0.0011287203051878623</data>
+  <data key="d13">0.0011267990791364788</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -8997,7 +8997,7 @@
   <data key="d10">2</data>
   <data key="d11">7</data>
   <data key="d12">0.0010978320623218343</data>
-  <data key="d13">0.0011287203051878623</data>
+  <data key="d13">0.0011267990791364788</data>
   <data key="d14">15.0</data>
   <data key="d15">#4E79A7</data>
 </node>
@@ -9153,7 +9153,7 @@
 <edge source="Elon Musk" target="Warren Buffett">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">The Wharton School; University of Pennsylvania</data>
+  <data key="d19">University of Pennsylvania; The Wharton School</data>
 </edge>
 <edge source="Elon Musk" target="Bill Gates">
   <data key="d17">1.0</data>
@@ -9193,7 +9193,7 @@
 <edge source="Elon Musk" target="Laurene Powell Jobs &amp; family">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">The Wharton School; University of Pennsylvania; Stanford University</data>
+  <data key="d19">University of Pennsylvania; Stanford University; The Wharton School</data>
 </edge>
 <edge source="Elon Musk" target="Stephen Ross">
   <data key="d17">1.0</data>
@@ -9208,7 +9208,7 @@
 <edge source="Jeff Bezos" target="Bill Gates">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">American Academy of Arts and Sciences; Ice Bucket Challenge; National Academy of Engineering</data>
+  <data key="d19">Ice Bucket Challenge; American Academy of Arts and Sciences; National Academy of Engineering</data>
 </edge>
 <edge source="Jeff Bezos" target="Michael Bloomberg">
   <data key="d17">1.0</data>
@@ -9248,7 +9248,7 @@
 <edge source="Jeff Bezos" target="MacKenzie Scott">
   <data key="d17">4.0</data>
   <data key="d18">4</data>
-  <data key="d19">second son of Jeff Bezos; Preston Bezos; third son of Jeff Bezos; Princeton University</data>
+  <data key="d19">second son of Jeff Bezos; third son of Jeff Bezos; Princeton University; Preston Bezos</data>
 </edge>
 <edge source="Jeff Bezos" target="Carl Icahn">
   <data key="d17">1.0</data>
@@ -9263,7 +9263,7 @@
 <edge source="Jeff Bezos" target="Eric Schmidt">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">American Academy of Arts and Sciences; Princeton University; National Academy of Engineering</data>
+  <data key="d19">Princeton University; American Academy of Arts and Sciences; National Academy of Engineering</data>
 </edge>
 <edge source="Jeff Bezos" target="Laurene Powell Jobs &amp; family">
   <data key="d17">1.0</data>
@@ -9338,12 +9338,12 @@
 <edge source="Warren Buffett" target="Laurene Powell Jobs &amp; family">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">American Academy of Arts and Sciences; The Wharton School; University of Pennsylvania</data>
+  <data key="d19">University of Pennsylvania; American Academy of Arts and Sciences; The Wharton School</data>
 </edge>
 <edge source="Warren Buffett" target="Stephen Ross">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">American Academy of Arts and Sciences; University of Pennsylvania</data>
+  <data key="d19">University of Pennsylvania; American Academy of Arts and Sciences</data>
 </edge>
 <edge source="Bill Gates" target="Michael Bloomberg">
   <data key="d17">1.0</data>
@@ -9353,12 +9353,12 @@
 <edge source="Bill Gates" target="Mukesh Ambani">
   <data key="d17">7.0</data>
   <data key="d18">7</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2022; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2013; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2013; World Economic Forum Annual Meeting 2022; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2014</data>
 </edge>
 <edge source="Bill Gates" target="Steve Ballmer">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">Microsoft; Harvard College</data>
+  <data key="d19">Harvard College; Microsoft</data>
 </edge>
 <edge source="Bill Gates" target="Larry Page">
   <data key="d17">2.0</data>
@@ -9368,12 +9368,12 @@
 <edge source="Bill Gates" target="Sergey Brin">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">American Academy of Arts and Sciences; World Economic Forum Annual Meeting 2017; National Academy of Engineering</data>
+  <data key="d19">American Academy of Arts and Sciences; National Academy of Engineering; World Economic Forum Annual Meeting 2017</data>
 </edge>
 <edge source="Bill Gates" target="Mark Zuckerberg">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">FWD.us; Ice Bucket Challenge; commencement at the Harvard University</data>
+  <data key="d19">Ice Bucket Challenge; commencement at the Harvard University; FWD.us</data>
 </edge>
 <edge source="Bill Gates" target="Alice Walton">
   <data key="d17">1.0</data>
@@ -9393,7 +9393,7 @@
 <edge source="Bill Gates" target="Stephen Schwarzman">
   <data key="d17">6.0</data>
   <data key="d18">6</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2013; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2013; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2014</data>
 </edge>
 <edge source="Bill Gates" target="Shiv Nadar">
   <data key="d17">1.0</data>
@@ -9403,12 +9403,12 @@
 <edge source="Bill Gates" target="Jack Ma">
   <data key="d17">4.0</data>
   <data key="d18">4</data>
-  <data key="d19">World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2019</data>
+  <data key="d19">World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2017</data>
 </edge>
 <edge source="Bill Gates" target="Lakshmi Mittal">
   <data key="d17">7.0</data>
   <data key="d18">7</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2022; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2013; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2013; World Economic Forum Annual Meeting 2022; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2014</data>
 </edge>
 <edge source="Bill Gates" target="Donald Bren">
   <data key="d17">1.0</data>
@@ -9418,7 +9418,7 @@
 <edge source="Bill Gates" target="Eric Schmidt">
   <data key="d17">6.0</data>
   <data key="d18">6</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2014; National Academy of Engineering; American Academy of Arts and Sciences; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2017; National Academy of Engineering; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2014; American Academy of Arts and Sciences</data>
 </edge>
 <edge source="Bill Gates" target="Laurene Powell Jobs &amp; family">
   <data key="d17">2.0</data>
@@ -9523,7 +9523,7 @@
 <edge source="Mukesh Ambani" target="Stephen Schwarzman">
   <data key="d17">11.0</data>
   <data key="d18">11</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2004; FII 4th Edition in Riyadh; World Economic Forum Annual Meeting 2014; FII 6th Edition in Riyadh; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2013; FII 3rd Edition in Riyadh; World Economic Forum Annual Meeting 2016</data>
+  <data key="d19">FII 3rd Edition in Riyadh; World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2013; FII 6th Edition in Riyadh; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2014; FII 4th Edition in Riyadh</data>
 </edge>
 <edge source="Mukesh Ambani" target="Shiv Nadar">
   <data key="d17">1.0</data>
@@ -9533,22 +9533,22 @@
 <edge source="Mukesh Ambani" target="Jack Ma">
   <data key="d17">5.0</data>
   <data key="d18">5</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
 </edge>
 <edge source="Mukesh Ambani" target="Lakshmi Mittal">
   <data key="d17">9.0</data>
   <data key="d18">9</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2022; World Economic Forum Annual Meeting 2004; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2013; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2013; World Economic Forum Annual Meeting 2022; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2004</data>
 </edge>
 <edge source="Mukesh Ambani" target="Eric Schmidt">
   <data key="d17">7.0</data>
   <data key="d18">7</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2004; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2018; Stanford University; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; Stanford University; World Economic Forum Annual Meeting 2004</data>
 </edge>
 <edge source="Mukesh Ambani" target="Laurene Powell Jobs &amp; family">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">Stanford University; Stanford Graduate School of Business; World Economic Forum Annual Meeting 2017</data>
+  <data key="d19">Stanford Graduate School of Business; Stanford University; World Economic Forum Annual Meeting 2017</data>
 </edge>
 <edge source="Mukesh Ambani" target="Anthony Pratt">
   <data key="d17">2.0</data>
@@ -9593,7 +9593,7 @@
 <edge source="Larry Page" target="Sergey Brin">
   <data key="d17">9.0</data>
   <data key="d18">9</data>
-  <data key="d19">Google Summer of Code; World Economic Forum Annual Meeting 2004; Google; Google Search; Stanford University; Alphabet Inc.; H211, LLC; National Academy of Engineering; American Academy of Arts and Sciences</data>
+  <data key="d19">H211, LLC; National Academy of Engineering; Google Search; Google; Alphabet Inc.; Google Summer of Code; Stanford University; American Academy of Arts and Sciences; World Economic Forum Annual Meeting 2004</data>
 </edge>
 <edge source="Larry Page" target="Alice Walton">
   <data key="d17">1.0</data>
@@ -9603,7 +9603,7 @@
 <edge source="Larry Page" target="Phil Knight &amp; family">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">American Academy of Arts and Sciences; Stanford University</data>
+  <data key="d19">Stanford University; American Academy of Arts and Sciences</data>
 </edge>
 <edge source="Larry Page" target="Jim Simons">
   <data key="d17">1.0</data>
@@ -9628,12 +9628,12 @@
 <edge source="Larry Page" target="Eric Schmidt">
   <data key="d17">6.0</data>
   <data key="d18">6</data>
-  <data key="d19">World Economic Forum Annual Meeting 2004; Stanford University; H211, LLC; Alphabet Inc.; National Academy of Engineering; American Academy of Arts and Sciences</data>
+  <data key="d19">H211, LLC; National Academy of Engineering; Alphabet Inc.; Stanford University; American Academy of Arts and Sciences; World Economic Forum Annual Meeting 2004</data>
 </edge>
 <edge source="Larry Page" target="Laurene Powell Jobs &amp; family">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">American Academy of Arts and Sciences; Stanford University</data>
+  <data key="d19">Stanford University; American Academy of Arts and Sciences</data>
 </edge>
 <edge source="Larry Page" target="Stephen Ross">
   <data key="d17">1.0</data>
@@ -9648,7 +9648,7 @@
 <edge source="Sergey Brin" target="Mark Zuckerberg">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">Breakthrough Prize in Mathematics; Johns Hopkins Center for Talented Youth; New Horizons in Mathematics Prize</data>
+  <data key="d19">Johns Hopkins Center for Talented Youth; Breakthrough Prize in Mathematics; New Horizons in Mathematics Prize</data>
 </edge>
 <edge source="Sergey Brin" target="Alice Walton">
   <data key="d17">1.0</data>
@@ -9658,7 +9658,7 @@
 <edge source="Sergey Brin" target="Phil Knight &amp; family">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">American Academy of Arts and Sciences; Stanford University</data>
+  <data key="d19">Stanford University; American Academy of Arts and Sciences</data>
 </edge>
 <edge source="Sergey Brin" target="Jim Simons">
   <data key="d17">1.0</data>
@@ -9673,7 +9673,7 @@
 <edge source="Sergey Brin" target="Jack Ma">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">Breakthrough Prize in Mathematics; World Economic Forum Annual Meeting 2017; New Horizons in Mathematics Prize</data>
+  <data key="d19">Breakthrough Prize in Mathematics; New Horizons in Mathematics Prize; World Economic Forum Annual Meeting 2017</data>
 </edge>
 <edge source="Sergey Brin" target="Lakshmi Mittal">
   <data key="d17">2.0</data>
@@ -9688,12 +9688,12 @@
 <edge source="Sergey Brin" target="Eric Schmidt">
   <data key="d17">7.0</data>
   <data key="d18">7</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2004; Stanford University; Alphabet Inc.; H211, LLC; National Academy of Engineering; American Academy of Arts and Sciences</data>
+  <data key="d19">H211, LLC; World Economic Forum Annual Meeting 2017; National Academy of Engineering; Alphabet Inc.; Stanford University; American Academy of Arts and Sciences; World Economic Forum Annual Meeting 2004</data>
 </edge>
 <edge source="Sergey Brin" target="Laurene Powell Jobs &amp; family">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">American Academy of Arts and Sciences; Stanford University; World Economic Forum Annual Meeting 2017</data>
+  <data key="d19">Stanford University; American Academy of Arts and Sciences; World Economic Forum Annual Meeting 2017</data>
 </edge>
 <edge source="Sergey Brin" target="Stephen Ross">
   <data key="d17">1.0</data>
@@ -9738,7 +9738,7 @@
 <edge source="Rob Walton &amp; family" target="Alice Walton">
   <data key="d17">5.0</data>
   <data key="d18">5</data>
-  <data key="d19">Helen Walton; John T. Walton; Walton Enterprises; Sam Walton; Jim Walton</data>
+  <data key="d19">Sam Walton; John T. Walton; Helen Walton; Jim Walton; Walton Enterprises</data>
 </edge>
 <edge source="Alice Walton" target="Phil Knight &amp; family">
   <data key="d17">1.0</data>
@@ -9783,12 +9783,12 @@
 <edge source="Phil Knight &amp; family" target="Eric Schmidt">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">American Academy of Arts and Sciences; Stanford University</data>
+  <data key="d19">Stanford University; American Academy of Arts and Sciences</data>
 </edge>
 <edge source="Phil Knight &amp; family" target="Laurene Powell Jobs &amp; family">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">American Academy of Arts and Sciences; Stanford University</data>
+  <data key="d19">Stanford University; American Academy of Arts and Sciences</data>
 </edge>
 <edge source="Phil Knight &amp; family" target="Stephen Ross">
   <data key="d17">1.0</data>
@@ -9828,7 +9828,7 @@
 <edge source="Jim Simons" target="Eric Schmidt">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">American Academy of Arts and Sciences; University of California, Berkeley</data>
+  <data key="d19">University of California, Berkeley; American Academy of Arts and Sciences</data>
 </edge>
 <edge source="Jim Simons" target="Laurene Powell Jobs &amp; family">
   <data key="d17">1.0</data>
@@ -9838,7 +9838,7 @@
 <edge source="Jim Simons" target="Stephen Ross">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">Massachusetts Institute of Technology; Harvard University; American Academy of Arts and Sciences</data>
+  <data key="d19">American Academy of Arts and Sciences; Harvard University; Massachusetts Institute of Technology</data>
 </edge>
 <edge source="Stephen Schwarzman" target="Shiv Nadar">
   <data key="d17">1.0</data>
@@ -9848,17 +9848,17 @@
 <edge source="Stephen Schwarzman" target="Jack Ma">
   <data key="d17">5.0</data>
   <data key="d18">5</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
 </edge>
 <edge source="Stephen Schwarzman" target="Lakshmi Mittal">
   <data key="d17">9.0</data>
   <data key="d18">9</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2004; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2020; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2013; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2013; World Economic Forum Annual Meeting 2020; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2004</data>
 </edge>
 <edge source="Stephen Schwarzman" target="Eric Schmidt">
   <data key="d17">7.0</data>
   <data key="d18">7</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2004; Global Conference 2019; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2018; Global Conference 2019; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2004</data>
 </edge>
 <edge source="Stephen Schwarzman" target="Laurene Powell Jobs &amp; family">
   <data key="d17">1.0</data>
@@ -9888,7 +9888,7 @@
 <edge source="Susanne Klatten" target="Stefan Quandt">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">Johanna Quandt; Herbert Quandt; Kaiserin-Friedrich-Gymnasium</data>
+  <data key="d19">Herbert Quandt; Johanna Quandt; Kaiserin-Friedrich-Gymnasium</data>
 </edge>
 <edge source="Shiv Nadar" target="Lakshmi Mittal">
   <data key="d17">1.0</data>
@@ -9923,12 +9923,12 @@
 <edge source="Jack Ma" target="Lakshmi Mittal">
   <data key="d17">5.0</data>
   <data key="d18">5</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2019; World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
 </edge>
 <edge source="Jack Ma" target="Eric Schmidt">
   <data key="d17">4.0</data>
   <data key="d18">4</data>
-  <data key="d19">World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2017</data>
+  <data key="d19">World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2018</data>
 </edge>
 <edge source="Jack Ma" target="Laurene Powell Jobs &amp; family">
   <data key="d17">1.0</data>
@@ -9958,7 +9958,7 @@
 <edge source="Lakshmi Mittal" target="Eric Schmidt">
   <data key="d17">6.0</data>
   <data key="d18">6</data>
-  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2004; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015</data>
+  <data key="d19">World Economic Forum Annual Meeting 2017; World Economic Forum Annual Meeting 2018; World Economic Forum Annual Meeting 2016; World Economic Forum Annual Meeting 2015; World Economic Forum Annual Meeting 2014; World Economic Forum Annual Meeting 2004</data>
 </edge>
 <edge source="Lakshmi Mittal" target="Laurene Powell Jobs &amp; family">
   <data key="d17">1.0</data>
@@ -10003,7 +10003,7 @@
 <edge source="Eric Schmidt" target="Laurene Powell Jobs &amp; family">
   <data key="d17">3.0</data>
   <data key="d18">3</data>
-  <data key="d19">American Academy of Arts and Sciences; Stanford University; World Economic Forum Annual Meeting 2017</data>
+  <data key="d19">Stanford University; American Academy of Arts and Sciences; World Economic Forum Annual Meeting 2017</data>
 </edge>
 <edge source="Eric Schmidt" target="Stephen Ross">
   <data key="d17">1.0</data>
@@ -10028,7 +10028,7 @@
 <edge source="Laurene Powell Jobs &amp; family" target="Stephen Ross">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">American Academy of Arts and Sciences; University of Pennsylvania</data>
+  <data key="d19">University of Pennsylvania; American Academy of Arts and Sciences</data>
 </edge>
 <edge source="Mike Cannon-Brookes" target="Scott Farquhar">
   <data key="d17">2.0</data>
@@ -10038,11 +10038,11 @@
 <edge source="Jeffery Hildebrand" target="Autry Stephens">
   <data key="d17">2.0</data>
   <data key="d18">2</data>
-  <data key="d19">MS; University of Texas at Austin (BS</data>
+  <data key="d19">University of Texas at Austin (BS; MS</data>
 </edge>
 <edge source="Tanya Saadé Zeenny" target="Rodolphe Saadé">
   <data key="d17">4.0</data>
   <data key="d18">4</data>
-  <data key="d19">Naila Saadé; CMA CGM; Jacques Junior Saadé; Jacques Saadé</data>
+  <data key="d19">Naila Saadé; Jacques Junior Saadé; CMA CGM; Jacques Saadé</data>
 </edge>
 </graph></graphml>

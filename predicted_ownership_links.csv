@@ -1,0 +1,51 @@
+src_type,src_qid,src_name,dst_type,dst_qid,dst_name,confidence,confidence_adjusted
+company,Q63481268,Alooma,company,Q170438,111 Eighth Avenue,0.9268,0.9268
+company,Q41750199,Google Italy,company,Q170438,111 Eighth Avenue,0.9265,0.9265
+company,Q239516,Panoramio,company,Q170438,111 Eighth Avenue,0.9263,0.9263
+company,Q4039596,google.by,company,Q170438,111 Eighth Avenue,0.9261,0.9261
+company,Q1011981,Google China,company,Q170438,111 Eighth Avenue,0.9261,0.9261
+company,Q63481268,Alooma,company,Q164203,VirusTotal,0.9259,0.9259
+company,Q164203,VirusTotal,company,Q170438,111 Eighth Avenue,0.9258,0.9258
+company,Q63481268,Alooma,company,Q1139551,Jaiku,0.9258,0.9258
+company,Q63481268,Alooma,company,Q5583847,Google Image Swirl,0.9257,0.9257
+company,Q63481268,Alooma,company,Q2067785,Google Alerts,0.9257,0.9257
+company,Q63481268,Alooma,company,Q3110754,Google Catalogs,0.9257,0.9257
+company,Q63481268,Alooma,company,Q135622,Google Translate,0.9257,0.9257
+company,Q63481268,Alooma,company,Q1537673,Google Contacts,0.9257,0.9257
+company,Q63481268,Alooma,company,Q15023900,Lifescape,0.9257,0.9257
+company,Q63481268,Alooma,company,Q3235742,Google Patents,0.9257,0.9257
+company,Q63481268,Alooma,company,Q5583816,Google Chrome extension,0.9257,0.9257
+company,Q63481268,Alooma,company,Q4605228,Google Cloud Storage,0.9257,0.9257
+company,Q63481268,Alooma,company,Q16972647,Google Chrome app,0.9257,0.9257
+company,Q63481268,Alooma,company,Q1537691,Google Optimize,0.9257,0.9257
+company,Q63481268,Alooma,company,Q18275458,Google Directory,0.9257,0.9257
+company,Q63481268,Alooma,company,Q5583801,Google Workspace Marketplace,0.9257,0.9257
+company,Q63481268,Alooma,company,Q20671898,Google Link Graph,0.9257,0.9257
+company,Q63481268,Alooma,company,Q3630287,Google Image Labeler,0.9257,0.9257
+company,Q63481268,Alooma,company,Q2736257,Google Voice Search,0.9257,0.9257
+company,Q63481268,Alooma,company,Q183480,Google AdSense,0.9257,0.9257
+company,Q63481268,Alooma,company,Q2233943,Google Programmable Search Engine,0.9257,0.9257
+company,Q63481268,Alooma,company,Q5583854,Google Moderator,0.9257,0.9257
+company,Q63481268,Alooma,company,Q840820,Google Groups,0.9257,0.9257
+company,Q63481268,Alooma,company,Q913902,Google Account,0.9257,0.9257
+company,Q63481268,Alooma,company,Q4904867,BigQuery,0.9257,0.9257
+company,Q63481268,Alooma,company,Q17385422,Google Domains,0.9257,0.9257
+company,Q63481268,Alooma,company,Q25422520,Google Nearline,0.9257,0.9257
+company,Q63481268,Alooma,company,Q2452519,Google Friend Connect,0.9257,0.9257
+company,Q63481268,Alooma,company,Q207656,Apache Wave,0.9257,0.9257
+company,Q63481268,Alooma,company,Q431241,Google Labs,0.9257,0.9257
+company,Q63481268,Alooma,company,Q1827543,Google Chrome Experiments,0.9257,0.9257
+company,Q63481268,Alooma,company,Q2605933,Google Hacking Database,0.9257,0.9257
+company,Q63481268,Alooma,company,Q305910,iGoogle,0.9257,0.9257
+company,Q63481268,Alooma,company,Q16927802,Google Express,0.9257,0.9257
+company,Q63481268,Alooma,company,Q16927666,Google Traffic,0.9257,0.9257
+company,Q63481268,Alooma,company,Q3773423,Google Public Data Explorer,0.9257,0.9257
+company,Q63481268,Alooma,company,Q185179,Knol,0.9256,0.9256
+company,Q63481268,Alooma,company,Q213602,Google Street View,0.9256,0.9256
+company,Q63481268,Alooma,company,Q521550,Google Images,0.9256,0.9256
+company,Q63481268,Alooma,company,Q648625,Google Knowledge Graph,0.9256,0.9256
+company,Q63481268,Alooma,company,Q847115,Google Trends,0.9256,0.9256
+company,Q63481268,Alooma,company,Q1211075,Chrome Web Store,0.9256,0.9256
+company,Q63481268,Alooma,company,Q4860420,Barely Political,0.9256,0.9256
+company,Q63481268,Alooma,company,Q5583843,Google Help Forums,0.9256,0.9256
+company,Q63481268,Alooma,company,Q22906681,BebaPay,0.9256,0.9256
