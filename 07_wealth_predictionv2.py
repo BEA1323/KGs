@@ -18,7 +18,7 @@ warnings.filterwarnings("ignore")
 # ── 1. Configuration ────────────────────────────────────────────────────────
 NEO4J_URI      = "bolt://localhost:7687"
 NEO4J_USER     = "neo4j"
-NEO4J_PASSWORD = "135B246a"
+NEO4J_PASSWORD = "*"
 
 HIDDEN_CHANNELS = 256
 EPOCHS          = 500
